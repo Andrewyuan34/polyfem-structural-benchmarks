@@ -1,0 +1,31 @@
+{
+  "surface": "plane",
+  "thickness": 0.1,
+  "dirichlet_edges": [
+    {
+      "axis": 0,
+      "side": "min",
+      "components": [
+        0,
+        1,
+        2
+      ],
+      "slope_components": [
+        2
+      ]
+    }
+  ],
+  "point_loads": [],
+  "sample_resolution": 24,
+  "line_tractions": [
+    {
+      "axis": 0,
+      "side": "max",
+      "value": [
+        -5.0,
+        0,
+        0
+      ]
+    }
+  ]
+}

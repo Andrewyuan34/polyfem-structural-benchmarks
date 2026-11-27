@@ -1,0 +1,353 @@
+{
+  "constraint_linf": 0.0,
+  "degree": 4,
+  "derivative_partition_error": 3.410605131648481e-13,
+  "endpoint_residuals": [
+    {
+      "nodal_residual": [
+        -43166.14956165441,
+        1570796.3267691596,
+        -1407.2406160946762
+      ],
+      "patch": 0,
+      "side": "start"
+    },
+    {
+      "nodal_residual": [
+        -335174.848853393,
+        -1570796.3267707825,
+        9377.972284436539
+      ],
+      "patch": 0,
+      "side": "end"
+    },
+    {
+      "nodal_residual": [
+        -673556.6946808384,
+        -1.2598931789398193e-05,
+        -23507.382928960815
+      ],
+      "patch": 1,
+      "side": "start"
+    },
+    {
+      "nodal_residual": [
+        1.8854734662454575e-07,
+        -2.384185791015625e-07,
+        2.197950654814207e-09
+      ],
+      "patch": 1,
+      "side": "end"
+    },
+    {
+      "nodal_residual": [
+        1.3657816041262594e-05,
+        1.5048526869065881e-09,
+        -2.961081790788661e-09
+      ],
+      "patch": 2,
+      "side": "start"
+    },
+    {
+      "nodal_residual": [
+        1008731.5435343684,
+        1570796.3267835933,
+        14129.410644376338
+      ],
+      "patch": 2,
+      "side": "end"
+    }
+  ],
+  "external_half_work": 914.6599253005343,
+  "formulation": "AxisymmetricShell",
+  "free_dofs": 2302,
+  "free_residual_linf": 1.7341953935101628e-06,
+  "gauss_points_per_element": 7,
+  "integrated_axial_load": -1570796.3267948972,
+  "integrated_radial_scalar_load_not_rigid_force": 5339487.711635792,
+  "model": "linear_sax_corrected",
+  "partition_error": 2.220446049250313e-16,
+  "patch_counts": [
+    64,
+    64,
+    64
+  ],
+  "patch_offsets": [
+    0,
+    257,
+    514
+  ],
+  "pipeline": "PolyFEM State -> VarFormFactory -> AxisymmetricShellVarForm -> FESpace/LineQuadrature -> polysolve",
+  "probes": [
+    {
+      "curvature": [
+        0.27513450024974173,
+        0.0
+      ],
+      "element": 0,
+      "eps": [
+        0.00011896204385945276,
+        -0.0003965344093523307
+      ],
+      "gamma": -0.00022524781383437276,
+      "name": "C_upper_outer",
+      "normal": [
+        -1.0,
+        0.0
+      ],
+      "patch": 1,
+      "phi": -0.0011899425809127977,
+      "q": 0.0,
+      "r": 0.7071067811865475,
+      "sigma_ss": -317462487.73729736,
+      "sigma_tt": -178510972.28517866,
+      "ur": -0.00028039216982683534,
+      "uz": -0.0001597566374123714,
+      "xi": 0.0,
+      "z": 1.0,
+      "zeta": -0.005
+    },
+    {
+      "curvature": [
+        0.27513450024974173,
+        0.0
+      ],
+      "element": 0,
+      "eps": [
+        0.00011896204385945276,
+        -0.0003965344093523307
+      ],
+      "gamma": -0.00022524781383437276,
+      "name": "C_upper_inner",
+      "normal": [
+        -1.0,
+        0.0
+      ],
+      "patch": 1,
+      "phi": -0.0011899425809127977,
+      "q": 0.0,
+      "r": 0.7071067811865475,
+      "sigma_ss": 317463282.06979895,
+      "sigma_tt": 11966758.65695022,
+      "ur": -0.00028039216982683534,
+      "uz": -0.0001597566374123714,
+      "xi": 0.0,
+      "z": 1.0,
+      "zeta": 0.005
+    },
+    {
+      "curvature": [
+        0.27513450024974173,
+        0.0
+      ],
+      "element": 0,
+      "eps": [
+        0.00011896204385945276,
+        -0.0003965344093523307
+      ],
+      "gamma": -0.00022524781383437276,
+      "name": "C_upper_outermost_thickness_Gauss",
+      "normal": [
+        -1.0,
+        0.0
+      ],
+      "patch": 1,
+      "phi": -0.0011899425809127977,
+      "q": 0.0,
+      "r": 0.7071067811865475,
+      "sigma_ss": -245905296.08783,
+      "sigma_tt": -157043814.79033846,
+      "ur": -0.00028039216982683534,
+      "uz": -0.0001597566374123714,
+      "xi": 0.0,
+      "z": 1.0,
+      "zeta": -0.0038729833462074173
+    },
+    {
+      "curvature": [
+        0.10976099627538138,
+        0.0
+      ],
+      "element": 63,
+      "eps": [
+        -3.424514419902991e-05,
+        -0.0003965344093523307
+      ],
+      "gamma": 0.00011209941050501502,
+      "name": "C_lower_outer",
+      "normal": [
+        -1.0,
+        0.0
+      ],
+      "patch": 0,
+      "phi": -0.0011899425809127977,
+      "q": 1.0,
+      "r": 0.7071067811865475,
+      "sigma_ss": -162002411.16499293,
+      "sigma_tt": -131872949.31348734,
+      "ur": -0.00028039216982683534,
+      "uz": -0.0001597566374123714,
+      "xi": 1.0,
+      "z": 1.0,
+      "zeta": -0.005
+    },
+    {
+      "curvature": [
+        0.1657293489512316,
+        -0.0011899425809127977
+      ],
+      "element": 63,
+      "eps": [
+        0.00029686001454640176,
+        -0.0003965344093523306
+      ],
+      "gamma": 0.00013290700015330123,
+      "name": "C_sphere_outer",
+      "normal": [
+        -0.7071067811865476,
+        0.7071067811865476
+      ],
+      "patch": 2,
+      "phi": -0.0011899425809127977,
+      "q": 1.0,
+      "r": 0.7071067811865476,
+      "sigma_ss": -149760493.64863527,
+      "sigma_tt": -126950934.34862156,
+      "ur": -0.00028039216982683534,
+      "uz": -0.0001597566374123714,
+      "xi": 1.0,
+      "z": 0.9999999999999999,
+      "zeta": -0.005
+    }
+  ],
+  "reduced_rhs_linf": 24682.682989768706,
+  "relative_free_residual": 2.975181180876733e-11,
+  "shell_definition": {
+    "dirichlet": [
+      {
+        "patch": 0,
+        "side": "start",
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "patch": 2,
+        "side": "start",
+        "values": [
+          0.0,
+          null,
+          0.0
+        ]
+      }
+    ],
+    "label": "le9",
+    "model": "linear_sax_corrected",
+    "nodal_loads": [],
+    "patches": [
+      {
+        "elements": 64,
+        "end": [
+          0.7071067811865475,
+          1
+        ],
+        "kind": "line",
+        "pressure": 0.0,
+        "start": [
+          0.7071067811865475,
+          0
+        ]
+      },
+      {
+        "elements": 64,
+        "end": [
+          0.7071067811865475,
+          2
+        ],
+        "kind": "line",
+        "pressure": -1000000.0,
+        "start": [
+          0.7071067811865475,
+          1
+        ]
+      },
+      {
+        "angle0": -1.5707963267948966,
+        "angle1": -0.7853981633974483,
+        "center": [
+          0,
+          1.7071067811865475
+        ],
+        "elements": 64,
+        "kind": "circle",
+        "pressure": -1000000.0,
+        "radius": 1
+      }
+    ],
+    "probes": [
+      {
+        "name": "C_upper_outer",
+        "patch": 1,
+        "q": 0,
+        "side": "right",
+        "zeta": -0.005
+      },
+      {
+        "name": "C_upper_inner",
+        "patch": 1,
+        "q": 0,
+        "side": "right",
+        "zeta": 0.005
+      },
+      {
+        "name": "C_upper_outermost_thickness_Gauss",
+        "patch": 1,
+        "q": 0,
+        "side": "right",
+        "zeta": -0.0038729833462074173
+      },
+      {
+        "name": "C_lower_outer",
+        "patch": 0,
+        "q": 1,
+        "side": "right",
+        "zeta": -0.005
+      },
+      {
+        "name": "C_sphere_outer",
+        "patch": 2,
+        "q": 1,
+        "side": "right",
+        "zeta": -0.005
+      }
+    ],
+    "sample_resolution": 192,
+    "shear_factor": 0.8333333333333334,
+    "thickness": 0.01,
+    "ties": [
+      [
+        {
+          "patch": 0,
+          "side": "end"
+        },
+        {
+          "patch": 1,
+          "side": "start"
+        },
+        {
+          "patch": 2,
+          "side": "end"
+        }
+      ]
+    ]
+  },
+  "solver_info": {
+    "solver_info": "Success"
+  },
+  "strain_energy": 914.6599253022422,
+  "total_axial_reaction": 1570796.326769248,
+  "total_dofs": 2313,
+  "unknowns": "ur,uz,phi about global positive azimuth e_theta; nodal Lagrange values"
+}

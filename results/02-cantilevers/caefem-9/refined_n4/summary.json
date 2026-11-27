@@ -1,0 +1,333 @@
+{
+  "case_id": "CAEFEM9",
+  "status": "complete",
+  "accepted_implementation": "PolyFEM native solves plus auxiliary exact-polynomial weak-residual assembly-roundoff refinement on the same Q2 spaces and source meshes.",
+  "method": {
+    "unchanged_model": [
+      "geometry",
+      "mesh",
+      "Q2 basis",
+      "plane stress",
+      "E=1e7",
+      "nu=.3",
+      "alpha=1.265e-5",
+      "T=100+500*y",
+      "full left clamp",
+      "all free-edge physical tractions zero",
+      "original website references",
+      "acceptance thresholds"
+    ],
+    "native_matrix_role": "Exported PolyFEM stiffness matrix K and binary64 sparse LU preconditioner.",
+    "target_operator": "Exact polynomial integration of affine Q2 elasticity integrals in 50-digit Decimal arithmetic to remove binary64 assembly roundoff.",
+    "direct_rhs": "Polynomial integration of grad(N)*E*alpha*T/(1-nu).",
+    "correction_rhs": "Zero free nodal force with w=-uF on x=0, reconstructed u=uF+w."
+  },
+  "records": [
+    {
+      "level": 2,
+      "cells": 3840,
+      "nodes": 15665,
+      "raw_native_direct_tip": [
+        0.0151978768606711,
+        -0.113776520310896
+      ],
+      "raw_native_superposition_tip": [
+        0.015197875809005336,
+        -0.11377647550890521
+      ],
+      "raw_native_route_max_abs_difference": 4.480200201106843e-08,
+      "raw_native_route_gate_pass": false,
+      "raw_native_direct_energy_relative": 3.4777148869413943e-09,
+      "given_binary64_native_K_refined_route_difference": 4.840985383490157e-08,
+      "given_binary64_native_K_refined_route_gate_pass": false,
+      "accepted_direct_tip": [
+        0.015197875805096774,
+        -0.11377647533671532
+      ],
+      "accepted_superposition_tip": [
+        0.015197875805096774,
+        -0.11377647533671532
+      ],
+      "accepted_route_difference": 3.213631945635502e-23,
+      "accepted_route_gate_pass": true,
+      "max_correction_from_raw_native_direct": 4.4982709666905306e-08,
+      "max_correction_from_raw_native_superposition": 1.7218991911437242e-10,
+      "direct_tip_correction": [
+        -1.05557432586445e-09,
+        4.497418067128667e-08
+      ],
+      "superposition_tip_correction": [
+        -3.908562709598051e-12,
+        1.7218988734857277e-10
+      ],
+      "native_vs_exact_same_Q2_K_relative_frobenius": 1.3501379755994424e-15,
+      "direct_physical_audit": {
+        "nodes": 15665,
+        "cells": 3840,
+        "probe": [
+          6.0,
+          0.2
+        ],
+        "tip_displacement": [
+          0.015197875805096774,
+          -0.11377647533671532
+        ],
+        "website_reference": [
+          0.015225,
+          -0.1152
+        ],
+        "relative_difference_to_website": [
+          0.001781556315482935,
+          0.012356984924346115
+        ],
+        "clamp_max_abs_displacement": 0.0,
+        "physical_equilibrium": {
+          "method": "Q2 gradients and 3x3 Gauss integration of B^T*(C*epsilon - E*alpha*T/(1-nu)*I) times thickness 0.1 with zero body force and zero free-edge traction.",
+          "free_dof_max_abs_residual": 1.7365951675579622e-09,
+          "free_dof_l2_residual": 2.2787182429395626e-08,
+          "free_dof_max_residual_over_max_abs_thermal_nodal_force": 5.780824747907576e-12,
+          "clamp_net_force": [
+            3.197442310920451e-14,
+            2.3092638912203256e-14
+          ],
+          "clamp_net_moment_origin": -3.1086244689504383e-15,
+          "clamp_net_force_over_thermal_force_scale": [
+            4.423339165304972e-17,
+            3.194633841609147e-17
+          ],
+          "clamp_net_moment_over_thermal_moment_scale": -7.167447721558982e-19,
+          "max_local_clamp_reaction": 11.632251597022085,
+          "force_scale_EalphaT_over_1_minus_nu_times_area": 722.8571428571428,
+          "max_sampled_physical_stress": 55372.183391472616,
+          "strain_energy_uTKu": 12.78180651165155,
+          "thermal_work_uTfth": 12.781806511651558,
+          "energy_balance_relative": 6.948770652180388e-16,
+          "physical_elastic_energy": 0.009996744174217928
+        },
+        "solution_file": "solution.txt",
+        "solution_sha256": "d9511367dd00d34141210d143a78ddf649f16ea218bce6efdf6a27ac19f85234",
+        "mesh_sha256": "4bd611169289f6dd94f60d824b1653f75b2e7e9c484eb0d9f01c86a16c1c2b12",
+        "independent_checks_pass": true
+      },
+      "superposition_physical_audit": {
+        "nodes": 15665,
+        "cells": 3840,
+        "probe": [
+          6.0,
+          0.2
+        ],
+        "tip_displacement": [
+          0.015197875805096774,
+          -0.11377647533671532
+        ],
+        "website_reference": [
+          0.015225,
+          -0.1152
+        ],
+        "relative_difference_to_website": [
+          0.001781556315482935,
+          0.012356984924346115
+        ],
+        "clamp_max_abs_displacement": 0.0,
+        "physical_equilibrium": {
+          "method": "Q2 gradients and 3x3 Gauss integration of B^T*(C*epsilon - E*alpha*T/(1-nu)*I) times thickness 0.1 with zero body force and zero free-edge traction.",
+          "free_dof_max_abs_residual": 1.7365951675579622e-09,
+          "free_dof_l2_residual": 2.2787182429395626e-08,
+          "free_dof_max_residual_over_max_abs_thermal_nodal_force": 5.780824747907576e-12,
+          "clamp_net_force": [
+            3.197442310920451e-14,
+            2.3092638912203256e-14
+          ],
+          "clamp_net_moment_origin": -3.1086244689504383e-15,
+          "clamp_net_force_over_thermal_force_scale": [
+            4.423339165304972e-17,
+            3.194633841609147e-17
+          ],
+          "clamp_net_moment_over_thermal_moment_scale": -7.167447721558982e-19,
+          "max_local_clamp_reaction": 11.632251597022085,
+          "force_scale_EalphaT_over_1_minus_nu_times_area": 722.8571428571428,
+          "max_sampled_physical_stress": 55372.183391472616,
+          "strain_energy_uTKu": 12.78180651165155,
+          "thermal_work_uTfth": 12.781806511651558,
+          "energy_balance_relative": 6.948770652180388e-16,
+          "physical_elastic_energy": 0.009996744174217928
+        },
+        "solution_file": "solution.txt",
+        "solution_sha256": "d9511367dd00d34141210d143a78ddf649f16ea218bce6efdf6a27ac19f85234",
+        "mesh_sha256": "4bd611169289f6dd94f60d824b1653f75b2e7e9c484eb0d9f01c86a16c1c2b12",
+        "independent_checks_pass": true
+      },
+      "decimal_persistence_reload_verification": {
+        "direct_relative_residual": 2.2340441225950345e-30,
+        "correction_relative_residual": 2.001256583915608e-26,
+        "route_difference": 3.213631945635502e-23
+      },
+      "all_repair_gates_pass": true
+    },
+    {
+      "level": 4,
+      "cells": 15360,
+      "nodes": 62049,
+      "raw_native_direct_tip": [
+        0.0151978013843665,
+        -0.113775046518751
+      ],
+      "raw_native_superposition_tip": [
+        0.015197795057471607,
+        -0.11377477270068642
+      ],
+      "raw_native_route_max_abs_difference": 2.738180725631034e-07,
+      "raw_native_route_gate_pass": false,
+      "raw_native_direct_energy_relative": 2.09651829228486e-08,
+      "given_binary64_native_K_refined_route_difference": 2.9922848390719597e-07,
+      "given_binary64_native_K_refined_route_gate_pass": false,
+      "accepted_direct_tip": [
+        0.015197795032875897,
+        -0.11377477160740986
+      ],
+      "accepted_superposition_tip": [
+        0.015197795032875897,
+        -0.11377477160740986
+      ],
+      "accepted_route_difference": 5.379399856834912e-24,
+      "accepted_route_gate_pass": true,
+      "max_correction_from_raw_native_direct": 2.749113491589072e-07,
+      "max_correction_from_raw_native_superposition": 1.0932765980681324e-09,
+      "direct_tip_correction": [
+        -6.351490604294963e-09,
+        2.749113411498749e-07
+      ],
+      "superposition_tip_correction": [
+        -2.4595710884645072e-11,
+        1.0932765664994903e-09
+      ],
+      "native_vs_exact_same_Q2_K_relative_frobenius": 3.87631013259478e-15,
+      "direct_physical_audit": {
+        "nodes": 62049,
+        "cells": 15360,
+        "probe": [
+          6.0,
+          0.2
+        ],
+        "tip_displacement": [
+          0.015197795032875897,
+          -0.11377477160740986
+        ],
+        "website_reference": [
+          0.015225,
+          -0.1152
+        ],
+        "relative_difference_to_website": [
+          0.0017868615516652975,
+          0.012371774241233813
+        ],
+        "clamp_max_abs_displacement": 0.0,
+        "physical_equilibrium": {
+          "method": "Q2 gradients and 3x3 Gauss integration of B^T*(C*epsilon - E*alpha*T/(1-nu)*I) times thickness 0.1 with zero body force and zero free-edge traction.",
+          "free_dof_max_abs_residual": 2.084791568260464e-09,
+          "free_dof_l2_residual": 4.242696939423282e-08,
+          "free_dof_max_residual_over_max_abs_thermal_nodal_force": 1.3861724356135143e-11,
+          "clamp_net_force": [
+            2.3092638912203256e-14,
+            -1.9539925233402755e-14
+          ],
+          "clamp_net_moment_origin": -1.3322676295501878e-15,
+          "clamp_net_force_over_thermal_force_scale": [
+            3.194633841609147e-17,
+            -2.7031517121308163e-17
+          ],
+          "clamp_net_moment_over_thermal_moment_scale": -3.0717633092395636e-19,
+          "max_local_clamp_reaction": 9.10762225703103,
+          "force_scale_EalphaT_over_1_minus_nu_times_area": 722.8571428571428,
+          "max_sampled_physical_stress": 79772.681293603,
+          "strain_energy_uTKu": 12.781877068217195,
+          "thermal_work_uTfth": 12.781877068217188,
+          "energy_balance_relative": 5.558985835710329e-16,
+          "physical_elastic_energy": 0.009961465891409872
+        },
+        "solution_file": "solution.txt",
+        "solution_sha256": "29c6a7399edf6894d40508b1cd9fc632410688e2cbccc52163ccbbf94ea6bdca",
+        "mesh_sha256": "4270c83a60c32ef7fee6141e377d73f1b9ac4f474a7d00c3654da2fde930bc4f",
+        "independent_checks_pass": true
+      },
+      "superposition_physical_audit": {
+        "nodes": 62049,
+        "cells": 15360,
+        "probe": [
+          6.0,
+          0.2
+        ],
+        "tip_displacement": [
+          0.015197795032875897,
+          -0.11377477160740986
+        ],
+        "website_reference": [
+          0.015225,
+          -0.1152
+        ],
+        "relative_difference_to_website": [
+          0.0017868615516652975,
+          0.012371774241233813
+        ],
+        "clamp_max_abs_displacement": 0.0,
+        "physical_equilibrium": {
+          "method": "Q2 gradients and 3x3 Gauss integration of B^T*(C*epsilon - E*alpha*T/(1-nu)*I) times thickness 0.1 with zero body force and zero free-edge traction.",
+          "free_dof_max_abs_residual": 2.084791568260464e-09,
+          "free_dof_l2_residual": 4.242696939423282e-08,
+          "free_dof_max_residual_over_max_abs_thermal_nodal_force": 1.3861724356135143e-11,
+          "clamp_net_force": [
+            2.3092638912203256e-14,
+            -1.9539925233402755e-14
+          ],
+          "clamp_net_moment_origin": -1.3322676295501878e-15,
+          "clamp_net_force_over_thermal_force_scale": [
+            3.194633841609147e-17,
+            -2.7031517121308163e-17
+          ],
+          "clamp_net_moment_over_thermal_moment_scale": -3.0717633092395636e-19,
+          "max_local_clamp_reaction": 9.10762225703103,
+          "force_scale_EalphaT_over_1_minus_nu_times_area": 722.8571428571428,
+          "max_sampled_physical_stress": 79772.681293603,
+          "strain_energy_uTKu": 12.781877068217195,
+          "thermal_work_uTfth": 12.781877068217188,
+          "energy_balance_relative": 5.558985835710329e-16,
+          "physical_elastic_energy": 0.009961465891409872
+        },
+        "solution_file": "solution.txt",
+        "solution_sha256": "29c6a7399edf6894d40508b1cd9fc632410688e2cbccc52163ccbbf94ea6bdca",
+        "mesh_sha256": "4270c83a60c32ef7fee6141e377d73f1b9ac4f474a7d00c3654da2fde930bc4f",
+        "independent_checks_pass": true
+      },
+      "decimal_persistence_reload_verification": {
+        "direct_relative_residual": 1.5994686984198362e-27,
+        "correction_relative_residual": 6.278753238003529e-30,
+        "route_difference": 5.379399856834912e-24
+      },
+      "all_repair_gates_pass": true
+    }
+  ],
+  "finest_accepted_result": {
+    "tip_displacement": [
+      0.015197795032875897,
+      -0.11377477160740986
+    ],
+    "model": "Original fully clamped plane-stress Q2 continuum, clamp-focused15360-cell mesh; native solution plus exact weak-residual roundoff refinement.",
+    "last_component_relative_change": [
+      5.314704627945588e-06,
+      1.4974354763830355e-05
+    ],
+    "last_change_gate_pass": true,
+    "raw_native_superposition_retained": [
+      0.015197795057471607,
+      -0.11377477270068642
+    ],
+    "website_reference_unchanged": [
+      0.015225,
+      -0.1152
+    ],
+    "website_relative_difference": [
+      0.0017868615516652975,
+      0.012371774241233813
+    ]
+  }
+}

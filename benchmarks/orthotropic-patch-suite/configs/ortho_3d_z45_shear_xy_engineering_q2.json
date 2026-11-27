@@ -1,0 +1,182 @@
+{
+  "geometry": {
+    "mesh": "../meshes/cube_hexes_2x2x2.msh",
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-x",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 2,
+        "axis": "+x",
+        "position": 0.99999999,
+        "relative": false
+      },
+      {
+        "id": 3,
+        "axis": "-y",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 4,
+        "axis": "+y",
+        "position": 0.99999999,
+        "relative": false
+      },
+      {
+        "id": 5,
+        "axis": "-z",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 6,
+        "axis": "+z",
+        "position": 0.99999999,
+        "relative": false
+      }
+    ],
+    "advanced": {
+      "normalize_mesh": false
+    }
+  },
+  "space": {
+    "discr_order": 2,
+    "advanced": {
+      "bc_method": "sample"
+    }
+  },
+  "materials": {
+    "type": "HookeLinearElasticity",
+    "elasticity_tensor": [
+      50.0,
+      20.0,
+      12.0,
+      0.15,
+      0.12,
+      0.2,
+      5.0,
+      6.0,
+      7.0
+    ],
+    "fiber_direction": [
+      [
+        0.7071067811865476,
+        -0.7071067811865476,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "contact": {
+    "enabled": false
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "boundary_conditions": {
+    "rhs": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          "(-0.00010500000000000002)*x + (0.00026600000000000007)*y + (0)*z",
+          "(0.00026600000000000007)*x + (-0.00010500000000000002)*y + (0)*z",
+          "(0)*x + (0)*y + (5.3200000000000006e-05)*z"
+        ]
+      }
+    ],
+    "neumann_boundary": [
+      {
+        "id": 2,
+        "value": [
+          0.0,
+          0.007,
+          0.0
+        ]
+      },
+      {
+        "id": 3,
+        "value": [
+          -0.007,
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "id": 4,
+        "value": [
+          0.007,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 5,
+        "value": [
+          -0.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "id": 6,
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "output": {
+    "directory": "../results/ortho_3d_z45_shear_xy_engineering_q2",
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    },
+    "reference": {
+      "solution": [
+        "(-0.00010500000000000002)*x + (0.00026600000000000007)*y + (0)*z",
+        "(0.00026600000000000007)*x + (-0.00010500000000000002)*y + (0)*z",
+        "(0)*x + (0)*y + (5.3200000000000006e-05)*z"
+      ],
+      "gradient": [
+        "-0.00010500000000000002",
+        "0.00026600000000000007",
+        "0",
+        "0.00026600000000000007",
+        "-0.00010500000000000002",
+        "0",
+        "0",
+        "0",
+        "5.3200000000000006e-05"
+      ]
+    },
+    "advanced": {
+      "compute_error": true
+    }
+  }
+}

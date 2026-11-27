@@ -1,0 +1,56 @@
+diff --git a/src/polyfem/solver/NLProblem.cpp b/src/polyfem/solver/NLProblem.cpp
+index 2f8a1a7..ac18462 100644
+--- a/src/polyfem/solver/NLProblem.cpp
++++ b/src/polyfem/solver/NLProblem.cpp
+@@ -313,6 +313,51 @@ namespace polyfem::solver
+ 			return;
+ 		}
+ 
++
++		// COORDINATE_NULLSPACE_FIX: a row constraining one DOF already has an
++		// exact coordinate nullspace. Avoid materializing full SparseQR Q.
++		// Mixed-DOF rows retain the original general QR implementation below.
++		{
++			std::vector<int> row_dof(A.rows(), -1), first_row(full_size_, -1);
++			bool coordinate_only = true;
++			for (int k = 0; k < A.outerSize(); ++k)
++				for (StiffnessMatrix::InnerIterator it(A, k); it; ++it)
++				{
++					if (it.value() == 0) continue;
++					if (row_dof[it.row()] >= 0 && row_dof[it.row()] != it.col()) coordinate_only = false;
++					row_dof[it.row()] = it.col();
++					if (first_row[it.col()] < 0) first_row[it.col()] = it.row();
++				}
++			int rank = 0;
++			for (const int row : first_row) if (row >= 0) ++rank;
++			if (coordinate_only && rank > 0 && rank < full_size_)
++			{
++				num_penalty_constraints_ = A.rows(); reduced_size_ = full_size_ - rank;
++				std::vector<Eigen::Triplet<double>> fixed, free;
++				std::vector<bool> selected(A.rows(), false);
++				P_.resize(A.rows());
++				int i = 0, j = 0;
++				for (int dof = 0; dof < full_size_; ++dof)
++					if (first_row[dof] >= 0)
++					{
++						fixed.emplace_back(dof, i, 1);
++						P_.indices()(i++) = first_row[dof]; selected[first_row[dof]] = true;
++					}
++					else free.emplace_back(dof, j++, 1);
++				for (int row = 0; row < A.rows(); ++row) if (!selected[row]) P_.indices()(i++) = row;
++				Q1_.resize(full_size_, rank); Q1_.setFromTriplets(fixed.begin(), fixed.end());
++				Q2_.resize(full_size_, reduced_size_); Q2_.setFromTriplets(free.begin(), free.end());
++				Q2t_ = Q2_.transpose();
++				R1_ = Q1_.transpose() * A.transpose() * P_;
++				StiffnessMatrix identity = Q2t_ * Q2_;
++				solver_->analyze_pattern(identity, identity.rows()); solver_->factorize(identity);
++				std::vector<std::shared_ptr<Form>> tmp(penalty_forms_.begin(), penalty_forms_.end());
++				penalty_problem_ = std::make_shared<FullNLProblem>(tmp);
++				update_constraint_values();
++				logger().info("Exact coordinate constraint nullspace: {} rows, {} independent fixed DOFs", A.rows(), rank);
++				return;
++			}
++		}
+ 		int constraint_size = A.rows();
+ 		num_penalty_constraints_ = A.rows();
+ #ifdef POLYSOLVE_WITH_SPQR

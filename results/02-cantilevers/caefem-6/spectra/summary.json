@@ -1,0 +1,197 @@
+{
+  "case": {
+    "name": "p6_parallelogram_q2_r3_g20_q8",
+    "problem": 6,
+    "shape": "parallelogram",
+    "level": 3,
+    "gamma": 20,
+    "quadrature": 8,
+    "patch": false,
+    "mesh": "parallelogram_r3.obj",
+    "source_geometry_config": "caefem3_parallelogram_uniform_end_traction_q2_r3.json",
+    "mesh_sha256": "859530a09ac01e99ab80cf1f4629f9a273763f3e55a5bd3d5501b6ea627089a6",
+    "config_sha256": "49adc84f173537adfd0a84f133e7c698a2aa0cac036b4acbb06d73eb0b46b2c0",
+    "plate_definition_sha256": "a2cdc0ce738998f3b99527e1d80d31047fca7a99fad98c8ab03a32f361227311",
+    "distortion_convention": "Source-like reconstruction: internal separators at45 degrees; archived drawings do not dimension that angle."
+  },
+  "route": "Actual native C0IP K and scalar consistent M; mapped native plane-stress preload U; independently integrated geometric H=-G; generalized mathematical eigenanalysis",
+  "source_frequency_Hz": 89.096,
+  "source_critical_load": 11.42,
+  "frequencies_Hz": [
+    89.31215257849455,
+    560.4920828899384,
+    1573.0125928322266,
+    3093.570085340752,
+    5140.074385565073,
+    5177.22499597914
+  ],
+  "critical_loads": [
+    11.457356547887828,
+    103.38817129797299,
+    288.70212390251623,
+    570.3052157182593,
+    952.5433903375978,
+    1441.2012202515766
+  ],
+  "first_frequency_relative_source_gap": 0.0024260637794575324,
+  "first_buckling_relative_source_gap": 0.0032711513036627338,
+  "degrees_of_freedom": 1649,
+  "free_degrees_of_freedom": 1632,
+  "metrics": {
+    "area": 1.2000000000000288,
+    "volume": 0.12000000000000288,
+    "minimum_jacobian": 0.000703379819057446,
+    "average_native_prestress": [
+      -50.000000000204025,
+      -0.07926433671043773,
+      -3.076645957481405e-11
+    ],
+    "position_reproduction_error": 2.6645352591003757e-15,
+    "gradient_reproduction_error": 3.476072137358553e-13,
+    "quadrature_per_axis": 10,
+    "node_bijection_max_abs_error": 0.0,
+    "native_plate_membrane_connectivity_identical_after_mapping": true,
+    "mass_sum": 3.046572000000001e-05,
+    "physical_mass": 3.046572e-05,
+    "mass_area_moments": [
+      1.2000000000000004,
+      3.600000000000001,
+      4.0922276553448374e-17,
+      14.400000000000011,
+      0.0039999999999999975,
+      -1.042605772062379e-18
+    ],
+    "mass_area_moment_targets": [
+      1.2,
+      3.6,
+      0.0,
+      14.4,
+      0.004,
+      0.0
+    ],
+    "mass_area_moment_max_error": 1.0658141036401503e-14,
+    "native_mass_vs_independent_q10_relative_difference": 1.267407462295819e-15,
+    "K_symmetry_relative": 7.011732365910329e-17,
+    "M_symmetry_relative": 3.819174947265782e-17,
+    "H_symmetry_relative": 7.145218603122063e-17,
+    "q8_q10_H_relative_difference": 2.879039783567028e-14,
+    "old_q6_H_vs_current_q10_relative_difference": 3.035375023437624e-14,
+    "native_prestress_equilibrium": {
+      "clamp_reaction": [
+        1.0000000000063405,
+        1.353417378169297e-12
+      ],
+      "end_resultant": [
+        -1.0000000000000067,
+        -5.412337245047638e-16
+      ],
+      "interior_residual_max": 5.093217514406945e-13,
+      "end_moment": -8.614636781700824e-15,
+      "clamp_displacement_max": 0.0
+    },
+    "x_transpose_H_x": 6.000000000024714,
+    "axial_virtual_work_target_P0_L": 6.0,
+    "axial_virtual_work_relative_error": 4.118927421359331e-12,
+    "H_constant_null_relative": 6.989713024736666e-18,
+    "modal_eigen_residual_relative": [
+      1.2577438179806367e-30,
+      3.723622484763658e-27,
+      8.309425373977914e-31,
+      1.37621312718908e-32,
+      3.436163786196433e-29,
+      2.669500648317564e-29
+    ],
+    "buckling_eigen_residual_relative": [
+      3.752193070405269e-25,
+      2.087392262446195e-25,
+      3.406878670641833e-26,
+      5.160273586497852e-27,
+      3.8145001651492695e-28,
+      2.837951208685118e-28
+    ],
+    "modal_M_orthogonality_max_error": 1.8097228397579178e-09,
+    "buckling_K_orthogonality_max_error": 3.2254488063424192e-09,
+    "residual_arithmetic": "Decimal50 on exact binary64 entries and preserved decimal vectors; unchanged 1e-6 relative residual acceptance gate.",
+    "initial_binary64_eigensolver": {
+      "modal_residual": [
+        6.882329347963838e-05,
+        1.9012038210650704e-06,
+        2.727347636702179e-07,
+        7.193236737525048e-08,
+        2.729797871858739e-08,
+        1.9297394173084632e-08
+      ],
+      "buckling_residual": [
+        0.0002495942962775565,
+        1.7796552478364314e-05,
+        2.521129957413799e-05,
+        2.5064846510355847e-05,
+        3.348827278644691e-05,
+        3.129759975223896e-05
+      ],
+      "modal_eigenvalues": [
+        314907.08321659965,
+        12402198.532567363,
+        97684157.17465694,
+        377815398.90123135,
+        1043034189.6573834,
+        1058166029.3125799
+      ],
+      "critical_loads": [
+        11.457399426204674,
+        103.38818138603877,
+        288.7021233914072,
+        570.3052092018291,
+        952.5433364161827,
+        1441.2010961079645
+      ]
+    },
+    "final_binary64_vector_copy_modal_residual": [
+      3.4515381657207944e-05,
+      7.807552205038445e-07,
+      1.0571410757839725e-07,
+      2.6473596313949344e-08,
+      9.712748705869399e-09,
+      8.448505646154396e-09
+    ],
+    "final_binary64_vector_copy_buckling_residual": [
+      5.210069088027373e-06,
+      5.505636790403226e-07,
+      8.262541705868758e-08,
+      3.216205606719538e-08,
+      1.1839039258507011e-08,
+      6.638840731206584e-09
+    ],
+    "density4_first_frequency": 44.656076289247274,
+    "density_scaling_relative_error": 0.0,
+    "native_M_positive_definite": true,
+    "constrained_native_K_positive_definite": true
+  },
+  "checks": {
+    "native_K_M_independently_verified": true,
+    "mesh_node_and_local_connectivity_mapping": true,
+    "physical_area_and_volume": true,
+    "positive_jacobian": true,
+    "coordinate_reproduction": true,
+    "native_mass_quadrature": true,
+    "physical_mass_and_moments": true,
+    "matrix_symmetry": true,
+    "native_preload_force_balance": true,
+    "native_preload_zero_moment": true,
+    "native_preload_clamped": true,
+    "preload_axial_virtual_work": true,
+    "geometric_quadrature": true,
+    "old_native_prestress_G_crosscheck": true,
+    "geometric_constant_null": true,
+    "positive_frequencies_and_buckling_loads": true,
+    "eigen_residuals": true,
+    "modal_mass_orthogonality": true,
+    "buckling_stiffness_orthogonality": true,
+    "density_scaling": true
+  },
+  "all_checks_pass": true,
+  "mass_definition": "One scalar transverse displacement per Q2 node: rho*t integral(Ni*Nj)dA; no independent rotations and no rotary inertia.",
+  "constraints": "Only exported strong_w_constraints eliminated. Native K already includes symmetric Nitsche clamped-slope terms.",
+  "preload_definition": "Native 2D plane-stress clamped membrane on identical mesh, uniform dead axial traction -50 at x=6, physical thickness0.1, resultant P0=1.",
+  "geometric_definition": "H=-integral(t*grad(Ni)^T*sigma(native U)*grad(Nj))dA; K phi=lambda H phi; critical physical load=P0*lambda."
+}

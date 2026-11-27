@@ -1,0 +1,133 @@
+{
+  "problem": 2,
+  "refinement": 2,
+  "status": "computed_native_generalized_eigenproblem",
+  "source_modal_reference_hz": 178.0,
+  "frequencies_hz": [
+    178.14472843651524,
+    1111.1294632659913,
+    3088.0036541952873,
+    5987.189029641211,
+    8274.453973260102,
+    9765.590181462128
+  ],
+  "first_reference_difference": 0.0008130811040181207,
+  "nodes": 441,
+  "dofs": 882,
+  "fixed_nodes": [
+    0,
+    3,
+    7,
+    148,
+    151,
+    246,
+    249,
+    344,
+    347
+  ],
+  "free_dofs": 864,
+  "mass_route": "M_scalar = (PolyFEM Helmholtz(k=0) - PolyFEM Helmholtz(k=10))/100; physical M = rho * thickness * kron(M_scalar,I2). K=thickness*native plane-stress Hooke K.",
+  "rho": 0.000253881,
+  "thickness": 0.1,
+  "physical_total_mass": 3.046572000000001e-05,
+  "expected_total_mass": 3.0465720000000003e-05,
+  "mass_moments_measured": {
+    "area": 1.2000000000000002,
+    "x_first_moment": 3.599999999999999,
+    "y_first_moment": 3.1008182133085427e-17,
+    "x_second_moment": 14.399999999999995,
+    "y_second_moment": 0.003999999999999992,
+    "xy_moment": 1.3010426069826053e-16
+  },
+  "mass_moments_expected": {
+    "area": 1.2,
+    "x_first_moment": 3.6,
+    "y_first_moment": 0.0,
+    "x_second_moment": 14.4,
+    "y_second_moment": 0.004,
+    "xy_moment": 0.0
+  },
+  "mass_moments_max_abs_error": 5.329070518200751e-15,
+  "mass_symmetry_relative": 0.0,
+  "K_symmetry_relative": 7.870278579278976e-18,
+  "mass_min_eigenvalue": 3.345781623834844e-09,
+  "native_coordinate_order_equal": true,
+  "affine_energy": 1318681.3186813947,
+  "affine_energy_expected_plane_stress": 1318681.3186813185,
+  "affine_energy_relative_difference": 5.773159728050814e-14,
+  "rigid_field_K_residual_relative": [
+    2.4757160358680865e-18,
+    7.358863452522986e-18,
+    8.239088941350686e-18
+  ],
+  "eigen_residual_relative": [
+    1.4786847632456185e-08,
+    2.4484987294499364e-09,
+    5.218244992686315e-10,
+    3.0242777443047764e-10,
+    1.9958632883816452e-10,
+    2.0182690809066245e-10
+  ],
+  "M_orthonormality_max_abs_error": 6.661338147750939e-16,
+  "first_mode_y_mass_energy_fraction": 0.999570486344129,
+  "runs": [
+    {
+      "case_id": "p2_q2_r2_HookeLinearElasticity",
+      "problem": 2,
+      "refinement": 2,
+      "form": "HookeLinearElasticity",
+      "k": null,
+      "config": "input.json",
+      "config_sha256": "a689d3c5145ab7145daf0feea9d5c80e5a6935205d3a488cad0ab4a9b9281295",
+      "mesh": "trapezoidal_r2.obj",
+      "mesh_sha256": "3cfe451ab3e8f2ee4b043ebbe8e512a7dea2e5253dba19d711d2b2b23256d92b",
+      "exe_sha256": "2f60356c3e037f541342e1e38b8d7d87abebc9185d0d3a44eecf61503ccb42b7",
+      "returncode": 0,
+      "elapsed_seconds": 10.459569215774536
+    },
+    {
+      "case_id": "p2_q2_r2_Helmholtz_k0",
+      "problem": 2,
+      "refinement": 2,
+      "form": "Helmholtz",
+      "k": 0,
+      "config": "input.json",
+      "config_sha256": "fc731895218240e4051747589c182fe5243223bcf86049c74d5babe0687ed1ae",
+      "mesh": "trapezoidal_r2.obj",
+      "mesh_sha256": "3cfe451ab3e8f2ee4b043ebbe8e512a7dea2e5253dba19d711d2b2b23256d92b",
+      "exe_sha256": "2f60356c3e037f541342e1e38b8d7d87abebc9185d0d3a44eecf61503ccb42b7",
+      "returncode": 0,
+      "elapsed_seconds": 10.579604864120483
+    },
+    {
+      "case_id": "p2_q2_r2_Helmholtz_k10",
+      "problem": 2,
+      "refinement": 2,
+      "form": "Helmholtz",
+      "k": 10,
+      "config": "input.json",
+      "config_sha256": "9d59c9eabf0a8143a7de8b9b85597de63d83fc1b86effd59e56dfab4b4e43607",
+      "mesh": "trapezoidal_r2.obj",
+      "mesh_sha256": "3cfe451ab3e8f2ee4b043ebbe8e512a7dea2e5253dba19d711d2b2b23256d92b",
+      "exe_sha256": "2f60356c3e037f541342e1e38b8d7d87abebc9185d0d3a44eecf61503ccb42b7",
+      "returncode": 0,
+      "elapsed_seconds": 12.768024921417236
+    },
+    {
+      "case_id": "p2_q2_r2_Helmholtz_k20",
+      "problem": 2,
+      "refinement": 2,
+      "form": "Helmholtz",
+      "k": 20,
+      "config": "input.json",
+      "config_sha256": "519b9bf2f4ebfd1894843d252ba3a077906c59054eeaaa1a4db0691f29c9ce67",
+      "mesh": "trapezoidal_r2.obj",
+      "mesh_sha256": "3cfe451ab3e8f2ee4b043ebbe8e512a7dea2e5253dba19d711d2b2b23256d92b",
+      "exe_sha256": "2f60356c3e037f541342e1e38b8d7d87abebc9185d0d3a44eecf61503ccb42b7",
+      "returncode": 0,
+      "elapsed_seconds": 17.884510278701782
+    }
+  ],
+  "k10_k20_mass_relative_difference": 2.0576271664778892e-14,
+  "fourfold_density_frequency_half_max_relative_difference": 4.2497672048114055e-12
+}

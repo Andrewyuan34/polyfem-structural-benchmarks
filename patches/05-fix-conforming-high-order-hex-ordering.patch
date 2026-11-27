@@ -1,0 +1,49 @@
+diff --git a/src/polyfem/basis/LagrangeBasis3d.cpp b/src/polyfem/basis/LagrangeBasis3d.cpp
+index 98785cb..d2f94fa 100644
+--- a/src/polyfem/basis/LagrangeBasis3d.cpp
++++ b/src/polyfem/basis/LagrangeBasis3d.cpp
+@@ -584,6 +584,44 @@ namespace
+ 		}
+ 
+ 		assert(res.size() == size_t(8 + n_edge_nodes + n_face_nodes + n_cell_nodes));
++		// HEX_NODE_ORDER_FIX: primitive traversal does not use the autogen Q3
++		// edge/face orientation. Match conforming nodal IDs to the trilinearly
++		// mapped autogen coordinates before creating the basis functions.
++		// Nonconforming virtual-node paths and serendipity are outside this fix.
++		if (q >= 3 && !serendipity && mesh.is_conforming()
++			&& std::all_of(res.begin(), res.end(), [](int id) { return id >= 0; }))
++		{
++			Eigen::MatrixXd local_nodes;
++			autogen::q_nodes_3d(q, local_nodes);
++			if (local_nodes.rows() != int(res.size()))
++				throw std::runtime_error("Hex nodal basis dimension mismatch");
++			std::vector<int> reordered(res.size(), -1);
++			std::vector<bool> used(res.size(), false);
++			const int corners[8][3] = {{0,0,0},{1,0,0},{1,1,0},{0,1,0},{0,0,1},{1,0,1},{1,1,1},{0,1,1}};
++			for (int i = 0; i < local_nodes.rows(); ++i)
++			{
++				Eigen::RowVector3d target = Eigen::RowVector3d::Zero();
++				for (int a = 0; a < 8; ++a)
++				{
++					double w = 1;
++					for (int d = 0; d < 3; ++d)
++						w *= corners[a][d] ? local_nodes(i,d) : 1-local_nodes(i,d);
++					target += w * mesh.point(v[a]);
++				}
++				double best = std::numeric_limits<double>::infinity();
++				int best_j = -1;
++				for (int j = 0; j < int(res.size()); ++j)
++				{
++					if (used[j]) continue;
++					const double d2 = (nodes.node_position(res[j]) - target).squaredNorm();
++					if (d2 < best) { best = d2; best_j = j; }
++				}
++				if (best_j < 0 || best > 1e-20 * std::max(1.0, target.squaredNorm()))
++					throw std::runtime_error("Cannot match conforming hex basis node");
++				reordered[i] = res[best_j]; used[best_j] = true;
++			}
++			res.swap(reordered);
++		}
+ 	}
+ 
+ 	void prism_local_to_global(const int p, const int q, const Mesh3D &mesh, int c, const Eigen::VectorXi &discr_order, std::vector<int> &res, MeshNodes &nodes)

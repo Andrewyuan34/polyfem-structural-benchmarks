@@ -1,0 +1,29 @@
+{
+  "case_id": "caefem4_n6_p3_q5",
+  "passed": true,
+  "checks": {
+    "native_pipeline": true,
+    "embedding_2_in_3": true,
+    "export_shapes": true,
+    "finite_coefficients": true,
+    "quadrature_points": true,
+    "symmetric_stiffness": true,
+    "sample_evaluation": true,
+    "independent_equilibrium": true,
+    "symmetric_end_loading": true,
+    "unit_transverse_resultant": true,
+    "positive_bending_deflection": true,
+    "work_energy": true
+  },
+  "metrics": {
+    "stiffness_symmetry_relative_linf": 9.806906767082761e-17,
+    "independent_sample_reconstruction_linf": 5.551115123125783e-16,
+    "exported_matrix_energy": 0.2120957507285546,
+    "independent_free_residual_linf": 1.5223236005112994e-09,
+    "tip_corner_A": 0.42419150158132085,
+    "tip_corner_B": 0.42419150158131647,
+    "beam_target": 0.432,
+    "beam_target_relative_difference": -0.01807522782101656
+  },
+  "verifier": "independent SciPy evaluation of native exported matrix and coefficients; no other FEM software"
+}

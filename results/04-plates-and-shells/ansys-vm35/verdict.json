@@ -1,0 +1,21 @@
+{
+  "case": "h5_p2_q4",
+  "control": null,
+  "values": {
+    "free_end_centerline_uz_in": 0.7500000000173885,
+    "free_end_centerline_ux_in": 0.015000000000000123,
+    "source_top_node1_sigma_x_psi": 7500.000000714045
+  },
+  "passed": true,
+  "gates": {
+    "reference": true,
+    "K": true,
+    "f": true,
+    "weak_balance": true,
+    "independent_solution": true,
+    "full_field": true,
+    "layer_stress": true,
+    "true_energy": true,
+    "constraints": true
+  }
+}

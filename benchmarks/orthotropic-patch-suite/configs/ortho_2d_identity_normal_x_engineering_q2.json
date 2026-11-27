@@ -1,0 +1,122 @@
+{
+  "geometry": {
+    "mesh": "../meshes/square_quads_2x2.msh",
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-x",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 2,
+        "axis": "+x",
+        "position": 0.99999999,
+        "relative": false
+      },
+      {
+        "id": 3,
+        "axis": "-y",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 4,
+        "axis": "+y",
+        "position": 0.99999999,
+        "relative": false
+      }
+    ],
+    "advanced": {
+      "normalize_mesh": false
+    }
+  },
+  "space": {
+    "discr_order": 2,
+    "advanced": {
+      "bc_method": "sample"
+    }
+  },
+  "materials": {
+    "type": "HookeLinearElasticity",
+    "elasticity_tensor": [
+      50.0,
+      20.0,
+      0.15,
+      7.0
+    ],
+    "fiber_direction": []
+  },
+  "contact": {
+    "enabled": false
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "boundary_conditions": {
+    "rhs": [
+      0.0,
+      0.0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          "(0.00014000000000000001)*x + (0)*y",
+          "(0)*x + (-2.1000000000000002e-05)*y"
+        ]
+      }
+    ],
+    "neumann_boundary": [
+      {
+        "id": 2,
+        "value": [
+          0.007,
+          0.0
+        ]
+      },
+      {
+        "id": 3,
+        "value": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "id": 4,
+        "value": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "output": {
+    "directory": "../results/ortho_2d_identity_normal_x_engineering_q2",
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    },
+    "reference": {
+      "solution": [
+        "(0.00014000000000000001)*x + (0)*y",
+        "(0)*x + (-2.1000000000000002e-05)*y"
+      ],
+      "gradient": [
+        "0.00014000000000000001",
+        "0",
+        "0",
+        "-2.1000000000000002e-05"
+      ]
+    },
+    "advanced": {
+      "compute_error": true
+    }
+  }
+}

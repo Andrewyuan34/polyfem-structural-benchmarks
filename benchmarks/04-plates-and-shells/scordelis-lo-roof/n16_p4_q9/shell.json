@@ -1,0 +1,47 @@
+{
+  "surface": "cylinder",
+  "radius": 25,
+  "thickness": 0.25,
+  "sample_resolution": 32,
+  "dirichlet_edges": [
+    {
+      "axis": 0,
+      "side": "min",
+      "components": [
+        0
+      ],
+      "slope_components": [
+        1,
+        2
+      ]
+    },
+    {
+      "axis": 0,
+      "side": "max",
+      "components": [
+        1,
+        2
+      ]
+    },
+    {
+      "axis": 1,
+      "side": "min",
+      "components": [
+        1
+      ],
+      "slope_components": [
+        0,
+        2
+      ]
+    }
+  ],
+  "surface_tractions": [
+    {
+      "value": [
+        0,
+        0,
+        -90
+      ]
+    }
+  ]
+}

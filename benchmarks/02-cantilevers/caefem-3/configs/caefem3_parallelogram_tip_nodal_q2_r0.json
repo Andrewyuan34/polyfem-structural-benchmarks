@@ -1,0 +1,81 @@
+{
+  "geometry": {
+    "mesh": "../meshes/parallelogram_r0.obj",
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-x",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 2,
+        "axis": "x",
+        "position": 5.99999999,
+        "relative": false
+      }
+    ],
+    "point_selection": [
+      {
+        "id": 3,
+        "center": [
+          6.0,
+          0.1
+        ],
+        "radius": 1e-08,
+        "relative": false
+      }
+    ]
+  },
+  "space": {
+    "discr_order": 2
+  },
+  "materials": {
+    "type": "HookeLinearElasticity",
+    "E": 10000000.0,
+    "nu": 0.3
+  },
+  "boundary_conditions": {
+    "rhs": [
+      0,
+      0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "nodal_neumann_boundary": [
+      {
+        "id": 3,
+        "value": [
+          0,
+          10.0
+        ]
+      }
+    ]
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    },
+    "paraview": {
+      "file_name": "beam.vtu",
+      "high_order_mesh": true
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "model": "linear_euler_bernoulli_beam",
+  "label": "sharp_tip",
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "frame": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "length": 1.0,
+  "elements": 8,
+  "section": {
+    "A": 0.00049,
+    "Iyy": 2.7653486394557852e-08,
+    "Izz": 1.6896333333333337e-07,
+    "J": 5.183333333333334e-09,
+    "E": 200000000000.0,
+    "nu": 0.25
+  },
+  "strain0": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "dirichlet": [
+    {
+      "s": 0,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "nodal_loads": [
+    {
+      "s": 1,
+      "force_global": [
+        10000,
+        50,
+        100
+      ],
+      "moment_global": [
+        -10,
+        0,
+        0
+      ]
+    }
+  ],
+  "line_force_global": [
+    0,
+    0,
+    0
+  ],
+  "line_moment_global": [
+    0,
+    0,
+    0
+  ],
+  "probes": [
+    {
+      "name": "s0",
+      "s": 0
+    },
+    {
+      "name": "s0.25",
+      "s": 0.25
+    },
+    {
+      "name": "s0.5",
+      "s": 0.5
+    },
+    {
+      "name": "s0.75",
+      "s": 0.75
+    },
+    {
+      "name": "s1",
+      "s": 1
+    }
+  ],
+  "analysis": "static",
+  "density": 8000.0,
+  "shear_center_y": 0.0,
+  "shear_center_z": 0.014823449196601446,
+  "mode_count": 20
+}

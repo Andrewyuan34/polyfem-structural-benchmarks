@@ -1,0 +1,87 @@
+{
+  "geometry": {
+    "mesh": "clamp_focused_q2_n4.msh",
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-x",
+        "position": 1e-09
+      },
+      {
+        "id": 2,
+        "axis": "+x",
+        "position": 5.999999999
+      },
+      {
+        "id": 3,
+        "axis": "-y",
+        "position": 1e-09
+      },
+      {
+        "id": 4,
+        "axis": "+y",
+        "position": 0.199999999
+      }
+    ]
+  },
+  "materials": {
+    "type": "HookeLinearElasticity",
+    "E": 10000000.0,
+    "nu": 0.3
+  },
+  "space": {
+    "discr_order": 2
+  },
+  "boundary_conditions": {
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "rhs": [
+      0,
+      90357.14285714284
+    ],
+    "normal_aligned_neumann_boundary": [
+      {
+        "id": 2,
+        "value": "180.71428571428569*(100+500*y)"
+      },
+      {
+        "id": 3,
+        "value": "180.71428571428569*(100+500*y)"
+      },
+      {
+        "id": 4,
+        "value": "180.71428571428569*(100+500*y)"
+      }
+    ]
+  },
+  "contact": {
+    "enabled": false
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "full_mat": "full.mtx",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    },
+    "paraview": {},
+    "advanced": {
+      "compute_error": false
+    }
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SparseLU"
+    }
+  }
+}

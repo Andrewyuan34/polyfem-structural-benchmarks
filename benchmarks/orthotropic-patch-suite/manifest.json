@@ -1,0 +1,3570 @@
+{
+  "schema_version": 1,
+  "family": "orthotropic_patch",
+  "description": "Mixed-boundary linear orthotropic patch benchmarks with exact affine solutions",
+  "generator": "generate.py",
+  "units": {
+    "length": "m",
+    "stress": "Pa"
+  },
+  "engineering_constants": {
+    "E_x_E_y_E_z": [
+      50.0,
+      20.0,
+      12.0
+    ],
+    "nu_xy_nu_xz_nu_yz": [
+      0.15,
+      0.12,
+      0.2
+    ],
+    "G_yz_G_xz_G_xy": [
+      5.0,
+      6.0,
+      7.0
+    ]
+  },
+  "stress_amplitude": 0.007,
+  "compliance_cholesky_diagonal": {
+    "2": [
+      0.1414213562373095,
+      0.22259829289552066,
+      0.3779644730092272
+    ],
+    "3": [
+      0.1414213562373095,
+      0.22259829289552066,
+      0.2843927681083049,
+      0.4472135954999579,
+      0.408248290463863,
+      0.3779644730092272
+    ]
+  },
+  "rotation_convention": "R columns are material axes in global coordinates; sigma_m=R^T sigma_g R; epsilon_g=R epsilon_m R^T",
+  "reference_derivation": "epsilon_x=sigma_x/E_x-nu_xy*sigma_y/E_x-nu_xz*sigma_z/E_x; reciprocal terms ensure symmetric compliance; gamma_ij=tau_ij/G_ij; epsilon_ij=gamma_ij/2. 2D is plane stress.",
+  "boundary_conditions": "Prescribe exact u=epsilon*x only on x=0; prescribe constant traction sigma*n on every other exterior face; zero body force.",
+  "coverage": [
+    "2D three independent stress modes, Q1 and Q2",
+    "3D six independent stress modes, Q1 and Q2, identity/z45/axis37",
+    "Engineering versus packed stiffness, mixed stress, with unrotated 3D controls",
+    "Analytic nodal displacement and integrated error norms"
+  ],
+  "cases": [
+    {
+      "case_id": "ortho_2d_identity_normal_x_engineering_q1",
+      "config": "configs/ortho_2d_identity_normal_x_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 2,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00014000000000000001,
+          0.0
+        ],
+        [
+          0.0,
+          -2.1000000000000002e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_x",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.900000000000001e-07,
+      "mesh_elements": 4,
+      "expected_basis_nodes": 9,
+      "output_directory": "results/ortho_2d_identity_normal_x_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_2d_identity_normal_x_engineering_q2",
+      "config": "configs/ortho_2d_identity_normal_x_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 2,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00014000000000000001,
+          0.0
+        ],
+        [
+          0.0,
+          -2.1000000000000002e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_x",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.900000000000001e-07,
+      "mesh_elements": 4,
+      "expected_basis_nodes": 25,
+      "output_directory": "results/ortho_2d_identity_normal_x_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_2d_identity_normal_y_engineering_q1",
+      "config": "configs/ortho_2d_identity_normal_y_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 2,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -2.1000000000000002e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.00035000000000000005
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_y",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.007
+        ]
+      ],
+      "reference_strain_energy": 1.2250000000000001e-06,
+      "mesh_elements": 4,
+      "expected_basis_nodes": 9,
+      "output_directory": "results/ortho_2d_identity_normal_y_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_2d_identity_normal_y_engineering_q2",
+      "config": "configs/ortho_2d_identity_normal_y_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 2,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -2.1000000000000002e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.00035000000000000005
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_y",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.007
+        ]
+      ],
+      "reference_strain_energy": 1.2250000000000001e-06,
+      "mesh_elements": 4,
+      "expected_basis_nodes": 25,
+      "output_directory": "results/ortho_2d_identity_normal_y_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_2d_identity_shear_xy_engineering_q1",
+      "config": "configs/ortho_2d_identity_shear_xy_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 2,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0005
+        ],
+        [
+          0.0005,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xy",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.007
+        ],
+        [
+          0.007,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 3.5e-06,
+      "mesh_elements": 4,
+      "expected_basis_nodes": 9,
+      "output_directory": "results/ortho_2d_identity_shear_xy_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_2d_identity_shear_xy_engineering_q2",
+      "config": "configs/ortho_2d_identity_shear_xy_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 2,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0005
+        ],
+        [
+          0.0005,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xy",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.007
+        ],
+        [
+          0.007,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 3.5e-06,
+      "mesh_elements": 4,
+      "expected_basis_nodes": 25,
+      "output_directory": "results/ortho_2d_identity_shear_xy_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_2d_identity_mixed_engineering_q1",
+      "config": "configs/ortho_2d_identity_mixed_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 2,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00015050000000000003,
+          0.0003
+        ],
+        [
+          0.0003,
+          -0.00019600000000000002
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042
+        ],
+        [
+          0.0042,
+          -0.0035
+        ]
+      ],
+      "reference_strain_energy": 2.12975e-06,
+      "mesh_elements": 4,
+      "expected_basis_nodes": 9,
+      "output_directory": "results/ortho_2d_identity_mixed_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_2d_identity_mixed_engineering_q2",
+      "config": "configs/ortho_2d_identity_mixed_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 2,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00015050000000000003,
+          0.0003
+        ],
+        [
+          0.0003,
+          -0.00019600000000000002
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042
+        ],
+        [
+          0.0042,
+          -0.0035
+        ]
+      ],
+      "reference_strain_energy": 2.12975e-06,
+      "mesh_elements": 4,
+      "expected_basis_nodes": 25,
+      "output_directory": "results/ortho_2d_identity_mixed_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_2d_identity_mixed_packed_q1",
+      "config": "configs/ortho_2d_identity_mixed_packed_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 2,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00015050000000000003,
+          0.0003
+        ],
+        [
+          0.0003,
+          -0.00019600000000000002
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "identity",
+      "material_encoding": "packed",
+      "material_rotation": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042
+        ],
+        [
+          0.0042,
+          -0.0035
+        ]
+      ],
+      "reference_strain_energy": 2.12975e-06,
+      "mesh_elements": 4,
+      "expected_basis_nodes": 9,
+      "output_directory": "results/ortho_2d_identity_mixed_packed_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_2d_identity_mixed_packed_q2",
+      "config": "configs/ortho_2d_identity_mixed_packed_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 2,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00015050000000000003,
+          0.0003
+        ],
+        [
+          0.0003,
+          -0.00019600000000000002
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "identity",
+      "material_encoding": "packed",
+      "material_rotation": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042
+        ],
+        [
+          0.0042,
+          -0.0035
+        ]
+      ],
+      "reference_strain_energy": 2.12975e-06,
+      "mesh_elements": 4,
+      "expected_basis_nodes": 25,
+      "output_directory": "results/ortho_2d_identity_mixed_packed_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_normal_x_engineering_q1",
+      "config": "configs/ortho_3d_identity_normal_x_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00014000000000000001,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -2.1000000000000002e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.68e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_x",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.900000000000001e-07,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_identity_normal_x_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_normal_x_engineering_q2",
+      "config": "configs/ortho_3d_identity_normal_x_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00014000000000000001,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -2.1000000000000002e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.68e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_x",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.900000000000001e-07,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_identity_normal_x_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_normal_y_engineering_q1",
+      "config": "configs/ortho_3d_identity_normal_y_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -2.1000000000000002e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.00035000000000000005,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -7.000000000000001e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_y",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.2250000000000001e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_identity_normal_y_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_normal_y_engineering_q2",
+      "config": "configs/ortho_3d_identity_normal_y_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -2.1000000000000002e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.00035000000000000005,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -7.000000000000001e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_y",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.2250000000000001e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_identity_normal_y_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_normal_z_engineering_q1",
+      "config": "configs/ortho_3d_identity_normal_z_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -1.68e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -7.000000000000001e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0005833333333333333
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_z",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ]
+      ],
+      "reference_strain_energy": 2.0416666666666665e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_identity_normal_z_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_normal_z_engineering_q2",
+      "config": "configs/ortho_3d_identity_normal_z_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -1.68e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -7.000000000000001e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0005833333333333333
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_z",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ]
+      ],
+      "reference_strain_energy": 2.0416666666666665e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_identity_normal_z_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_shear_yz_engineering_q1",
+      "config": "configs/ortho_3d_identity_shear_yz_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0007000000000000001
+        ],
+        [
+          0.0,
+          0.0007000000000000001,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_yz",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.9000000000000005e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_identity_shear_yz_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_shear_yz_engineering_q2",
+      "config": "configs/ortho_3d_identity_shear_yz_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0007000000000000001
+        ],
+        [
+          0.0,
+          0.0007000000000000001,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_yz",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.9000000000000005e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_identity_shear_yz_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_shear_xz_engineering_q1",
+      "config": "configs/ortho_3d_identity_shear_xz_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0,
+          0.0005833333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0005833333333333333,
+          0.0,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xz",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.083333333333333e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_identity_shear_xz_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_shear_xz_engineering_q2",
+      "config": "configs/ortho_3d_identity_shear_xz_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0,
+          0.0005833333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0005833333333333333,
+          0.0,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xz",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.083333333333333e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_identity_shear_xz_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_shear_xy_engineering_q1",
+      "config": "configs/ortho_3d_identity_shear_xy_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0005,
+          0.0
+        ],
+        [
+          0.0005,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xy",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 3.5e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_identity_shear_xy_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_shear_xy_engineering_q2",
+      "config": "configs/ortho_3d_identity_shear_xy_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0005,
+          0.0
+        ],
+        [
+          0.0005,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xy",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 3.5e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_identity_shear_xy_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_normal_x_engineering_q1",
+      "config": "configs/ortho_3d_z45_normal_x_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0003620000000000001,
+          -5.25e-05,
+          0.0
+        ],
+        [
+          -5.25e-05,
+          -0.00013800000000000002,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -4.3400000000000005e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_x",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.2670000000000005e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_z45_normal_x_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_normal_x_engineering_q2",
+      "config": "configs/ortho_3d_z45_normal_x_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0003620000000000001,
+          -5.25e-05,
+          0.0
+        ],
+        [
+          -5.25e-05,
+          -0.00013800000000000002,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -4.3400000000000005e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_x",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.2670000000000005e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_z45_normal_x_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_normal_y_engineering_q1",
+      "config": "configs/ortho_3d_z45_normal_y_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -0.00013800000000000002,
+          -5.25e-05,
+          0.0
+        ],
+        [
+          -5.25e-05,
+          0.0003620000000000001,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -4.3400000000000005e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_y",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.2670000000000005e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_z45_normal_y_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_normal_y_engineering_q2",
+      "config": "configs/ortho_3d_z45_normal_y_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -0.00013800000000000002,
+          -5.25e-05,
+          0.0
+        ],
+        [
+          -5.25e-05,
+          0.0003620000000000001,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -4.3400000000000005e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_y",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.2670000000000005e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_z45_normal_y_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_normal_z_engineering_q1",
+      "config": "configs/ortho_3d_z45_normal_z_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -4.3400000000000005e-05,
+          2.6600000000000003e-05,
+          0.0
+        ],
+        [
+          2.6600000000000003e-05,
+          -4.3400000000000005e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0005833333333333333
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_z",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ]
+      ],
+      "reference_strain_energy": 2.0416666666666665e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_z45_normal_z_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_normal_z_engineering_q2",
+      "config": "configs/ortho_3d_z45_normal_z_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -4.3400000000000005e-05,
+          2.6600000000000003e-05,
+          0.0
+        ],
+        [
+          2.6600000000000003e-05,
+          -4.3400000000000005e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0005833333333333333
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_z",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ]
+      ],
+      "reference_strain_energy": 2.0416666666666665e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_z45_normal_z_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_shear_yz_engineering_q1",
+      "config": "configs/ortho_3d_z45_shear_yz_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0,
+          -5.833333333333336e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0006416666666666669
+        ],
+        [
+          -5.833333333333336e-05,
+          0.0006416666666666669,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_yz",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.491666666666669e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_z45_shear_yz_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_shear_yz_engineering_q2",
+      "config": "configs/ortho_3d_z45_shear_yz_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0,
+          -5.833333333333336e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0006416666666666669
+        ],
+        [
+          -5.833333333333336e-05,
+          0.0006416666666666669,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_yz",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.491666666666669e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_z45_shear_yz_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_shear_xz_engineering_q1",
+      "config": "configs/ortho_3d_z45_shear_xz_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0,
+          0.0006416666666666669
+        ],
+        [
+          0.0,
+          0.0,
+          -5.833333333333336e-05
+        ],
+        [
+          0.0006416666666666669,
+          -5.833333333333336e-05,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xz",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.491666666666669e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_z45_shear_xz_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_shear_xz_engineering_q2",
+      "config": "configs/ortho_3d_z45_shear_xz_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0,
+          0.0,
+          0.0006416666666666669
+        ],
+        [
+          0.0,
+          0.0,
+          -5.833333333333336e-05
+        ],
+        [
+          0.0006416666666666669,
+          -5.833333333333336e-05,
+          0.0
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xz",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.491666666666669e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_z45_shear_xz_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_shear_xy_engineering_q1",
+      "config": "configs/ortho_3d_z45_shear_xy_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -0.00010500000000000002,
+          0.00026600000000000007,
+          0.0
+        ],
+        [
+          0.00026600000000000007,
+          -0.00010500000000000002,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.3200000000000006e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xy",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.8620000000000006e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_z45_shear_xy_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_z45_shear_xy_engineering_q2",
+      "config": "configs/ortho_3d_z45_shear_xy_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -0.00010500000000000002,
+          0.00026600000000000007,
+          0.0
+        ],
+        [
+          0.00026600000000000007,
+          -0.00010500000000000002,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.3200000000000006e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xy",
+      "direction": "z45",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.7071067811865476,
+          -0.7071067811865476,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.8620000000000006e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_z45_shear_xy_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_normal_x_engineering_q1",
+      "config": "configs/ortho_3d_axis37_normal_x_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0003509427496700849,
+          -8.859029384992146e-05,
+          8.36499110402113e-05
+        ],
+        [
+          -8.859029384992149e-05,
+          -0.00010130437678656743,
+          1.0920894686296483e-05
+        ],
+        [
+          8.364991104021129e-05,
+          1.0920894686296492e-05,
+          -6.266661575887837e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_x",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.2282996238452971e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_axis37_normal_x_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_normal_x_engineering_q2",
+      "config": "configs/ortho_3d_axis37_normal_x_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.0003509427496700849,
+          -8.859029384992146e-05,
+          8.36499110402113e-05
+        ],
+        [
+          -8.859029384992149e-05,
+          -0.00010130437678656743,
+          1.0920894686296483e-05
+        ],
+        [
+          8.364991104021129e-05,
+          1.0920894686296492e-05,
+          -6.266661575887837e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_x",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.2282996238452971e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_axis37_normal_x_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_normal_y_engineering_q1",
+      "config": "configs/ortho_3d_axis37_normal_y_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -0.00010130437678656745,
+          -3.874928251973992e-06,
+          2.1255030218287496e-05
+        ],
+        [
+          -3.874928251974012e-06,
+          0.0003880055019295398,
+          -1.6560068684297125e-05
+        ],
+        [
+          2.1255030218287496e-05,
+          -1.6560068684297125e-05,
+          -6.737179637270025e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_y",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.3580192567533894e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_axis37_normal_y_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_normal_y_engineering_q2",
+      "config": "configs/ortho_3d_axis37_normal_y_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -0.00010130437678656745,
+          -3.874928251973992e-06,
+          2.1255030218287496e-05
+        ],
+        [
+          -3.874928251974012e-06,
+          0.0003880055019295398,
+          -1.6560068684297125e-05
+        ],
+        [
+          2.1255030218287496e-05,
+          -1.6560068684297125e-05,
+          -6.737179637270025e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_y",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 1.3580192567533894e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_axis37_normal_y_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_normal_z_engineering_q1",
+      "config": "configs/ortho_3d_axis37_normal_z_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -6.266661575887836e-05,
+          2.082517805787001e-05,
+          1.1030770451324807e-05
+        ],
+        [
+          2.082517805787001e-05,
+          -6.737179637270025e-05,
+          1.1536391228470164e-05
+        ],
+        [
+          1.1030770451324817e-05,
+          1.1536391228470158e-05,
+          0.0005814706595700008
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_z",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ]
+      ],
+      "reference_strain_energy": 2.035147308495003e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_axis37_normal_z_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_normal_z_engineering_q2",
+      "config": "configs/ortho_3d_axis37_normal_z_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -6.266661575887836e-05,
+          2.082517805787001e-05,
+          1.1030770451324807e-05
+        ],
+        [
+          2.082517805787001e-05,
+          -6.737179637270025e-05,
+          1.1536391228470164e-05
+        ],
+        [
+          1.1030770451324817e-05,
+          1.1536391228470158e-05,
+          0.0005814706595700008
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "normal_z",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ]
+      ],
+      "reference_strain_energy": 2.035147308495003e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_axis37_normal_z_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_shear_yz_engineering_q1",
+      "config": "configs/ortho_3d_axis37_shear_yz_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          2.1841789372592922e-05,
+          0.00011839639562311095,
+          -5.311405044069394e-05
+        ],
+        [
+          0.00011839639562311095,
+          -3.312013736859423e-05,
+          0.0006196627995499586
+        ],
+        [
+          -5.311405044069389e-05,
+          0.0006196627995499585,
+          2.307278245694035e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_yz",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.33763959684971e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_axis37_shear_yz_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_shear_yz_engineering_q2",
+      "config": "configs/ortho_3d_axis37_shear_yz_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          2.1841789372592922e-05,
+          0.00011839639562311095,
+          -5.311405044069394e-05
+        ],
+        [
+          0.00011839639562311095,
+          -3.312013736859423e-05,
+          0.0006196627995499586
+        ],
+        [
+          -5.311405044069389e-05,
+          0.0006196627995499585,
+          2.307278245694035e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_yz",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.007,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 4.33763959684971e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_axis37_shear_yz_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_shear_xz_engineering_q1",
+      "config": "configs/ortho_3d_axis37_shear_xz_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00016729982208042255,
+          4.842517604001689e-05,
+          0.000549497669162489
+        ],
+        [
+          4.842517604001687e-05,
+          4.251006043657497e-05,
+          -5.31140504406939e-05
+        ],
+        [
+          0.000549497669162489,
+          -5.3114050440693865e-05,
+          2.2061540902649688e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xz",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 3.8464836841374235e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_axis37_shear_xz_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_shear_xz_engineering_q2",
+      "config": "configs/ortho_3d_axis37_shear_xz_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00016729982208042255,
+          4.842517604001689e-05,
+          0.000549497669162489
+        ],
+        [
+          4.842517604001687e-05,
+          4.251006043657497e-05,
+          -5.31140504406939e-05
+        ],
+        [
+          0.000549497669162489,
+          -5.3114050440693865e-05,
+          2.2061540902649688e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xz",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.0,
+          0.007
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 3.8464836841374235e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_axis37_shear_xz_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_shear_xy_engineering_q1",
+      "config": "configs/ortho_3d_axis37_shear_xy_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -0.00017718058769984298,
+          0.00036708728678459373,
+          4.842517604001686e-05
+        ],
+        [
+          0.00036708728678459373,
+          -7.74985650394805e-06,
+          0.00011839639562311098
+        ],
+        [
+          4.842517604001687e-05,
+          0.00011839639562311091,
+          4.1650356115740035e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xy",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 2.5696110074921564e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_axis37_shear_xy_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_shear_xy_engineering_q2",
+      "config": "configs/ortho_3d_axis37_shear_xy_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          -0.00017718058769984298,
+          0.00036708728678459373,
+          4.842517604001686e-05
+        ],
+        [
+          0.00036708728678459373,
+          -7.74985650394805e-06,
+          0.00011839639562311098
+        ],
+        [
+          4.842517604001687e-05,
+          0.00011839639562311091,
+          4.1650356115740035e-05
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "shear_xy",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.0,
+          0.007,
+          0.0
+        ],
+        [
+          0.007,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_strain_energy": 2.5696110074921564e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_axis37_shear_xy_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_mixed_engineering_q1",
+      "config": "configs/ortho_3d_axis37_mixed_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00022704010338170464,
+          0.0002151941418466648,
+          -0.00015690357532707568
+        ],
+        [
+          0.00021519414184666483,
+          -0.00036366871463502167,
+          0.0006106755435870971
+        ],
+        [
+          -0.00015690357532707565,
+          0.000610675543587097,
+          0.00018008430357240845
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042,
+          -0.0028000000000000004
+        ],
+        [
+          0.0042,
+          -0.0035,
+          0.005600000000000001
+        ],
+        [
+          -0.0028000000000000004,
+          0.005600000000000001,
+          0.0021
+        ]
+      ],
+      "reference_strain_energy": 6.3830775819578314e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_axis37_mixed_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_mixed_engineering_q2",
+      "config": "configs/ortho_3d_axis37_mixed_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00022704010338170464,
+          0.0002151941418466648,
+          -0.00015690357532707568
+        ],
+        [
+          0.00021519414184666483,
+          -0.00036366871463502167,
+          0.0006106755435870971
+        ],
+        [
+          -0.00015690357532707565,
+          0.000610675543587097,
+          0.00018008430357240845
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "axis37",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042,
+          -0.0028000000000000004
+        ],
+        [
+          0.0042,
+          -0.0035,
+          0.005600000000000001
+        ],
+        [
+          -0.0028000000000000004,
+          0.005600000000000001,
+          0.0021
+        ]
+      ],
+      "reference_strain_energy": 6.3830775819578314e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_axis37_mixed_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_mixed_packed_q1",
+      "config": "configs/ortho_3d_axis37_mixed_packed_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00022704010338170464,
+          0.0002151941418466648,
+          -0.00015690357532707568
+        ],
+        [
+          0.00021519414184666483,
+          -0.00036366871463502167,
+          0.0006106755435870971
+        ],
+        [
+          -0.00015690357532707565,
+          0.000610675543587097,
+          0.00018008430357240845
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "axis37",
+      "material_encoding": "packed",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042,
+          -0.0028000000000000004
+        ],
+        [
+          0.0042,
+          -0.0035,
+          0.005600000000000001
+        ],
+        [
+          -0.0028000000000000004,
+          0.005600000000000001,
+          0.0021
+        ]
+      ],
+      "reference_strain_energy": 6.3830775819578314e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_axis37_mixed_packed_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_axis37_mixed_packed_q2",
+      "config": "configs/ortho_3d_axis37_mixed_packed_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00022704010338170464,
+          0.0002151941418466648,
+          -0.00015690357532707568
+        ],
+        [
+          0.00021519414184666483,
+          -0.00036366871463502167,
+          0.0006106755435870971
+        ],
+        [
+          -0.00015690357532707565,
+          0.000610675543587097,
+          0.00018008430357240845
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "axis37",
+      "material_encoding": "packed",
+      "material_rotation": [
+        [
+          0.8130186879010576,
+          -0.45375913575998295,
+          0.36483319453963614
+        ],
+        [
+          0.5112918471750422,
+          0.856168221462352,
+          -0.07454276336658207
+        ],
+        [
+          -0.2785341274170473,
+          0.24714089761175967,
+          0.928084110731176
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042,
+          -0.0028000000000000004
+        ],
+        [
+          0.0042,
+          -0.0035,
+          0.005600000000000001
+        ],
+        [
+          -0.0028000000000000004,
+          0.005600000000000001,
+          0.0021
+        ]
+      ],
+      "reference_strain_energy": 6.3830775819578314e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_axis37_mixed_packed_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_mixed_engineering_q1",
+      "config": "configs/ortho_3d_identity_mixed_engineering_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00014546000000000003,
+          0.0003,
+          -0.00023333333333333336
+        ],
+        [
+          0.0003,
+          -0.00021700000000000002,
+          0.0005600000000000001
+        ],
+        [
+          -0.00023333333333333336,
+          0.0005600000000000001,
+          0.00019319999999999998
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042,
+          -0.0028000000000000004
+        ],
+        [
+          0.0042,
+          -0.0035,
+          0.005600000000000001
+        ],
+        [
+          -0.0028000000000000004,
+          0.005600000000000001,
+          0.0021
+        ]
+      ],
+      "reference_strain_energy": 6.141053333333334e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_identity_mixed_engineering_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_mixed_engineering_q2",
+      "config": "configs/ortho_3d_identity_mixed_engineering_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00014546000000000003,
+          0.0003,
+          -0.00023333333333333336
+        ],
+        [
+          0.0003,
+          -0.00021700000000000002,
+          0.0005600000000000001
+        ],
+        [
+          -0.00023333333333333336,
+          0.0005600000000000001,
+          0.00019319999999999998
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "identity",
+      "material_encoding": "engineering",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042,
+          -0.0028000000000000004
+        ],
+        [
+          0.0042,
+          -0.0035,
+          0.005600000000000001
+        ],
+        [
+          -0.0028000000000000004,
+          0.005600000000000001,
+          0.0021
+        ]
+      ],
+      "reference_strain_energy": 6.141053333333334e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_identity_mixed_engineering_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_mixed_packed_q1",
+      "config": "configs/ortho_3d_identity_mixed_packed_q1.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 1,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00014546000000000003,
+          0.0003,
+          -0.00023333333333333336
+        ],
+        [
+          0.0003,
+          -0.00021700000000000002,
+          0.0005600000000000001
+        ],
+        [
+          -0.00023333333333333336,
+          0.0005600000000000001,
+          0.00019319999999999998
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "identity",
+      "material_encoding": "packed",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042,
+          -0.0028000000000000004
+        ],
+        [
+          0.0042,
+          -0.0035,
+          0.005600000000000001
+        ],
+        [
+          -0.0028000000000000004,
+          0.005600000000000001,
+          0.0021
+        ]
+      ],
+      "reference_strain_energy": 6.141053333333334e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 27,
+      "output_directory": "results/ortho_3d_identity_mixed_packed_q1",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    },
+    {
+      "case_id": "ortho_3d_identity_mixed_packed_q2",
+      "config": "configs/ortho_3d_identity_mixed_packed_q2.json",
+      "family": "orthotropic_patch",
+      "dimension": 3,
+      "degree": 2,
+      "validation_kind": "analytic_field",
+      "reference_displacement_gradient": [
+        [
+          0.00014546000000000003,
+          0.0003,
+          -0.00023333333333333336
+        ],
+        [
+          0.0003,
+          -0.00021700000000000002,
+          0.0005600000000000001
+        ],
+        [
+          -0.00023333333333333336,
+          0.0005600000000000001,
+          0.00019319999999999998
+        ]
+      ],
+      "tolerance_abs": 1e-09,
+      "stress_mode": "mixed",
+      "direction": "identity",
+      "material_encoding": "packed",
+      "material_rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reference_stress": [
+        [
+          0.007,
+          0.0042,
+          -0.0028000000000000004
+        ],
+        [
+          0.0042,
+          -0.0035,
+          0.005600000000000001
+        ],
+        [
+          -0.0028000000000000004,
+          0.005600000000000001,
+          0.0021
+        ]
+      ],
+      "reference_strain_energy": 6.141053333333334e-06,
+      "mesh_elements": 8,
+      "expected_basis_nodes": 125,
+      "output_directory": "results/ortho_3d_identity_mixed_packed_q2",
+      "error_norm_tolerance_abs": 1e-09,
+      "reference_description": "Constant global stress; engineering compliance in material axes; Cartesian tensor rotation; u=epsilon_global*x"
+    }
+  ]
+}

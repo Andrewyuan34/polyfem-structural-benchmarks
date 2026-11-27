@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these benchmark inputs, results, patches, or verification records, please cite the accompanying MSc thesis."
+title: "PolyFEM Structural Mechanics Benchmarks"
+type: dataset
+authors:
+  - family-names: Yuan
+    given-names: Yibo
+    affiliation: "Department of Computer Science, University of Victoria"
+repository-code: "https://github.com/Andrewyuan34/polyfem-structural-benchmarks"
+license: MIT
+keywords:
+  - finite element method
+  - verification
+  - structural mechanics
+  - benchmark problems
+  - PolyFEM
+preferred-citation:
+  type: thesis
+  thesis-type: "MSc thesis"
+  title: "Verification of PolyFEM-Based Structural Analysis on Published Benchmark Problems"
+  authors:
+    - family-names: Yuan
+      given-names: Yibo
+  institution:
+    name: "University of Victoria"
+    department: "Department of Computer Science"
+    city: "Victoria"
+    region: "BC"
+    country: "CA"
+  year: 2026

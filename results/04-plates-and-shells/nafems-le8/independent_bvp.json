@@ -1,0 +1,17 @@
+{
+  "case": "le8",
+  "epsilon": 1e-07,
+  "tolerance": 1e-09,
+  "solver_success": true,
+  "status": 0,
+  "message": "The algorithm converged to the desired accuracy.",
+  "elapsed_seconds": 1.2671208381652832,
+  "nodes": 3040,
+  "boundary_residual": 1.3552527156068807e-25,
+  "max_rms_collocation_residual": 9.9976580056667e-10,
+  "full_field_sha256": "b501d406fe1713198d9c4d1c0be08b379e863dcd4a54743764b8435c48e47659",
+  "D_parameter_on_knuckle": 0.006856611867634083,
+  "D_hoop_outer_Pa": 91166297.46304506,
+  "D_hoop_inner_Pa": -33068383.5734631,
+  "reference_relative_difference": -0.03527727552333269
+}

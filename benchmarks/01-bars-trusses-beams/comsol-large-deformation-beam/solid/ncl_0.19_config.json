@@ -1,0 +1,84 @@
+{
+  "geometry": {
+    "mesh": "mesh.obj",
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-x",
+        "position": 1e-10,
+        "relative": false
+      },
+      {
+        "id": 2,
+        "axis": "x",
+        "position": 3.1999999999,
+        "relative": false
+      }
+    ]
+  },
+  "space": {
+    "discr_order": 3,
+    "advanced": {
+      "quadrature_order": 9
+    }
+  },
+  "materials": {
+    "type": "SaintVenant",
+    "E": 210000000000.0,
+    "nu": 0.0
+  },
+  "boundary_conditions": {
+    "rhs": [
+      0,
+      0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "neumann_boundary": [
+      {
+        "id": 2,
+        "value": [
+          -73036000.0,
+          -384400
+        ]
+      }
+    ]
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    },
+    "nonlinear": {
+      "solver": "Newton",
+      "grad_norm_tol": 0.007303701157194207,
+      "rel_grad_norm_tol": 0,
+      "first_grad_norm_tol": 1e-14,
+      "norm_type": "Euclidean",
+      "max_iterations": 500,
+      "allow_out_of_iterations": false,
+      "allow_non_grad_convergence": false
+    },
+    "augmented_lagrangian": {
+      "nonlinear": {
+        "solver": "Newton",
+        "grad_norm_tol": 0.007303701157194207,
+        "rel_grad_norm_tol": 0,
+        "first_grad_norm_tol": 1e-14,
+        "norm_type": "Euclidean",
+        "max_iterations": 500,
+        "allow_out_of_iterations": false,
+        "allow_non_grad_convergence": false
+      }
+    }
+  },
+  "output": {
+    "json": "native-stats.json"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "roof_n4_p3_q5",
+  "passed": true,
+  "checks": {
+    "free_equilibrium": true,
+    "energy_balance": true,
+    "matrix_symmetry": true,
+    "constraints": true,
+    "load_reaction_balance": true,
+    "sample_reconstruction": true,
+    "independent_physical_energy": true,
+    "exact_surface_load": true,
+    "physical_boundary_conditions": true
+  },
+  "metrics": {
+    "free_equilibrium_relative": 2.482391343853914e-11,
+    "energy_balance_relative": 1.1278647701527902e-12,
+    "stiffness_symmetry_relative": 1.0886480754739949e-16,
+    "constraint_linf": 0.0,
+    "strain_energy": 1201.9187839428987,
+    "half_load_work": 1201.918783941543,
+    "applied_force": [
+      0.0,
+      0.0,
+      -39269.90816987244
+    ],
+    "reaction_force": [
+      -1.982243702514097e-09,
+      4.2018655221909285e-09,
+      39269.90816987331
+    ],
+    "force_balance_relative": 1.0699962689025509e-13,
+    "sample_reconstruction_relative": 5.273559366969494e-16,
+    "independent_physical_energy": 1201.918783905708,
+    "independent_energy_relative": 3.094269188101362e-11,
+    "value": -0.300035232456683,
+    "unit": "m",
+    "reference": -0.302,
+    "historical_reference": -0.3086,
+    "signed_relative_reference_difference": -0.006505852792440314,
+    "signed_relative_historical_difference": -0.02775362133284831,
+    "expected_surface_force": [
+      0,
+      0,
+      -39269.90816987241
+    ],
+    "independent_boundary_linf": 0.0
+  },
+  "requirements_sha256": "42cf329e97fa72c715f9328b7139d20c6790f66c117b7073812ecfc10f08385a",
+  "record_sha256": "ab505c7e4a04136a565fe7937f027819d93e7f76b14e0c67064775e97dbfe8a9",
+  "verifier_sha256": "dd4f01885f4ae1669fb196bed2657a4d872d2cb6d4d5b84de301f117f4643e0a",
+  "independent_route": "SciPy B-spline derivatives; physical orthonormal membrane/curvature fields; exact load integrals; full exported native K and reduction"
+}

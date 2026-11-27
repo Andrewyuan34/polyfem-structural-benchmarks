@@ -1,0 +1,112 @@
+{
+  "problem": "CAEFEM-8",
+  "source_commit": "591b08bd5e115bdefec7e2998e98f5b56bc1367e",
+  "executable_sha256": "2f60356c3e037f541342e1e38b8d7d87abebc9185d0d3a44eecf61503ccb42b7",
+  "source_page": "https://web.archive.org/web/20171108012757id_/https://caefem.com/problem_8.htm",
+  "reference_source": "MacNeal & Harder / NASA-CR-192816 (out-of-plane tip deflection 0.5022)",
+  "model": "3D Q2 hexahedral solid, full end-face clamp, uniform end-face traction with resultant 1",
+  "source_reference": 0.5022,
+  "finest_tip_mean": 0.49740172853231257,
+  "finest_reference_difference": 0.009554503121639635,
+  "thickness_last_change": 0.0008086378026719299,
+  "series": [
+    {
+      "n": 1,
+      "ny": 1,
+      "nz": 1,
+      "elements": 6,
+      "u_tip_mean": 0.4663079144335413,
+      "reference_relative_difference": 0.07146970443341039
+    },
+    {
+      "n": 2,
+      "ny": 2,
+      "nz": 1,
+      "elements": 24,
+      "u_tip_mean": 0.4861257992524371,
+      "reference_relative_difference": 0.03200756819506745
+    },
+    {
+      "n": 4,
+      "ny": 4,
+      "nz": 1,
+      "elements": 96,
+      "u_tip_mean": 0.4911702587499524,
+      "reference_relative_difference": 0.021962845977792855
+    },
+    {
+      "n": 8,
+      "ny": 4,
+      "nz": 1,
+      "elements": 192,
+      "u_tip_mean": 0.49202263804476004,
+      "reference_relative_difference": 0.02026555546642761
+    },
+    {
+      "n": 8,
+      "ny": 4,
+      "nz": 2,
+      "elements": 384,
+      "u_tip_mean": 0.49699983567726225,
+      "reference_relative_difference": 0.010354767667737463
+    },
+    {
+      "n": 8,
+      "ny": 4,
+      "nz": 4,
+      "elements": 768,
+      "u_tip_mean": 0.49740172853231257,
+      "reference_relative_difference": 0.009554503121639635
+    }
+  ],
+  "linear_system_checks": [
+    {
+      "case": "caefem8_solid_n1_w1_z1_q2_traction",
+      "returncode": 0,
+      "num_flipped": 0,
+      "clamp_max_abs_u": 0.0,
+      "finite_solution": true,
+      "log_errors": []
+    },
+    {
+      "case": "caefem8_solid_n2_w2_z1_q2_traction",
+      "returncode": 0,
+      "num_flipped": 0,
+      "clamp_max_abs_u": 0.0,
+      "finite_solution": true,
+      "log_errors": []
+    },
+    {
+      "case": "caefem8_solid_n4_w4_z1_q2_traction",
+      "returncode": 0,
+      "num_flipped": 0,
+      "clamp_max_abs_u": 0.0,
+      "finite_solution": true,
+      "log_errors": []
+    },
+    {
+      "case": "caefem8_solid_n8_w4_z1_q2_traction",
+      "returncode": 0,
+      "num_flipped": 0,
+      "clamp_max_abs_u": 0.0,
+      "finite_solution": true,
+      "log_errors": []
+    },
+    {
+      "case": "caefem8_solid_n8_w4_z2_q2_traction",
+      "returncode": 0,
+      "num_flipped": 0,
+      "clamp_max_abs_u": 0.0,
+      "finite_solution": true,
+      "log_errors": []
+    },
+    {
+      "case": "caefem8_solid_n8_w4_z4_q2_traction",
+      "returncode": 0,
+      "num_flipped": 0,
+      "clamp_max_abs_u": 0.0,
+      "finite_solution": true,
+      "log_errors": []
+    }
+  ]
+}

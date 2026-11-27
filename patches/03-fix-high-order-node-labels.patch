@@ -1,0 +1,52 @@
+diff --git a/src/polyfem/mesh/Mesh.cpp b/src/polyfem/mesh/Mesh.cpp
+index 80ec641..aff93cc 100644
+--- a/src/polyfem/mesh/Mesh.cpp
++++ b/src/polyfem/mesh/Mesh.cpp
+@@ -24,6 +24,7 @@
+ #include <filesystem>
+ #include <unordered_set>
+ #include <set>
++#include <stdexcept>
+ #include <type_traits>
+ 
+ ////////////////////////////////////////////////////////////////////////////////
+@@ -461,12 +462,19 @@ namespace polyfem::mesh
+ 			return;
+ 		}
+ 
+-		const auto tmp = node_ids_;
++		if (in_node_to_node.size() < n_vertices())
++			throw std::runtime_error("Node ordering does not cover all mesh vertices");
++		const auto vertex_mapping = in_node_to_node.head(n_vertices());
++		if (vertex_mapping.minCoeff() < 0)
++			throw std::runtime_error("Node ordering contains a negative vertex index");
+ 
++		// Vertex basis indices may be interleaved with high-order nodes.
++		// Rebuild in the target index space, clearing unmapped slots so old
++		// point-selection labels cannot survive at a second location.
++		std::vector<int> reordered_ids(vertex_mapping.maxCoeff() + 1, -1);
+ 		for (int n = 0; n < n_vertices(); ++n)
+-		{
+-			node_ids_[in_node_to_node[n]] = tmp[n];
+-		}
++			reordered_ids[vertex_mapping[n]] = node_ids_.at(n);
++		node_ids_ = std::move(reordered_ids);
+ 	}
+ 
+ 	void Mesh::compute_node_ids(const std::function<int(const size_t, const RowVectorNd &, bool)> &marker)
+diff --git a/src/polyfem/mesh/Mesh.hpp b/src/polyfem/mesh/Mesh.hpp
+index d227e75..71c451d 100644
+--- a/src/polyfem/mesh/Mesh.hpp
++++ b/src/polyfem/mesh/Mesh.hpp
+@@ -507,7 +507,10 @@ namespace polyfem
+ 			/// @return label of node
+ 			virtual int get_node_id(const int node_id) const
+ 			{
+-				if (has_node_ids())
++				// Point selections tag mesh vertices, while nodal-BC setup also
++				// visits high-order edge/face/cell basis nodes. Those nodes have
++				// no explicit tag. Keep negative indices checked by vector::at.
++				if (has_node_ids() && node_id < int(node_ids_.size()))
+ 					return node_ids_.at(node_id);
+ 				else
+ 					return -1; // default for no boundary

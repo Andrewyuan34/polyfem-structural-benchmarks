@@ -1,0 +1,21 @@
+diff --git a/src/polyfem/assembler/RhsAssembler.cpp b/src/polyfem/assembler/RhsAssembler.cpp
+index 179a7ce..4d8a010 100644
+--- a/src/polyfem/assembler/RhsAssembler.cpp
++++ b/src/polyfem/assembler/RhsAssembler.cpp
+@@ -552,6 +552,16 @@ namespace polyfem
+ 
+ 					vals.compute(e, mesh_.is_volume(), points, bs, gbs);
+ 
++					// QUAD_LOADFIX: BoundarySampler supplies constant quad_area weights.
++					// A bilinear/curved face requires its pointwise reference-to-world
++					// surface Jacobian, including all high-order Neumann shape functions.
++					if (lb.type() == mesh::BoundaryType::QUAD)
++					{
++						const double sampled_area = mesh_.quad_area(primitive_global_id);
++						for (int n = 0; n < weights.size(); ++n)
++							weights(n) *= std::abs(vals.det(n)) * (normals.row(n) * vals.jac_it[n]).norm() / sampled_area;
++					}
++
+ 					for (int n = 0; n < vals.jac_it.size(); ++n)
+ 					{
+ 						trafo = vals.jac_it[n].inverse();

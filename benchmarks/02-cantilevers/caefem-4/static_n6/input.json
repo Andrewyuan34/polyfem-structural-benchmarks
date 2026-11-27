@@ -1,0 +1,36 @@
+{
+  "geometry": {
+    "mesh": "parameter.msh",
+    "advanced": {
+      "normalize_mesh": false
+    }
+  },
+  "materials": {
+    "type": "KirchhoffLoveShell",
+    "E": 10000000.0,
+    "nu": 0.3,
+    "shell_file": "shell.json"
+  },
+  "space": {
+    "discr_order": 3,
+    "advanced": {
+      "quadrature_order": 5
+    }
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "contact": {
+    "enabled": false
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "solution": "coefficients.txt",
+      "nodes": "greville_positions.txt",
+      "full_mat": "stiffness.mtx"
+    }
+  }
+}

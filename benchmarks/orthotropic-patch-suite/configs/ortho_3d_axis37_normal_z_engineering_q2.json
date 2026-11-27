@@ -1,0 +1,182 @@
+{
+  "geometry": {
+    "mesh": "../meshes/cube_hexes_2x2x2.msh",
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-x",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 2,
+        "axis": "+x",
+        "position": 0.99999999,
+        "relative": false
+      },
+      {
+        "id": 3,
+        "axis": "-y",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 4,
+        "axis": "+y",
+        "position": 0.99999999,
+        "relative": false
+      },
+      {
+        "id": 5,
+        "axis": "-z",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 6,
+        "axis": "+z",
+        "position": 0.99999999,
+        "relative": false
+      }
+    ],
+    "advanced": {
+      "normalize_mesh": false
+    }
+  },
+  "space": {
+    "discr_order": 2,
+    "advanced": {
+      "bc_method": "sample"
+    }
+  },
+  "materials": {
+    "type": "HookeLinearElasticity",
+    "elasticity_tensor": [
+      50.0,
+      20.0,
+      12.0,
+      0.15,
+      0.12,
+      0.2,
+      5.0,
+      6.0,
+      7.0
+    ],
+    "fiber_direction": [
+      [
+        0.8130186879010576,
+        -0.45375913575998295,
+        0.36483319453963614
+      ],
+      [
+        0.5112918471750422,
+        0.856168221462352,
+        -0.07454276336658207
+      ],
+      [
+        -0.2785341274170473,
+        0.24714089761175967,
+        0.928084110731176
+      ]
+    ]
+  },
+  "contact": {
+    "enabled": false
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "boundary_conditions": {
+    "rhs": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          "(-6.2666615758878361e-05)*x + (2.0825178057870011e-05)*y + (1.1030770451324807e-05)*z",
+          "(2.0825178057870011e-05)*x + (-6.737179637270025e-05)*y + (1.1536391228470164e-05)*z",
+          "(1.1030770451324817e-05)*x + (1.1536391228470158e-05)*y + (0.00058147065957000078)*z"
+        ]
+      }
+    ],
+    "neumann_boundary": [
+      {
+        "id": 2,
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 3,
+        "value": [
+          -0.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "id": 4,
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 5,
+        "value": [
+          -0.0,
+          -0.0,
+          -0.007
+        ]
+      },
+      {
+        "id": 6,
+        "value": [
+          0.0,
+          0.0,
+          0.007
+        ]
+      }
+    ]
+  },
+  "output": {
+    "directory": "../results/ortho_3d_axis37_normal_z_engineering_q2",
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    },
+    "reference": {
+      "solution": [
+        "(-6.2666615758878361e-05)*x + (2.0825178057870011e-05)*y + (1.1030770451324807e-05)*z",
+        "(2.0825178057870011e-05)*x + (-6.737179637270025e-05)*y + (1.1536391228470164e-05)*z",
+        "(1.1030770451324817e-05)*x + (1.1536391228470158e-05)*y + (0.00058147065957000078)*z"
+      ],
+      "gradient": [
+        "-6.2666615758878361e-05",
+        "2.0825178057870011e-05",
+        "1.1030770451324807e-05",
+        "2.0825178057870011e-05",
+        "-6.737179637270025e-05",
+        "1.1536391228470164e-05",
+        "1.1030770451324817e-05",
+        "1.1536391228470158e-05",
+        "0.00058147065957000078"
+      ]
+    },
+    "advanced": {
+      "compute_error": true
+    }
+  }
+}

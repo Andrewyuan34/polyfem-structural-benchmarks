@@ -1,0 +1,29 @@
+{
+  "geometry": {
+    "mesh": "carrier.msh",
+    "advanced": {
+      "normalize_mesh": false
+    }
+  },
+  "materials": {
+    "type": "LinearRod",
+    "rod_file": "rod.json"
+  },
+  "space": {
+    "discr_order": 2,
+    "advanced": {
+      "quadrature_order": 4
+    }
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SparseLU"
+    }
+  },
+  "contact": {
+    "enabled": false
+  },
+  "output": {
+    "json": "stats.json"
+  }
+}

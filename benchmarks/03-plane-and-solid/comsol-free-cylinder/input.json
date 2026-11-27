@@ -1,0 +1,21 @@
+{
+  "geometry": {
+    "r_min": 1.8,
+    "r_max": 2.2,
+    "z_min": 0.0,
+    "z_max": 10.0
+  },
+  "material": {
+    "E": 200000000000.0,
+    "nu": 0.3,
+    "rho": 8000.0
+  },
+  "mesh": {
+    "radial": 8,
+    "axial": 80
+  },
+  "degree": 2,
+  "quadrature": 4,
+  "branch": "both",
+  "output": "output"
+}

@@ -1,0 +1,31 @@
+order,benchmark,group,observation,diff_percent,class,kind
+1,Ansys VM1,5-1-bars,ANSYS:VM1/O01,0.000000,D,A
+2,Ansys VM3,5-1-bars,ANSYS:VM3/O01,0.000000,D,A
+3,COMSOL in-plane and space truss,5-1-bars,COMSOL:inplane_and_space_truss/O01,0.103599,Q,A
+4,COMSOL channel beam,5-2-beams,COMSOL:channel_beam/O01,0.034742,D,P
+5,COMSOL thermally loaded beam,5-2-beams,COMSOL:thermally_loaded_beam/O01,0.000000,Q,A
+6,COMSOL large-deformation beam,5-3-large-deformation,COMSOL:large_deformation_beam/O01,2.099715,Q,G
+7,CAEFEM-1,6-1-inplane,CAEFEM-1/O05,0.093610,Q,A
+8,CAEFEM-2,6-1-inplane,CAEFEM-2/O05,0.094170,Q,A
+9,CAEFEM-3,6-1-inplane,CAEFEM-3/O05,0.094164,Q,A
+10,CAEFEM-4,6-2-outofplane,CAEFEM-4/O05,0.432232,Q,A
+11,CAEFEM-5,6-2-outofplane,CAEFEM-5/O05,0.410076,Q,A
+12,CAEFEM-6,6-2-outofplane,CAEFEM-6/O05,0.427416,Q,A
+13,CAEFEM-8,6-3-curved-thermal,CAEFEM-8/O02,0.298640,Q,A
+14,CAEFEM-9,6-3-curved-thermal,CAEFEM-9/O01,0.178686,Q,A
+15,NAFEMS LE1,7-1-plane,LE1/O01,0.124009,Q,T
+16,Ansys VM142,7-1-plane,VM142/O01,1.425875,Q,T
+17,Dlubal VE0063,7-1-plane,DLUBAL:VE0063/O01,0.050504,Q,A
+18,Ansys VM145,7-2-solids,VM145/O01,0.000000,D,A
+19,Ansys VM38,7-2-solids,VM38/O01,0.333288,Q,A
+20,Saint-Venant torsion of an elliptical shaft,7-2-solids,SAINT-VENANT:elliptical-shaft-torsion/O01,0.085040,Q,A
+21,NAFEMS LE10,7-3-nafems-solids,LE10/O01,0.359280,Q,T
+22,NAFEMS LE11,7-3-nafems-solids,LE11/O01,0.782013,Q,T
+23,Ansys VM191,7-4-contact,VM191/O01,2.168313,Q,T
+24,COMSOL free cylinder,7-5-free-cylinder,COMSOL:free_cylinder/O01,0.014152,D,T
+25,Scordelis--Lo roof,8-1-thin-shells,SCORDELIS-LO/O01,0.466074,Q,T
+26,CAEFEM-10,8-1-thin-shells,CAEFEM-10/O01,0.511128,Q,T
+27,NAFEMS LE5,8-1-thin-shells,LE5/O01,1.369618,Q,T
+28,Ansys VM35,8-1-thin-shells,ANSYS:VM35/O01,0.000000,Q,A
+29,NAFEMS LE8,8-2-axisymmetric-shells,LE8/O01,3.527734,Q,T
+30,NAFEMS LE9,8-2-axisymmetric-shells,LE9/O01,0.761961,Q,T

@@ -1,0 +1,412 @@
+diff --git a/tests/CMakeLists.txt b/tests/CMakeLists.txt
+index c241579..0bdd50b 100644
+--- a/tests/CMakeLists.txt
++++ b/tests/CMakeLists.txt
+@@ -4,6 +4,7 @@
+ 
+ set(test_sources
+   test_assembler.cpp
++  test_orthotropic_benchmarks.cpp
+   test_bases.cpp
+   test_clipping.cpp
+   test_cmesh.cpp
+diff --git a/tests/test_orthotropic_benchmarks.cpp b/tests/test_orthotropic_benchmarks.cpp
+new file mode 100644
+index 0000000..e387144
+--- /dev/null
++++ b/tests/test_orthotropic_benchmarks.cpp
+@@ -0,0 +1,394 @@
++#include <polyfem/assembler/MatParams.hpp>
++#include <polyfem/mesh/Mesh.hpp>
++
++#include <catch2/catch_approx.hpp>
++#include <catch2/catch_test_macros.hpp>
++
++#include <Eigen/Geometry>
++
++#include <array>
++#include <cmath>
++#include <limits>
++#include <stdexcept>
++#include <vector>
++
++using namespace polyfem;
++using namespace polyfem::assembler;
++
++namespace
++{
++	// Units are arbitrary but consistent. The shear entries are engineering
++	// moduli: tau_ij = G_ij * gamma_ij, with gamma_ij = 2 * epsilon_ij.
++	const std::vector<double> orthotropic_2d = {120.0, 60.0, 0.2, 13.0};
++	const std::vector<double> orthotropic_3d = {
++		120.0, 60.0, 40.0, 0.2, 0.15, 0.1, 7.0, 11.0, 13.0};
++
++	ElasticityTensor tensor_from_entries(const int dim, const std::vector<double> &entries)
++	{
++		ElasticityTensor tensor;
++		tensor.resize(dim);
++		tensor.set_from_entries(entries, "", "");
++		return tensor;
++	}
++
++	ElasticityTensor isotropic_tensor(const int dim, const double young, const double poisson)
++	{
++		ElasticityTensor tensor;
++		tensor.resize(dim);
++		tensor.set_from_young_poisson(young, poisson, "", "");
++		return tensor;
++	}
++
++	Eigen::Matrix2d stress_from_strain(const ElasticityTensor &tensor, const Eigen::Matrix2d &strain)
++	{
++		const std::array<double, 3> engineering_strain = {
++			strain(0, 0), strain(1, 1), 2 * strain(0, 1)};
++		Eigen::Matrix2d stress;
++		stress << tensor.compute_stress<3>(engineering_strain, 0), tensor.compute_stress<3>(engineering_strain, 2),
++			tensor.compute_stress<3>(engineering_strain, 2), tensor.compute_stress<3>(engineering_strain, 1);
++		return stress;
++	}
++
++	Eigen::Matrix3d stress_from_strain(const ElasticityTensor &tensor, const Eigen::Matrix3d &strain)
++	{
++		const std::array<double, 6> engineering_strain = {
++			strain(0, 0), strain(1, 1), strain(2, 2),
++			2 * strain(1, 2), 2 * strain(0, 2), 2 * strain(0, 1)};
++		Eigen::Matrix3d stress;
++		stress << tensor.compute_stress<6>(engineering_strain, 0), tensor.compute_stress<6>(engineering_strain, 5), tensor.compute_stress<6>(engineering_strain, 4),
++			tensor.compute_stress<6>(engineering_strain, 5), tensor.compute_stress<6>(engineering_strain, 1), tensor.compute_stress<6>(engineering_strain, 3),
++			tensor.compute_stress<6>(engineering_strain, 4), tensor.compute_stress<6>(engineering_strain, 3), tensor.compute_stress<6>(engineering_strain, 2);
++		return stress;
++	}
++
++	template <typename Actual, typename Expected>
++	void check_components(const Actual &actual, const Expected &expected)
++	{
++		REQUIRE(actual.rows() == expected.rows());
++		REQUIRE(actual.cols() == expected.cols());
++		for (int i = 0; i < actual.rows(); ++i)
++		{
++			for (int j = 0; j < actual.cols(); ++j)
++			{
++				CAPTURE(i, j);
++				CHECK(actual(i, j) == Catch::Approx(expected(i, j)).epsilon(1e-11).margin(1e-12));
++			}
++		}
++	}
++
++	// Exact rational inverse of the normal compliance block for the above
++	// material. This fixture is independent of ElasticityTensor's inversion.
++	// S = [[1/120, -1/600, -1/800],
++	//      [-1/600, 1/60, -1/600], [-1/800, -1/600, 1/40]].
++	Eigen::Matrix3d reference_normal_stiffness()
++	{
++		Eigen::Matrix3d stiffness;
++		stiffness << 715200.0, 75600.0, 40800.0,
++			75600.0, 357300.0, 27600.0,
++			40800.0, 27600.0, 235200.0;
++		return stiffness / 5783.0;
++	}
++
++	std::vector<double> reference_21_entries()
++	{
++		const Eigen::Matrix3d normal = reference_normal_stiffness();
++		return {normal(0, 0), normal(0, 1), normal(0, 2), 0, 0, 0,
++			normal(1, 1), normal(1, 2), 0, 0, 0,
++			normal(2, 2), 0, 0, 0,
++			7, 0, 0, 11, 0, 13};
++	}
++
++	Eigen::Matrix3d reference_orthotropic_stress(const Eigen::Matrix3d &strain)
++	{
++		Eigen::Matrix3d stress = Eigen::Matrix3d::Zero();
++		stress.diagonal() = reference_normal_stiffness() * strain.diagonal();
++		stress(1, 2) = stress(2, 1) = 2 * 7 * strain(1, 2);
++		stress(0, 2) = stress(2, 0) = 2 * 11 * strain(0, 2);
++		stress(0, 1) = stress(1, 0) = 2 * 13 * strain(0, 1);
++		return stress;
++	}
++
++	std::vector<Eigen::Matrix3d> material_rotations()
++	{
++		const double pi = std::acos(-1.0);
++		return {
++			Eigen::AngleAxisd(pi / 6, Eigen::Vector3d::UnitZ()).toRotationMatrix(),
++			Eigen::AngleAxisd(pi / 4, Eigen::Vector3d::UnitZ()).toRotationMatrix(),
++			Eigen::AngleAxisd(0.73, Eigen::Vector3d(1, 2, 3).normalized()).toRotationMatrix()};
++	}
++
++	void rotate_material(ElasticityTensor &tensor, const Eigen::Matrix3d &rotation)
++	{
++		json direction = json::array();
++		for (int i = 0; i < 3; ++i)
++			for (int j = 0; j < 3; ++j)
++				direction.push_back(rotation(i, j));
++		FiberDirection fiber;
++		fiber.resize(3);
++		fiber.add_multimaterial(0, direction, "", "");
++		REQUIRE(fiber.has_rotation());
++		tensor.rotate_stiffness(fiber.stiffness_rotation_voigt(0, 0, 0, 0, 0, 0, 0, 0));
++	}
++} // namespace
++
++TEST_CASE("orthotropic engineering constants reproduce independent pure shear", "[assembler][orthotropic_benchmark]")
++{
++	// For u_x = gamma*y, tau_xy = G_xy*gamma and W = G_xy*gamma^2/2.
++	const double gamma = 0.02;
++	SECTION("four-entry plane-stress material")
++	{
++		const auto tensor = tensor_from_entries(2, orthotropic_2d);
++		Eigen::Matrix2d strain = Eigen::Matrix2d::Zero();
++		strain(0, 1) = strain(1, 0) = gamma / 2;
++		Eigen::Matrix2d expected = Eigen::Matrix2d::Zero();
++		expected(0, 1) = expected(1, 0) = 13 * gamma;
++		const Eigen::Matrix2d stress = stress_from_strain(tensor, strain);
++		INFO("G_xy = 13 and gamma_xy = 0.02 require tau_xy = 0.26");
++		check_components(stress, expected);
++		CHECK(0.5 * (stress.cwiseProduct(strain)).sum() == Catch::Approx(0.5 * 13 * gamma * gamma));
++	}
++	SECTION("nine-entry solid material in each shear plane")
++	{
++		const auto tensor = tensor_from_entries(3, orthotropic_3d);
++		const std::array<std::array<int, 2>, 3> planes = {{{1, 2}, {0, 2}, {0, 1}}};
++		const std::array<double, 3> shear_moduli = {7, 11, 13};
++		for (int plane = 0; plane < 3; ++plane)
++		{
++			const int i = planes[plane][0], j = planes[plane][1];
++			const double modulus = shear_moduli[plane];
++			CAPTURE(plane, modulus, gamma);
++			Eigen::Matrix3d strain = Eigen::Matrix3d::Zero();
++			strain(i, j) = strain(j, i) = gamma / 2;
++			Eigen::Matrix3d expected = Eigen::Matrix3d::Zero();
++			expected(i, j) = expected(j, i) = modulus * gamma;
++			const Eigen::Matrix3d stress = stress_from_strain(tensor, strain);
++			INFO("Expected tau = G * gamma, not 2 * G * gamma");
++			check_components(stress, expected);
++			CHECK(0.5 * (stress.cwiseProduct(strain)).sum() == Catch::Approx(0.5 * modulus * gamma * gamma));
++		}
++	}
++}
++
++TEST_CASE("orthotropic engineering constants reproduce independent uniaxial stresses", "[assembler][orthotropic_benchmark]")
++{
++	const double applied_stress = 2.0;
++	SECTION("plane stress with reciprocal Poisson contraction")
++	{
++		const auto tensor = tensor_from_entries(2, orthotropic_2d);
++		for (int axis = 0; axis < 2; ++axis)
++		{
++			CAPTURE(axis);
++			Eigen::Matrix2d strain = Eigen::Matrix2d::Zero();
++			strain(axis, axis) = applied_stress / orthotropic_2d[axis];
++			strain(1 - axis, 1 - axis) = -0.2 * applied_stress / 120;
++			Eigen::Matrix2d expected = Eigen::Matrix2d::Zero();
++			expected(axis, axis) = applied_stress;
++			check_components(stress_from_strain(tensor, strain), expected);
++		}
++	}
++	SECTION("solid with three independent Young moduli")
++	{
++		// Each column lists the three normal strains under unit axial stress.
++		Eigen::Matrix3d unit_stress_strains;
++		unit_stress_strains << 1.0 / 120, -0.2 / 120, -0.15 / 120,
++			-0.2 / 120, 1.0 / 60, -0.1 / 60,
++			-0.15 / 120, -0.1 / 60, 1.0 / 40;
++		const auto tensor = tensor_from_entries(3, orthotropic_3d);
++		for (int axis = 0; axis < 3; ++axis)
++		{
++			CAPTURE(axis);
++			Eigen::Matrix3d strain = Eigen::Matrix3d::Zero();
++			strain.diagonal() = applied_stress * unit_stress_strains.col(axis);
++			Eigen::Matrix3d expected = Eigen::Matrix3d::Zero();
++			expected(axis, axis) = applied_stress;
++			check_components(stress_from_strain(tensor, strain), expected);
++		}
++	}
++}
++
++TEST_CASE("orthotropic engineering constants reach the isotropic limit", "[assembler][orthotropic_benchmark]")
++{
++	const double young = 210, poisson = 0.27;
++	const double mu = young / (2 * (1 + poisson));
++	SECTION("four constants and E nu agree in plane stress")
++	{
++		const auto orthotropic = tensor_from_entries(2, {young, young, poisson, mu});
++		const auto isotropic = isotropic_tensor(2, young, poisson);
++		Eigen::Matrix2d strain;
++		strain << 0.012, 0.007, 0.007, -0.004;
++		const double lambda_plane_stress = young * poisson / (1 - poisson * poisson);
++		const Eigen::Matrix2d expected = 2 * mu * strain + lambda_plane_stress * strain.trace() * Eigen::Matrix2d::Identity();
++		check_components(stress_from_strain(isotropic, strain), expected);
++		check_components(stress_from_strain(orthotropic, strain), expected);
++	}
++	SECTION("nine constants and E nu agree in three dimensions")
++	{
++		const auto orthotropic = tensor_from_entries(3, {young, young, young, poisson, poisson, poisson, mu, mu, mu});
++		const auto isotropic = isotropic_tensor(3, young, poisson);
++		Eigen::Matrix3d strain;
++		strain << 0.012, 0.007, -0.003, 0.007, -0.004, 0.005, -0.003, 0.005, 0.009;
++		const double lambda = young * poisson / ((1 + poisson) * (1 - 2 * poisson));
++		const Eigen::Matrix3d expected = 2 * mu * strain + lambda * strain.trace() * Eigen::Matrix3d::Identity();
++		check_components(stress_from_strain(isotropic, strain), expected);
++		check_components(stress_from_strain(orthotropic, strain), expected);
++	}
++}
++
++TEST_CASE("orthotropic engineering constants agree with independently packed stiffness", "[assembler][orthotropic_benchmark]")
++{
++	SECTION("four engineering constants and six plane-stress entries")
++	{
++		const auto engineering = tensor_from_entries(2, orthotropic_2d);
++		// nu_yx = 0.1; denominator 1 - nu_xy * nu_yx = 0.98.
++		const auto packed = tensor_from_entries(2, {120 / 0.98, 12 / 0.98, 0, 60 / 0.98, 0, 13});
++		for (int i = 0; i < 3; ++i)
++			for (int j = i; j < 3; ++j)
++			{
++				CAPTURE(i, j);
++				CHECK(engineering(i, j) == Catch::Approx(packed(i, j)).margin(1e-12));
++			}
++	}
++	SECTION("nine engineering constants and twenty-one solid entries")
++	{
++		const auto engineering = tensor_from_entries(3, orthotropic_3d);
++		const auto packed = tensor_from_entries(3, reference_21_entries());
++		for (int i = 0; i < 6; ++i)
++			for (int j = i; j < 6; ++j)
++			{
++				CAPTURE(i, j);
++				CHECK(engineering(i, j) == Catch::Approx(packed(i, j)).margin(1e-12));
++			}
++	}
++}
++
++TEST_CASE("orthotropic material directions reproduce independent Cartesian stress transformation", "[assembler][orthotropic_benchmark]")
++{
++	// Q's columns are the material axes in global coordinates. Use ordinary
++	// 3x3 tensor transformations as the oracle, not a second Voigt rotation.
++	const auto rotations = material_rotations();
++	for (size_t rotation_index = 0; rotation_index < rotations.size(); ++rotation_index)
++	{
++		const auto &rotation = rotations[rotation_index];
++		CAPTURE(rotation_index);
++		// Packed constants isolate rotation from the engineering-constant parser.
++		auto tensor = tensor_from_entries(3, reference_21_entries());
++		rotate_material(tensor, rotation);
++		for (int component = 0; component < 6; ++component)
++		{
++			CAPTURE(component);
++			Eigen::Matrix3d global_strain = Eigen::Matrix3d::Zero();
++			if (component < 3)
++				global_strain(component, component) = 0.01;
++			else
++			{
++				const std::array<std::array<int, 2>, 3> planes = {{{1, 2}, {0, 2}, {0, 1}}};
++				const int i = planes[component - 3][0], j = planes[component - 3][1];
++				global_strain(i, j) = global_strain(j, i) = 0.005;
++			}
++			const Eigen::Matrix3d material_strain = rotation.transpose() * global_strain * rotation;
++			const Eigen::Matrix3d material_stress = reference_orthotropic_stress(material_strain);
++			const Eigen::Matrix3d expected = rotation * material_stress * rotation.transpose();
++			const Eigen::Matrix3d actual = stress_from_strain(tensor, global_strain);
++			check_components(actual, expected);
++			const double reference_energy = 0.5 * material_strain.cwiseProduct(material_stress).sum();
++			CHECK(0.5 * global_strain.cwiseProduct(actual).sum() == Catch::Approx(reference_energy).epsilon(1e-11));
++		}
++	}
++}
++
++TEST_CASE("isotropic stress is invariant under arbitrary material direction", "[assembler][orthotropic_benchmark]")
++{
++	const double young = 210, poisson = 0.27;
++	const double mu = young / (2 * (1 + poisson));
++	const double lambda = young * poisson / ((1 + poisson) * (1 - 2 * poisson));
++	Eigen::Matrix3d strain;
++	strain << 0.012, 0.007, -0.003, 0.007, -0.004, 0.005, -0.003, 0.005, 0.009;
++	const Eigen::Matrix3d expected = 2 * mu * strain + lambda * strain.trace() * Eigen::Matrix3d::Identity();
++	const auto rotations = material_rotations();
++	for (size_t rotation_index = 0; rotation_index < rotations.size(); ++rotation_index)
++	{
++		CAPTURE(rotation_index);
++		auto tensor = isotropic_tensor(3, young, poisson);
++		rotate_material(tensor, rotations[rotation_index]);
++		check_components(stress_from_strain(tensor, strain), expected);
++	}
++}
++
++TEST_CASE("packed orthotropic normal couplings survive a ninety degree material rotation", "[assembler][orthotropic_benchmark]")
++{
++	// An exact signed permutation introduces no shear/normal mixing. Normal
++	// strains therefore isolate symmetric storage of packed entries from both
++	// engineering-shear normalization and the general-angle rotation formula.
++	Eigen::Matrix3d rotation;
++	rotation << 0, -1, 0, 1, 0, 0, 0, 0, 1;
++	auto packed = tensor_from_entries(3, reference_21_entries());
++	auto engineering = tensor_from_entries(3, orthotropic_3d);
++	rotate_material(packed, rotation);
++	rotate_material(engineering, rotation);
++	for (int axis = 0; axis < 3; ++axis)
++	{
++		CAPTURE(axis);
++		Eigen::Matrix3d global_strain = Eigen::Matrix3d::Zero();
++		global_strain(axis, axis) = 0.01;
++		const Eigen::Matrix3d material_strain = rotation.transpose() * global_strain * rotation;
++		const Eigen::Matrix3d expected = rotation * reference_orthotropic_stress(material_strain) * rotation.transpose();
++		INFO("Engineering constants are the full-matrix control; packed entries must preserve every normal Poisson coupling");
++		check_components(stress_from_strain(engineering, global_strain), expected);
++		check_components(stress_from_strain(packed, global_strain), expected);
++	}
++}
++
++TEST_CASE("nodal labels leave high order basis nodes unselected", "[benchmark][nodal]")
++{
++	Eigen::MatrixXd vertices(4, 2);
++	vertices << 0, 0, 1, 0, 1, 1, 0, 1;
++	Eigen::MatrixXi cells(1, 4);
++	cells << 0, 1, 2, 3;
++	const auto mesh = polyfem::mesh::Mesh::create(vertices, cells);
++	REQUIRE(mesh != nullptr);
++	REQUIRE(mesh->n_vertices() == 4);
++	mesh->compute_node_ids([](const size_t, const RowVectorNd &point, const bool) {
++		return point[0] == 1 && point[1] == 1 ? 3 : std::numeric_limits<int>::max();
++	});
++	REQUIRE(mesh->get_node_id(2) == 3);
++	CHECK(mesh->get_node_id(0) == std::numeric_limits<int>::max());
++
++	// Q2 on one quad has four vertex, four edge, and one interior node.
++	// Reproduce nodal-BC setup's full-basis scan: the point force belongs
++	// to exactly one tagged vertex, not to any of the five added nodes.
++	int selected = 0;
++	for (int basis_node = 0; basis_node < 9; ++basis_node)
++	{
++		CAPTURE(basis_node);
++		const int tag = mesh->get_node_id(basis_node);
++		selected += tag == 3;
++		if (basis_node >= mesh->n_vertices())
++			CHECK(tag == -1);
++	}
++	CHECK(selected == 1);
++	CHECK_THROWS_AS(mesh->get_node_id(-1), std::out_of_range);
++
++	// Real Q2 numbering can interleave vertex and higher-order nodes.
++	// Move the loaded vertex beyond the original four-entry label vector,
++	// leaving its old slot unmapped: in-place resizing must not retain a
++	// second copy of the load label at that slot.
++	Eigen::VectorXi input_to_basis(4);
++	input_to_basis << 0, 3, 8, 6;
++	mesh->update_nodes(input_to_basis);
++	CHECK(mesh->get_node_id(8) == 3);
++	CHECK(mesh->get_node_id(2) == -1);
++	CHECK(mesh->get_node_id(3) == std::numeric_limits<int>::max());
++	CHECK(mesh->get_node_id(6) == std::numeric_limits<int>::max());
++	selected = 0;
++	for (int basis_node = 0; basis_node < 9; ++basis_node)
++	{
++		CAPTURE(basis_node);
++		const int tag = mesh->get_node_id(basis_node);
++		selected += tag == 3;
++		if (basis_node != 0 && basis_node != 3 && basis_node != 6 && basis_node != 8)
++			CHECK(tag == -1);
++	}
++	CHECK(selected == 1);
++	CHECK(mesh->get_node_id(9) == -1);
++	CHECK_THROWS_AS(mesh->get_node_id(-1), std::out_of_range);
++}

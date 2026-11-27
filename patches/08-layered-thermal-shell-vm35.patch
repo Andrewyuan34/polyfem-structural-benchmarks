@@ -1,0 +1,167 @@
+--- a/src/polyfem/varforms/KirchhoffLoveShellVarForm.cpp
++++ b/src/polyfem/varforms/KirchhoffLoveShellVarForm.cpp
+@@ -67,6 +67,36 @@
+             if (!condition) log_and_throw_error("KirchhoffLoveShell: {}", message);
+         }
+ 
++
++        struct LayerSection
++        {
++            Eigen::Matrix3d A=Eigen::Matrix3d::Zero(), B=Eigen::Matrix3d::Zero(), D=Eigen::Matrix3d::Zero();
++            Eigen::Vector3d NT=Eigen::Vector3d::Zero(), MT=Eigen::Vector3d::Zero();
++            double thermal_constant=0;
++        };
++        Eigen::Matrix3d layer_C(double E, double nu)
++        {
++            Eigen::Matrix3d C; C << 1,nu,0,nu,1,0,0,0,(1-nu)/2;
++            return E/(1-nu*nu)*C;
++        }
++        LayerSection layered_section(const json &shell, double thickness)
++        {
++            require(shell.at("surface")=="plane", "layered thermal extension currently supports planar shells only");
++            require(std::abs(std::abs(shell.value("normal_sign",1.0))-1)<1e-14,"normal_sign must be +1 or -1");
++            const auto &layers=shell.at("layers"); require(layers.is_array()&&!layers.empty(),"nonempty layer array required");
++            LayerSection S; double z=-thickness/2,total=0;
++            for(const auto &l:layers){
++                const double h=l.at("thickness"),E=l.at("E"),nu=l.at("nu"),alpha=l.at("alpha");
++                require(h>0&&E>0&&nu>-1&&nu<.5,"invalid layer material or thickness");
++                const double z1=z+h, I1=(z1*z1-z*z)/2, I2=(z1*z1*z1-z*z*z)/3;
++                const auto C=layer_C(E,nu); const Eigen::Vector3d epsT=alpha*shell.value("delta_temperature",0.0)*Eigen::Vector3d(1,1,0);
++                S.A+=h*C;S.B+=I1*C;S.D+=I2*C;S.NT+=h*C*epsT;S.MT+=I1*C*epsT;
++                S.thermal_constant+=h*epsT.dot(C*epsT);z=z1;total+=h;
++            }
++            require(std::abs(total-thickness)<=1e-12*std::max(1.0,thickness),"layer thickness sum mismatch");
++            return S;
++        }
++
+         std::vector<double> unique_sorted(std::vector<double> values)
+         {
+             std::sort(values.begin(), values.end());
+@@ -96,7 +126,7 @@
+         require(young_ > 0 && poisson_ > -1 && poisson_ < .5, "invalid elastic constants");
+         const std::string file = resolve_input_path(material.at("shell_file").get<std::string>());
+         std::ifstream stream(file); require(stream.good(), "cannot open shell_file " + file); stream >> shell_;
+-        const std::set<std::string> keys{"surface", "radius", "thickness", "dirichlet_edges", "point_constraints", "point_loads", "line_tractions", "prescribed_polynomial", "sample_resolution", "surface_tractions", "clamp_x_min", "rigid_folds"};
++        const std::set<std::string> keys{"surface", "radius", "thickness", "dirichlet_edges", "point_constraints", "point_loads", "line_tractions", "prescribed_polynomial", "sample_resolution", "surface_tractions", "clamp_x_min", "rigid_folds", "layers", "delta_temperature", "normal_sign"};
+         for (auto it = shell_.begin(); it != shell_.end(); ++it) require(keys.count(it.key()) > 0, "unknown shell_file key: " + it.key());
+         const std::string shape = shell_.at("surface").get<std::string>();
+         require(shape == "sphere" || shape == "plane" || shape == "annulus" || shape == "cylinder" || shape == "le5_folded_strip", "unsupported surface");
+@@ -199,6 +229,7 @@
+             s.a11.setZero(); s.a12.setZero(); s.a22.setZero();
+         }
+         const Eigen::Vector3d cross = s.a1.cross(s.a2); s.area = cross.norm(); s.normal = cross / s.area;
++        s.normal *= shell_.value("normal_sign", 1.0);
+         Eigen::Matrix2d metric; metric << s.a1.dot(s.a1), s.a1.dot(s.a2), s.a1.dot(s.a2), s.a2.dot(s.a2);
+         require(metric.determinant() > 0, "degenerate surface map"); s.inverse_metric = metric.inverse();
+         Eigen::Matrix<double, 2, 3> cov; cov << s.a1.dot(s.a11), s.a1.dot(s.a12), s.a1.dot(s.a22), s.a2.dot(s.a11), s.a2.dot(s.a12), s.a2.dot(s.a22);
+@@ -350,6 +381,14 @@
+             if (std::abs(uv[1] - v_breaks_.front()) < 1e-10) b = 0; if (std::abs(uv[1] - v_breaks_.back()) < 1e-10) b = nv_ - 1;
+             require(a >= 0 && b >= 0, "point constraints currently support parameter corners only");
+             for (const int c : point.at("components")) { require(c >= 0 && c < 3, "invalid point constraint component"); fixed_.push_back(3 * (a * nv_ + b) + c); }
++            for(const auto &slope:point.value("slopes",json::array())){
++                const int axis=slope.at("axis"),c=slope.at("component");
++                require((axis==0||axis==1)&&c>=0&&c<3,"invalid corner slope");
++                const int aa=axis==0?(a==0?1:nu_-2):a, bb=axis==1?(b==0?1:nv_-2):b;
++                const int i=3*(a*nv_+b)+c,j=3*(aa*nv_+bb)+c;
++                equalities_.push_back({i,j});parent[root(j)]=root(i);
++            }
++
+         }
+         if (shell_.contains("prescribed_polynomial"))
+         {
+@@ -482,6 +521,22 @@
+         sum.setZero(); for (int i=0;i<space_.n_bases;++i) sum += rhs_.segment<3>(3*i);
+         diagnostics_["applied_force_sum"] = {sum(0),sum(1),sum(2)};
+         diagnostics_["applied_surface_traction_force_sum"] = {sum(0)-edge_sum(0),sum(1)-edge_sum(1),sum(2)-edge_sum(2)};
++
++        if(shell_.contains("layers")){
++            const auto S=layered_section(shell_,thickness_);quadrature::Quadrature q;quadrature::QuadQuadrature().get_quadrature(quadrature_order_,q);
++            for(const auto &cell:element_spans_){
++                const double u0=u_breaks_[cell[0]],v0=v_breaks_[cell[1]],hu=u_breaks_[cell[0]+1]-u0,hv=v_breaks_[cell[1]+1]-v0;
++                for(int k=0;k<q.weights.size();++k){
++                    const double u=u0+hu*q.points(k,0),v=v0+hv*q.points(k,1);const auto surf=surface(u,v);const auto j=jet(cell[0],cell[1],u,v);
++                    Eigen::MatrixXd Bm,Bb;strain_matrices(surf,j,Bm,Bb);
++                    const Eigen::VectorXd local=q.weights(k)*hu*hv*surf.area*(Bm.transpose()*S.NT-Bb.transpose()*S.MT);
++                    int i=0;for(int a=cell[0];a<=cell[0]+degree_;++a)for(int b=cell[1];b<=cell[1]+degree_;++b,++i)
++                        rhs_.segment<3>(3*(a*nv_+b))+=local.segment<3>(3*i);
++                }
++            }
++            diagnostics_["section_NT"]={S.NT(0),S.NT(1),S.NT(2)};diagnostics_["section_MT"]={S.MT(0),S.MT(1),S.MT(2)};
++            diagnostics_["layer_strain_convention"]="eps(z)=Bm*u-z*Bb*u; z positive along declared normal; layers bottom-to-top";
++        }
+         logger().info("KL loads assembled");
+     }
+ 
+@@ -517,7 +572,13 @@
+                     j.value(i) = values[i].val(k); j.du(i) = values[i].grad(k, 0) / hu; j.dv(i) = values[i].grad(k, 1) / hv;
+                 }
+                 strain_matrices(s, j, Bm, Bb); const Eigen::Matrix3d C = material_tensor(s);
++
++                if(shell_.contains("layers")){
++                    const auto S=layered_section(shell_,thickness_);
++                    local.noalias()+=q.weights(k)*hu*hv*s.area*(Bm.transpose()*S.A*Bm-Bm.transpose()*S.B*Bb-Bb.transpose()*S.B*Bm+Bb.transpose()*S.D*Bb);
++                }else{
+                 local.noalias() += q.weights(k) * hu * hv * s.area * (thickness_ * Bm.transpose() * C * Bm + std::pow(thickness_, 3) / 12 * Bb.transpose() * C * Bb);
++                }
+             }
+             for (int i = 0; i < nd; ++i) for (int j = 0; j < nd; ++j)
+                 triplets.emplace_back(3 * element.bases[i / 3].global()[0].index + i % 3, 3 * element.bases[j / 3].global()[0].index + j % 3, local(i, j));
+@@ -556,6 +617,25 @@
+             point_work += .5 * (force[0] * u(0) + force[1] * u(1) + force[2] * u(2));
+         }
+         diagnostics_["point_load_half_work"] = point_work;
++        if(shell_.contains("layers")){
++            const auto S=layered_section(shell_,thickness_);
++            const double area=(u_breaks_.back()-u_breaks_.front())*(v_breaks_.back()-v_breaks_.front());
++            diagnostics_["elastic_quadratic_form"] = diagnostics_["strain_energy"];
++            diagnostics_["equivalent_thermal_load_half_work"] = diagnostics_["load_half_work"];
++            double thermal_work=0;quadrature::Quadrature q;quadrature::QuadQuadrature().get_quadrature(quadrature_order_,q);
++            for(const auto &cell:element_spans_){
++                const double u0=u_breaks_[cell[0]],v0=v_breaks_[cell[1]],hu=u_breaks_[cell[0]+1]-u0,hv=v_breaks_[cell[1]+1]-v0;
++                for(int k=0;k<q.weights.size();++k){
++                    const double u=u0+hu*q.points(k,0),v=v0+hv*q.points(k,1);const auto j=jet(cell[0],cell[1],u,v);Eigen::MatrixXd Bm,Bb;strain_matrices(surface(u,v),j,Bm,Bb);
++                    Eigen::VectorXd local(3*j.value.size());int i=0;for(int a=cell[0];a<=cell[0]+degree_;++a)for(int b=cell[1];b<=cell[1]+degree_;++b,++i)local.segment<3>(3*i)=solution.block<3,1>(3*(a*nv_+b),0);
++                    thermal_work+=q.weights(k)*hu*hv*((Bm*local).dot(S.NT)-(Bb*local).dot(S.MT));
++                }
++            }
++            diagnostics_["thermal_load_work"] = thermal_work;
++            diagnostics_["strain_energy"] = .5*solution.col(0).dot(internal)-thermal_work+.5*area*S.thermal_constant;
++            diagnostics_["energy_definition"]="true eigenstrain energy, .5*uTKu-uTf_thermal+.5*integral(epsT:C:epsT)";
++        }
++
+         linear->get_info(stats.solver_info); diagnostics_["linear_solver_info"] = stats.solver_info;
+         timings.solving_time = std::chrono::duration<double>(std::chrono::steady_clock::now() - start).count();
+         stats.num_dofs = space_.ndof(); stats.nn_zero = stiffness_.nonZeros();
+@@ -584,7 +664,7 @@
+         const double rotation = strain(omega.cross(s.a1), omega.cross(s.a2), omega.cross(s.a11), omega.cross(s.a12), omega.cross(s.a22)).lpNorm<Eigen::Infinity>();
+         const Eigen::Vector3d du(.21, -.34, .17), dv(-.14, .23, .45), duu(.33, -.22, .11), duv(.42, .13, -.23), dvv(-.12, .35, .27);
+         auto forms = [&s, &du, &dv, &duu, &duv, &dvv](double h) {
+-            const Eigen::Vector3d a = s.a1 + h * du, b = s.a2 + h * dv, n = a.cross(b).normalized(); Eigen::Matrix<double, 6, 1> value;
++            const Eigen::Vector3d a = s.a1 + h * du, b = s.a2 + h * dv, n = a.cross(b).normalized() * s.normal.dot(s.a1.cross(s.a2).normalized()); Eigen::Matrix<double, 6, 1> value;
+             value << .5 * a.dot(a), .5 * b.dot(b), a.dot(b), n.dot(s.a11 + h * duu), n.dot(s.a22 + h * dvv), 2 * n.dot(s.a12 + h * duv); return value;
+         };
+         const double h = 1e-5, finite_difference = ((forms(h) - forms(-h)) / (2 * h) - strain(du, dv, duu, duv, dvv)).lpNorm<Eigen::Infinity>();
+@@ -647,6 +727,23 @@
+             const auto p = surface(u, v).x, d = displacement(u, v, solution);
+             samples << u << ',' << v << ',' << p(0) << ',' << p(1) << ',' << p(2) << ',' << d(0) << ',' << d(1) << ',' << d(2) << '\n';
+         }
++
++        if(shell_.contains("layers")){
++            std::ofstream stress(resolve_output_path("layer_samples.csv"));stress<<std::setprecision(17)<<"x,y,layer,z_normal,sigma_x,sigma_y,tau_xy,eps_x,eps_y,gamma_xy,kappa_x,kappa_y,kappa_xy\n";
++            for(int a=0;a<=n;++a)for(int b=0;b<=n;++b){
++                const double u=u_breaks_.front()+(u_breaks_.back()-u_breaks_.front())*a/n,v=v_breaks_.front()+(v_breaks_.back()-v_breaks_.front())*b/n;
++                const int eu=span(u_breaks_,u),ev=span(v_breaks_,v);const auto j=jet(eu,ev,u,v);Eigen::MatrixXd Bm,Bb;strain_matrices(surface(u,v),j,Bm,Bb);
++                Eigen::VectorXd local(3*j.value.size());int k=0;for(int i=eu;i<=eu+degree_;++i)for(int j=ev;j<=ev+degree_;++j,++k)local.segment<3>(3*k)=solution.block<3,1>(3*(i*nv_+j),0);
++                const Eigen::Vector3d em=Bm*local,kappa=Bb*local;double z=-thickness_/2;int li=0;
++                for(const auto &l:shell_.at("layers")){
++                    const double h=l.at("thickness"),alpha=l.at("alpha");const auto C=layer_C(l.at("E"),l.at("nu"));
++                    for(double zz:{z,z+h}){
++                        const Eigen::Vector3d eps=em-zz*kappa,epsT=alpha*shell_.value("delta_temperature",0.0)*Eigen::Vector3d(1,1,0),sig=C*(eps-epsT);
++                        stress<<u<<','<<v<<','<<li<<','<<zz;for(int c=0;c<3;++c)stress<<','<<sig(c);for(int c=0;c<3;++c)stress<<','<<eps(c);for(int c=0;c<3;++c)stress<<','<<kappa(c);stress<<'\n';
++                    }z+=h;++li;
++                }
++            }
++        }
+         std::ofstream note(resolve_output_path("shell_coefficients_metadata.json")); note << std::setw(2) << json{{"ordering", "u basis major, v basis minor, Cartesian component xyz interleaved"}, {"solution_type", "B-spline control coefficients, not nodal displacement values"}, {"nodes_type", "physical surface at Greville parameters, not interpolatory DOF positions"}, {"u_knots", u_knots_}, {"v_knots", v_knots_}} << std::endl;
+     }
+ }

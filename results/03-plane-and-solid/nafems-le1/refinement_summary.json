@@ -1,0 +1,757 @@
+{
+  "all_pass": true,
+  "runs": [
+    {
+      "case_id": "nle1xf3c_converted",
+      "directory": "nle1xf3c_converted",
+      "manual_control": false,
+      "audit": {
+        "vertices": 12,
+        "elements": 12,
+        "area": 5.200696458393178,
+        "minimum_element_area": 0.1415624840625,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.5
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.25
+        ],
+        "load_check_absolute_error": 0.0,
+        "boundary_dofs": 6
+      },
+      "input_sha256": "c918ae72614071e2afd232a143a04e969b4d556467c307f86984695a6ed67baa",
+      "mesh_sha256": "d4eeadedd78084c49ef3f6844a11895b79070bbc625a9e74781d74f1aa45f4d7",
+      "boundary_sha256": "f83bc542881af46a885f059b9b9cd33203d17ae358081a9d0d9fb588677c34e0",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 12,
+        "probe_displacement": [
+          7.45691108601393e-05,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 51.03621536608784,
+        "stress_yy_gauss_extrapolated_MPa": 51.03621536608784,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.44944751492893376,
+        "max_constraint_violation": 0.0,
+        "independent_FE_max_displacement_difference": 6.505213034913027e-19,
+        "independent_FE_relative_displacement_difference": 1.6430434158048522e-15,
+        "free_residual_relative": 2.3878349567353634e-14,
+        "reaction_resultant_per_thickness": [
+          -27.500000000000014,
+          -32.49999999999999
+        ],
+        "applied_resultant_per_thickness": [
+          27.5,
+          32.5
+        ],
+        "published_Abaqus_MPa": 51.04,
+        "published_relative_difference_direct": 7.415035094360256e-05,
+        "published_relative_difference_extrapolated": 7.415035094360256e-05
+      },
+      "checks": {
+        "constraints": true,
+        "independent_FE_displacement": true,
+        "independent_FE_equilibrium": true,
+        "published_rounding_interval": true
+      },
+      "status": "pass",
+      "seconds": 18.18699999997625
+    },
+    {
+      "case_id": "nle1xf3c_manual_control",
+      "directory": "nle1xf3c_manual_control",
+      "manual_control": true,
+      "audit": {
+        "vertices": 12,
+        "elements": 12,
+        "area": 5.200696458393178,
+        "minimum_element_area": 0.1415624840625,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.5
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.25
+        ],
+        "load_check_absolute_error": 0.0,
+        "boundary_dofs": 6
+      },
+      "input_sha256": "b42928106c69465edd65c291b4a05af33eee4401da944795fc7919a9d3b74a1f",
+      "mesh_sha256": "d4eeadedd78084c49ef3f6844a11895b79070bbc625a9e74781d74f1aa45f4d7",
+      "boundary_sha256": "c9ace0f78a362a95207988b896996cb0af566f9b842f5355374259a4474f7725",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 12,
+        "probe_displacement": [
+          7.45691108601393e-05,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 51.03621536608784,
+        "stress_yy_gauss_extrapolated_MPa": 51.03621536608784,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.44944751492893376,
+        "max_constraint_violation": 0.0,
+        "independent_FE_max_displacement_difference": 8.673617379884035e-19,
+        "independent_FE_relative_displacement_difference": 2.0169389396430816e-15,
+        "free_residual_relative": 2.2022168253126577e-14,
+        "reaction_resultant_per_thickness": [
+          -27.50000000000002,
+          -32.49999999999999
+        ],
+        "applied_resultant_per_thickness": [
+          27.5,
+          32.5
+        ],
+        "published_Abaqus_MPa": 51.04,
+        "published_relative_difference_direct": 7.415035094360256e-05,
+        "published_relative_difference_extrapolated": 7.415035094360256e-05
+      },
+      "checks": {
+        "constraints": true,
+        "independent_FE_displacement": true,
+        "independent_FE_equilibrium": true,
+        "published_rounding_interval": true
+      },
+      "status": "pass",
+      "seconds": 19.64100000000326
+    },
+    {
+      "case_id": "nle1xf3f_converted",
+      "directory": "nle1xf3f_converted",
+      "manual_control": false,
+      "audit": {
+        "vertices": 35,
+        "elements": 48,
+        "area": 5.363869056320085,
+        "minimum_element_area": 0.036434084218749996,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.5
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.25
+        ],
+        "load_check_absolute_error": 0.0,
+        "boundary_dofs": 10
+      },
+      "input_sha256": "c918ae72614071e2afd232a143a04e969b4d556467c307f86984695a6ed67baa",
+      "mesh_sha256": "85d877faf806a0148ae2ae652c2fae10be4d5b70b7dd39740e25a3743cbed408",
+      "boundary_sha256": "9c9784af5391dc91d350c129df7509092e563496db69ec1a9a415335cb6b861d",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 35,
+        "probe_displacement": [
+          -5.38694615569341e-06,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 71.25933163048417,
+        "stress_yy_gauss_extrapolated_MPa": 71.25933163048417,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.23129092092250092,
+        "max_constraint_violation": 0.0,
+        "independent_FE_max_displacement_difference": 2.0599841277224584e-18,
+        "independent_FE_relative_displacement_difference": 3.2990110134277522e-15,
+        "free_residual_relative": 6.479327691072357e-14,
+        "reaction_resultant_per_thickness": [
+          -27.50000000000004,
+          -32.49999999999977
+        ],
+        "applied_resultant_per_thickness": [
+          27.5,
+          32.5
+        ],
+        "published_Abaqus_MPa": 71.26,
+        "published_relative_difference_direct": 9.379308389512175e-06,
+        "published_relative_difference_extrapolated": 9.379308389512175e-06
+      },
+      "checks": {
+        "constraints": true,
+        "independent_FE_displacement": true,
+        "independent_FE_equilibrium": true,
+        "published_rounding_interval": true
+      },
+      "status": "pass",
+      "seconds": 19.625
+    },
+    {
+      "case_id": "nle1xf3f_manual_control",
+      "directory": "nle1xf3f_manual_control",
+      "manual_control": true,
+      "audit": {
+        "vertices": 35,
+        "elements": 48,
+        "area": 5.363869056320085,
+        "minimum_element_area": 0.036434084218749996,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.5
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.25
+        ],
+        "load_check_absolute_error": 0.0,
+        "boundary_dofs": 10
+      },
+      "input_sha256": "89610051d49bf9e4f2580af6884ef48112b6ce4f6041ce84b2eed800d97a07af",
+      "mesh_sha256": "85d877faf806a0148ae2ae652c2fae10be4d5b70b7dd39740e25a3743cbed408",
+      "boundary_sha256": "682238f5c0a8893984df74e99b37d931f4ab9cfb673babb2b1c331caed761008",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 35,
+        "probe_displacement": [
+          -5.38694615569344e-06,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 71.25933163048417,
+        "stress_yy_gauss_extrapolated_MPa": 71.25933163048417,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.23129092092250092,
+        "max_constraint_violation": 0.0,
+        "independent_FE_max_displacement_difference": 2.0599841277224584e-18,
+        "independent_FE_relative_displacement_difference": 3.2903816739903323e-15,
+        "free_residual_relative": 6.893048357499876e-14,
+        "reaction_resultant_per_thickness": [
+          -27.500000000000043,
+          -32.49999999999978
+        ],
+        "applied_resultant_per_thickness": [
+          27.5,
+          32.5
+        ],
+        "published_Abaqus_MPa": 71.26,
+        "published_relative_difference_direct": 9.379308389512175e-06,
+        "published_relative_difference_extrapolated": 9.379308389512175e-06
+      },
+      "checks": {
+        "constraints": true,
+        "independent_FE_displacement": true,
+        "independent_FE_equilibrium": true,
+        "published_rounding_interval": true
+      },
+      "status": "pass",
+      "seconds": 23.43699999997625
+    },
+    {
+      "case_id": "nle1xf4c_converted",
+      "directory": "nle1xf4c_converted",
+      "manual_control": false,
+      "audit": {
+        "vertices": 12,
+        "elements": 6,
+        "area": 5.200696458393177,
+        "minimum_element_area": 0.4488430571567015,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.5
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.25
+        ],
+        "load_check_absolute_error": 0.0,
+        "boundary_dofs": 6
+      },
+      "input_sha256": "c918ae72614071e2afd232a143a04e969b4d556467c307f86984695a6ed67baa",
+      "mesh_sha256": "f790086001b585ccc7277cd44f1e894e39705c62befdb0d6991cfe30aaa847ae",
+      "boundary_sha256": "2def693f218398c38e2caac409c55f03a799545eb08c9c8df1050876fe63003f",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 12,
+        "probe_displacement": [
+          5.55719629574251e-06,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 75.11685216669176,
+        "stress_yy_gauss_extrapolated_MPa": 66.72679813911044,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.18967797015434995,
+        "max_constraint_violation": 0.0,
+        "independent_FE_max_displacement_difference": 9.75781955236954e-19,
+        "independent_FE_relative_displacement_difference": 2.295956780768647e-15,
+        "free_residual_relative": 1.2324434752248223e-14,
+        "reaction_resultant_per_thickness": [
+          -27.499999999999982,
+          -32.50000000000004
+        ],
+        "applied_resultant_per_thickness": [
+          27.5,
+          32.5
+        ],
+        "published_Abaqus_MPa": 66.73,
+        "published_relative_difference_direct": 0.12568338328625428,
+        "published_relative_difference_extrapolated": 4.7982330129814343e-05
+      },
+      "checks": {
+        "constraints": true,
+        "independent_FE_displacement": true,
+        "independent_FE_equilibrium": true,
+        "published_rounding_interval": true
+      },
+      "status": "pass",
+      "seconds": 22.01500000001397
+    },
+    {
+      "case_id": "nle1xf4c_manual_control",
+      "directory": "nle1xf4c_manual_control",
+      "manual_control": true,
+      "audit": {
+        "vertices": 12,
+        "elements": 6,
+        "area": 5.200696458393177,
+        "minimum_element_area": 0.4488430571567015,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.5
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.25
+        ],
+        "load_check_absolute_error": 0.0,
+        "boundary_dofs": 6
+      },
+      "input_sha256": "b42928106c69465edd65c291b4a05af33eee4401da944795fc7919a9d3b74a1f",
+      "mesh_sha256": "f790086001b585ccc7277cd44f1e894e39705c62befdb0d6991cfe30aaa847ae",
+      "boundary_sha256": "787f123ee647dcd0bbaea5fd9f931a85c447253c2753def27b9de8760d13e26f",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 12,
+        "probe_displacement": [
+          5.55719629574251e-06,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 75.11685216669176,
+        "stress_yy_gauss_extrapolated_MPa": 66.72679813911044,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.18967797015434995,
+        "max_constraint_violation": 0.0,
+        "independent_FE_max_displacement_difference": 9.75781955236954e-19,
+        "independent_FE_relative_displacement_difference": 2.295956780768647e-15,
+        "free_residual_relative": 1.2324434752248223e-14,
+        "reaction_resultant_per_thickness": [
+          -27.499999999999982,
+          -32.50000000000004
+        ],
+        "applied_resultant_per_thickness": [
+          27.5,
+          32.5
+        ],
+        "published_Abaqus_MPa": 66.73,
+        "published_relative_difference_direct": 0.12568338328625428,
+        "published_relative_difference_extrapolated": 4.7982330129814343e-05
+      },
+      "checks": {
+        "constraints": true,
+        "independent_FE_displacement": true,
+        "independent_FE_equilibrium": true,
+        "published_rounding_interval": true
+      },
+      "status": "pass",
+      "seconds": 18.719000000040978
+    },
+    {
+      "case_id": "nle1xf4f_converted",
+      "directory": "nle1xf4f_converted",
+      "manual_control": false,
+      "audit": {
+        "vertices": 35,
+        "elements": 24,
+        "area": 5.363869056320084,
+        "minimum_element_area": 0.09386290330159802,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.5
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.25
+        ],
+        "load_check_absolute_error": 0.0,
+        "boundary_dofs": 10
+      },
+      "input_sha256": "c918ae72614071e2afd232a143a04e969b4d556467c307f86984695a6ed67baa",
+      "mesh_sha256": "86630ece173f3c504682f089e3996e37c63ecfda9cb56c79412a94f2c0d8042f",
+      "boundary_sha256": "2c33ae8f0ab0ff44f499d84a4b56ac3b14196f4dfe24cc0129fa984caf0663e5",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 35,
+        "probe_displacement": [
+          -6.32223270405395e-05,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 89.19006932400106,
+        "stress_yy_gauss_extrapolated_MPa": 84.5390287306405,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.03786332983817631,
+        "max_constraint_violation": 0.0,
+        "independent_FE_max_displacement_difference": 7.047314121155779e-19,
+        "independent_FE_relative_displacement_difference": 1.1755129168389591e-15,
+        "free_residual_relative": 4.1316359647108956e-14,
+        "reaction_resultant_per_thickness": [
+          -27.50000000000003,
+          -32.499999999999844
+        ],
+        "applied_resultant_per_thickness": [
+          27.5,
+          32.5
+        ],
+        "published_Abaqus_MPa": 84.54,
+        "published_relative_difference_direct": 0.0550043686302466,
+        "published_relative_difference_extrapolated": 1.1488873426945823e-05
+      },
+      "checks": {
+        "constraints": true,
+        "independent_FE_displacement": true,
+        "independent_FE_equilibrium": true,
+        "published_rounding_interval": true
+      },
+      "status": "pass",
+      "seconds": 16.92200000002049
+    },
+    {
+      "case_id": "nle1xf4f_manual_control",
+      "directory": "nle1xf4f_manual_control",
+      "manual_control": true,
+      "audit": {
+        "vertices": 35,
+        "elements": 24,
+        "area": 5.363869056320084,
+        "minimum_element_area": 0.09386290330159802,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.5
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.25
+        ],
+        "load_check_absolute_error": 0.0,
+        "boundary_dofs": 10
+      },
+      "input_sha256": "89610051d49bf9e4f2580af6884ef48112b6ce4f6041ce84b2eed800d97a07af",
+      "mesh_sha256": "86630ece173f3c504682f089e3996e37c63ecfda9cb56c79412a94f2c0d8042f",
+      "boundary_sha256": "6da4ca62152ad040328896fbc0aaabb290367df031d17989acdaf5db81000bfa",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 35,
+        "probe_displacement": [
+          -6.32223270405396e-05,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 89.19006932400107,
+        "stress_yy_gauss_extrapolated_MPa": 84.5390287306405,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.037863329838176196,
+        "max_constraint_violation": 0.0,
+        "independent_FE_max_displacement_difference": 7.047314121155779e-19,
+        "independent_FE_relative_displacement_difference": 1.1747964670874549e-15,
+        "free_residual_relative": 4.1494824463724895e-14,
+        "reaction_resultant_per_thickness": [
+          -27.500000000000032,
+          -32.499999999999844
+        ],
+        "applied_resultant_per_thickness": [
+          27.5,
+          32.5
+        ],
+        "published_Abaqus_MPa": 84.54,
+        "published_relative_difference_direct": 0.055004368630246825,
+        "published_relative_difference_extrapolated": 1.1488873426945823e-05
+      },
+      "checks": {
+        "constraints": true,
+        "independent_FE_displacement": true,
+        "independent_FE_equilibrium": true,
+        "published_rounding_interval": true
+      },
+      "status": "pass",
+      "seconds": 16.96799999999348
+    },
+    {
+      "case_id": "native_q1_4x12",
+      "directory": "native_q1_4x12",
+      "manual_control": false,
+      "audit": {
+        "vertices": 65,
+        "elements": 48,
+        "area": 5.43315275115965,
+        "minimum_element_area": 0.05002618733440625,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.49999999999999
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.2499999999999996
+        ],
+        "load_check_absolute_error": 7.105427357601002e-15,
+        "boundary_dofs": 10
+      },
+      "input_sha256": "c918ae72614071e2afd232a143a04e969b4d556467c307f86984695a6ed67baa",
+      "mesh_sha256": "55a76bcf40e005ebcca5b8284a453b69c7874b410d0c8c72ebe4d68d9bff30df",
+      "boundary_sha256": "4e8a3045176f394c4fe1d9e58dc47589286799420863d1c239a762a8b8f77c08",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 65,
+        "probe_displacement": [
+          -8.57973136710153e-05,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 91.20882822100266,
+        "stress_yy_gauss_extrapolated_MPa": 87.05083656787599,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.016085995458439473,
+        "max_constraint_violation": 0.0,
+        "independent_FE_max_displacement_difference": 3.686287386450715e-18,
+        "independent_FE_relative_displacement_difference": 7.232390251081634e-15,
+        "free_residual_relative": 5.767273222490976e-14,
+        "reaction_resultant_per_thickness": [
+          -27.500000000000046,
+          -32.50000000000014
+        ],
+        "applied_resultant_per_thickness": [
+          27.500000000000004,
+          32.49999999999999
+        ]
+      },
+      "checks": {
+        "constraints": true,
+        "independent_FE_displacement": true,
+        "independent_FE_equilibrium": true
+      },
+      "status": "pass",
+      "seconds": 16.54700000002049
+    },
+    {
+      "case_id": "native_q2_4x12",
+      "directory": "native_q2_4x12",
+      "manual_control": false,
+      "audit": {
+        "vertices": 65,
+        "elements": 48,
+        "area": 5.43315275115965,
+        "minimum_element_area": 0.05002618733440625,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.49999999999999
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.2499999999999996
+        ],
+        "load_check_absolute_error": 7.105427357601002e-15,
+        "boundary_dofs": 10
+      },
+      "input_sha256": "6a0dd29e06062a816c1e17b34c78cbbd0b30f493e395f7a428f27ad298a50a2f",
+      "mesh_sha256": "55a76bcf40e005ebcca5b8284a453b69c7874b410d0c8c72ebe4d68d9bff30df",
+      "boundary_sha256": "4e8a3045176f394c4fe1d9e58dc47589286799420863d1c239a762a8b8f77c08",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 225,
+        "probe_displacement": [
+          -0.000101634750341674,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 96.54828114441789,
+        "stress_yy_gauss_extrapolated_MPa": 96.54828114441789,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.0415132809538068,
+        "max_constraint_violation": 0.0
+      },
+      "checks": {
+        "constraints": true
+      },
+      "status": "pass",
+      "seconds": 16.65700000000652
+    },
+    {
+      "case_id": "native_q1_8x24",
+      "directory": "native_q1_8x24",
+      "manual_control": false,
+      "audit": {
+        "vertices": 225,
+        "elements": 192,
+        "area": 5.444810508409407,
+        "minimum_element_area": 0.01135666035903056,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.49999999999999
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.2499999999999996
+        ],
+        "load_check_absolute_error": 7.105427357601002e-15,
+        "boundary_dofs": 18
+      },
+      "input_sha256": "c918ae72614071e2afd232a143a04e969b4d556467c307f86984695a6ed67baa",
+      "mesh_sha256": "b0b30ac32d86c3468a179977433f7b8c4fd9808ef7245a5066dc7ffa5270070d",
+      "boundary_sha256": "c56258ffb21dfc18d5cabf5bcf36c3479255f65577c042a50e30da787c02af68",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 225,
+        "probe_displacement": [
+          -9.73190969944496e-05,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 94.51651496853786,
+        "stress_yy_gauss_extrapolated_MPa": 92.91090841281827,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.01959563072856385,
+        "max_constraint_violation": 0.0,
+        "independent_FE_max_displacement_difference": 1.1492543028346347e-17,
+        "independent_FE_relative_displacement_difference": 2.157015844157915e-14,
+        "free_residual_relative": 1.9520737174856501e-13,
+        "reaction_resultant_per_thickness": [
+          -27.49999999999998,
+          -32.500000000000156
+        ],
+        "applied_resultant_per_thickness": [
+          27.500000000000004,
+          32.49999999999999
+        ]
+      },
+      "checks": {
+        "constraints": true,
+        "independent_FE_displacement": true,
+        "independent_FE_equilibrium": true
+      },
+      "status": "pass",
+      "seconds": 16.82799999997951
+    },
+    {
+      "case_id": "native_q2_8x24",
+      "directory": "native_q2_8x24",
+      "manual_control": false,
+      "audit": {
+        "vertices": 225,
+        "elements": 192,
+        "area": 5.444810508409407,
+        "minimum_element_area": 0.01135666035903056,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.49999999999999
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.2499999999999996
+        ],
+        "load_check_absolute_error": 7.105427357601002e-15,
+        "boundary_dofs": 18
+      },
+      "input_sha256": "6a0dd29e06062a816c1e17b34c78cbbd0b30f493e395f7a428f27ad298a50a2f",
+      "mesh_sha256": "b0b30ac32d86c3468a179977433f7b8c4fd9808ef7245a5066dc7ffa5270070d",
+      "boundary_sha256": "c56258ffb21dfc18d5cabf5bcf36c3479255f65577c042a50e30da787c02af68",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 833,
+        "probe_displacement": [
+          -0.000102176667043121,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 94.25584817627423,
+        "stress_yy_gauss_extrapolated_MPa": 94.25584817627423,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.01678369122194412,
+        "max_constraint_violation": 0.0
+      },
+      "checks": {
+        "constraints": true
+      },
+      "status": "pass",
+      "seconds": 16.28100000001723
+    },
+    {
+      "case_id": "native_q2_16x48",
+      "directory": "native_q2_16x48",
+      "manual_control": false,
+      "audit": {
+        "vertices": 833,
+        "elements": 768,
+        "area": 5.44772728982572,
+        "minimum_element_area": 0.0026972010976270416,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.49999999999999
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.2499999999999996
+        ],
+        "load_check_absolute_error": 7.105427357601002e-15,
+        "boundary_dofs": 34
+      },
+      "input_sha256": "6a0dd29e06062a816c1e17b34c78cbbd0b30f493e395f7a428f27ad298a50a2f",
+      "mesh_sha256": "52c4d4103346913554c177fa71491ecc977026efa27c32aa93dd7f7c447058ac",
+      "boundary_sha256": "4a50518cca26927a628b79b5e2614107f6c5293ac960e4a9df670d4b14445368",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 3201,
+        "probe_displacement": [
+          -0.000102215422609298,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 93.19333003987839,
+        "stress_yy_gauss_extrapolated_MPa": 93.19333003987839,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.0053217911529490625,
+        "max_constraint_violation": 0.0
+      },
+      "checks": {
+        "constraints": true
+      },
+      "status": "pass",
+      "seconds": 17.35899999999674
+    },
+    {
+      "case_id": "native_q2_32x96",
+      "directory": "native_q2_32x96",
+      "manual_control": false,
+      "audit": {
+        "vertices": 3201,
+        "elements": 3072,
+        "area": 5.448456631620091,
+        "minimum_element_area": 0.0006566833562377875,
+        "per_thickness_load_resultant": [
+          27.5,
+          32.5
+        ],
+        "total_load_resultant": [
+          2.75,
+          3.25
+        ],
+        "load_check_absolute_error": 0.0,
+        "boundary_dofs": 66
+      },
+      "input_sha256": "6a0dd29e06062a816c1e17b34c78cbbd0b30f493e395f7a428f27ad298a50a2f",
+      "mesh_sha256": "1baeaa92915151b642e836489d203f211ee93c1d4ad19cbd5c273c15e07c32f4",
+      "boundary_sha256": "a38e9b20d1e34300341f0b1faeb54fcf981a58d5a0103aa379f9c644deff615e",
+      "exitcode": 0,
+      "observables": {
+        "basis_nodes": 12545,
+        "probe_displacement": [
+          -0.000102211586647259,
+          0.0
+        ],
+        "stress_yy_direct_MPa": 92.81495675164014,
+        "stress_yy_gauss_extrapolated_MPa": 92.81495675164014,
+        "reference_MPa": 92.7,
+        "reference_relative_error": 0.0012400944082000542,
+        "max_constraint_violation": 0.0
+      },
+      "checks": {
+        "constraints": true
+      },
+      "status": "pass",
+      "seconds": 22.07799999997951
+    }
+  ],
+  "new_native_solves": 14,
+  "executable_sha256": "2f60356c3e037f541342e1e38b8d7d87abebc9185d0d3a44eecf61503ccb42b7"
+}

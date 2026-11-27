@@ -1,0 +1,49 @@
+{
+  "equality_pairs": [
+    [
+      2,
+      5
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      20,
+      23
+    ],
+    [
+      29,
+      32
+    ],
+    [
+      38,
+      41
+    ],
+    [
+      47,
+      50
+    ],
+    [
+      56,
+      59
+    ],
+    [
+      2,
+      11
+    ]
+  ],
+  "fixed_dofs": [
+    1,
+    10,
+    19,
+    28,
+    37,
+    46,
+    55,
+    0,
+    1,
+    2
+  ],
+  "relation": "full coefficients = prescribed + reduction * free coefficients"
+}

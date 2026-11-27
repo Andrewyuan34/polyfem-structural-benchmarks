@@ -1,0 +1,29 @@
+{
+  "thickness": 0.1,
+  "density": 0.000253881,
+  "penalty": 20,
+  "export_components": true,
+  "clamped_edges": [
+    {
+      "axis": 0,
+      "position": 0.0,
+      "tolerance": 1e-09
+    }
+  ],
+  "point_loads": [
+    {
+      "point": [
+        6.0,
+        -0.1
+      ],
+      "value": 0.5
+    },
+    {
+      "point": [
+        6.0,
+        0.1
+      ],
+      "value": 0.5
+    }
+  ]
+}

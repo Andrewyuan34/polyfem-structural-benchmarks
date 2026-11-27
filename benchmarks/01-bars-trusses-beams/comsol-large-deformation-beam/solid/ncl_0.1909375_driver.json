@@ -1,0 +1,6 @@
+{
+  "config": "ncl_0.1909375_config.json",
+  "output": "output",
+  "gradient_policy": "raw_free_component_v1",
+  "initial_solution": "h80x4_p3q9_extreme_NCL0d190625000000_trial005/native/solution17.txt"
+}

@@ -1,0 +1,105 @@
+{
+  "model": "linear_sax_corrected",
+  "thickness": 0.01,
+  "shear_factor": 0.8333333333333334,
+  "patches": [
+    {
+      "kind": "circle",
+      "center": [
+        0,
+        0.75
+      ],
+      "radius": 0.25,
+      "angle0": -1.5707963267948966,
+      "angle1": -0.9272952180016123,
+      "elements": 64,
+      "pressure": 1000000.0
+    },
+    {
+      "kind": "circle",
+      "center": [
+        0.1875,
+        0.5
+      ],
+      "radius": 0.0625,
+      "angle0": 2.214297435588181,
+      "angle1": 0,
+      "elements": 64,
+      "pressure": 1000000.0
+    },
+    {
+      "kind": "line",
+      "start": [
+        0.25,
+        0.5
+      ],
+      "end": [
+        0.25,
+        0
+      ],
+      "elements": 64,
+      "pressure": 1000000.0
+    }
+  ],
+  "ties": [
+    [
+      {
+        "patch": 0,
+        "side": "end"
+      },
+      {
+        "patch": 1,
+        "side": "start"
+      }
+    ],
+    [
+      {
+        "patch": 1,
+        "side": "end"
+      },
+      {
+        "patch": 2,
+        "side": "start"
+      }
+    ]
+  ],
+  "dirichlet": [
+    {
+      "patch": 0,
+      "side": "start",
+      "values": [
+        0.0,
+        null,
+        0.0
+      ]
+    },
+    {
+      "patch": 2,
+      "side": "end",
+      "values": [
+        null,
+        0.0,
+        null
+      ]
+    }
+  ],
+  "nodal_loads": [],
+  "probes": [
+    {
+      "patch": 1,
+      "q": 0.006856611867634083,
+      "zeta": 0.005,
+      "name": "D_outer",
+      "side": "right"
+    },
+    {
+      "patch": 1,
+      "q": 0.006856611867634083,
+      "zeta": -0.005,
+      "name": "D_inner",
+      "side": "right"
+    }
+  ],
+  "sample_resolution": 192,
+  "label": "le8"
+}

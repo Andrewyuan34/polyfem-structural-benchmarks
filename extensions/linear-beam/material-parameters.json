@@ -1,0 +1,410 @@
+[
+    {
+        "pointer": "/type",
+        "type": "string",
+        "options": [
+            "Stokes",
+            "NavierStokes",
+            "NavierStokesFSI",
+            "OperatorSplitting",
+            "Electrostatics",
+            "IncompressibleLinearElasticity",
+            "Laplacian",
+            "Helmholtz",
+            "Bilaplacian",
+            "KirchhoffLoveShell",
+            "AxisymmetricShell",
+            "C0InteriorPenaltyPlate",
+            "ThermoElasticity",
+            "LinearRod"
+        ],
+        "doc": "Type of material"
+    },
+    {
+        "pointer": "/",
+        "type": "include",
+        "spec_file": "elastic-material-parameters.json",
+        "doc": "Elastic material parameter variants."
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "Stokes",
+        "required": [
+            "type",
+            "viscosity",
+            "velocity_space_id",
+            "pressure_space_id"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "Material Parameters including ID, viscosity, density ($\\rho$)"
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "NavierStokes",
+        "required": [
+            "type",
+            "viscosity",
+            "velocity_space_id",
+            "pressure_space_id"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "Material Parameters including ID, viscosity, density ($\\rho$)"
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "NavierStokesFSI",
+        "required": [
+            "type",
+            "viscosity",
+            "velocity_space_id",
+            "pressure_space_id",
+            "mesh_displacement_space_id",
+            "mesh_material"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "ALE Navier-Stokes material with a nested elastic material for mesh displacement."
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "NavierStokesFSI",
+        "required": [
+            "type",
+            "viscosity",
+            "velocity_space_id",
+            "pressure_space_id",
+            "mesh_displacement_space_id",
+            "mesh_material",
+            "fluid_geometry_id",
+            "solid_geometry_id",
+            "displacement_space_id",
+            "solid_material"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "Two-mesh ALE Navier-Stokes material with an independently assembled physical solid."
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "OperatorSplitting",
+        "required": [
+            "type",
+            "viscosity",
+            "velocity_space_id",
+            "pressure_space_id"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "Material Parameters including ID, viscosity, density ($\\rho$)"
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "Electrostatics",
+        "required": [
+            "type",
+            "epsilon"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "Material Parameters including ID, density ($\\rho$)"
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "IncompressibleLinearElasticity",
+        "required": [
+            "type",
+            "E",
+            "nu",
+            "displacement_space_id",
+            "pressure_space_id"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "Material Parameters including ID, Young's modulus ($E$), Poisson's ratio ($\\nu$), density ($\\rho$)"
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "IncompressibleLinearElasticity",
+        "required": [
+            "type",
+            "lambda",
+            "mu",
+            "displacement_space_id",
+            "pressure_space_id"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "Material Parameters including ID, Lam\u00e9 first ($\\lambda$), Lam\u00e9 second ($\\mu$), density ($\\rho$)"
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "Laplacian",
+        "required": [
+            "type"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "Material Parameters including ID, density ($\\rho$)"
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "Helmholtz",
+        "required": [
+            "type",
+            "k"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "Material Parameters including ID, k, density ($\\rho$)"
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "Bilaplacian",
+        "required": [
+            "type",
+            "solution_space_id",
+            "auxiliary_space_id"
+        ],
+        "optional": [
+            "id",
+            "rho"
+        ],
+        "doc": "Material Parameters including ID, density ($\\rho$)"
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "ThermoElasticity",
+        "required": [
+            "type",
+            "displacement_space_id",
+            "temperature_space_id",
+            "elastic_material",
+            "alpha",
+            "T0"
+        ],
+        "optional": [
+            "id",
+            "rho",
+            "heat_capacity",
+            "conductivity"
+        ],
+        "doc": "Thermoelastic mixed material. The displacement block currently reuses the nested elastic_material and the temperature block uses a scalar Laplacian."
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "AxisymmetricShell",
+        "required": [
+            "type",
+            "E",
+            "nu",
+            "shell_file"
+        ],
+        "optional": [
+            "id"
+        ],
+        "doc": "Experimental static linear axisymmetric shear-deformable shell, ur/uz/director rotation fields, meridian geometry and loads in shell_file."
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "KirchhoffLoveShell",
+        "required": [
+            "type",
+            "E",
+            "nu",
+            "shell_file"
+        ],
+        "optional": [
+            "id"
+        ],
+        "doc": "Experimental linear Kirchhoff-Love shell with a 2D parameter mesh, three displacement components, and an explicit shell definition file."
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "C0InteriorPenaltyPlate",
+        "required": [
+            "type",
+            "E",
+            "nu",
+            "plate_file"
+        ],
+        "optional": [
+            "id"
+        ],
+        "doc": "Static scalar Q2 Kirchhoff-Love plate on conforming planar quadrilaterals with symmetric C0 interior penalty."
+    },
+    {
+        "pointer": "/plate_file",
+        "type": "string",
+        "doc": "Path to the plate thickness, penalty, boundary conditions and transverse loads."
+    },
+    {
+        "pointer": "/shell_file",
+        "type": "string",
+        "doc": "Path to the shell surface, thickness, point-load and slope-boundary definitions."
+    },
+    {
+        "pointer": "/viscosity",
+        "type": "include",
+        "spec_file": "value-no.json",
+        "doc": "Fuild's viscosity"
+    },
+    {
+        "pointer": "/velocity_space_id",
+        "type": "int",
+        "min": 0,
+        "doc": "FE space ID for the fluid velocity"
+    },
+    {
+        "pointer": "/pressure_space_id",
+        "type": "int",
+        "min": 0,
+        "doc": "FE space ID for pressure"
+    },
+    {
+        "pointer": "/displacement_space_id",
+        "type": "int",
+        "min": 0,
+        "doc": "FE space ID for displacement"
+    },
+    {
+        "pointer": "/mesh_displacement_space_id",
+        "type": "int",
+        "min": 0,
+        "doc": "FE space ID for ALE mesh displacement"
+    },
+    {
+        "pointer": "/mesh_material",
+        "type": "include",
+        "spec_file": "elastic-material-parameters.json",
+        "doc": "Elastic material used to extend boundary motion into the fluid mesh"
+    },
+    {
+        "pointer": "/solid_material",
+        "type": "include",
+        "spec_file": "elastic-material-parameters.json",
+        "doc": "Elastic material used by the independently assembled physical solid"
+    },
+    {
+        "pointer": "/fluid_geometry_id",
+        "type": "int",
+        "min": 0,
+        "doc": "Geometry ID containing the fluid mesh"
+    },
+    {
+        "pointer": "/solid_geometry_id",
+        "type": "int",
+        "min": 0,
+        "doc": "Geometry ID containing the physical solid mesh"
+    },
+    {
+        "pointer": "/temperature_space_id",
+        "type": "int",
+        "min": 0,
+        "doc": "FE space ID for temperature"
+    },
+    {
+        "pointer": "/alpha",
+        "type": "include",
+        "spec_file": "value-no.json",
+        "doc": "Thermal expansion coefficient"
+    },
+    {
+        "pointer": "/T0",
+        "type": "include",
+        "spec_file": "value-no.json",
+        "doc": "Reference temperature"
+    },
+    {
+        "pointer": "/heat_capacity",
+        "type": "include",
+        "spec_file": "value1.json",
+        "default": 1,
+        "doc": "Specific heat capacity used by the temperature block"
+    },
+    {
+        "pointer": "/conductivity",
+        "type": "include",
+        "spec_file": "value1.json",
+        "default": 1,
+        "doc": "Thermal conductivity used by the temperature block"
+    },
+    {
+        "pointer": "/elastic_material",
+        "type": "include",
+        "spec_file": "elastic-material-parameters.json",
+        "doc": "Elastic material object used by the displacement block."
+    },
+    {
+        "pointer": "/solution_space_id",
+        "type": "int",
+        "min": 0,
+        "doc": "FE space ID for the primary solution"
+    },
+    {
+        "pointer": "/auxiliary_space_id",
+        "type": "int",
+        "min": 0,
+        "doc": "FE space ID for the auxiliary solution"
+    },
+    {
+        "pointer": "/epsilon",
+        "type": "include",
+        "spec_file": "value-no.json",
+        "doc": "permittivity"
+    },
+    {
+        "pointer": "/",
+        "type": "object",
+        "type_name": "LinearRod",
+        "required": [
+            "type",
+            "rod_file"
+        ],
+        "optional": [
+            "id"
+        ],
+        "doc": "Experimental native small-strain axial rod/truss on embedded straight members."
+    },
+    {
+        "pointer": "/rod_file",
+        "type": "string",
+        "doc": "Physical rod joints, members, axial material, kinematic subspace, loads and boundary conditions."
+    }
+]

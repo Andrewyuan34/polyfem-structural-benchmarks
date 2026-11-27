@@ -1,0 +1,199 @@
+{
+  "model": "small_strain_axial_rods",
+  "label": "ANSYS VM3",
+  "nodes": [
+    [
+      -10,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      -10,
+      -20,
+      0
+    ],
+    [
+      0,
+      -20,
+      0
+    ],
+    [
+      10,
+      -20,
+      0
+    ]
+  ],
+  "joint_basis": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "members": [
+    {
+      "nodes": [
+        0,
+        3
+      ],
+      "elements": 1,
+      "E": 16000000.0,
+      "A": 0.1,
+      "alpha": 9.2e-06,
+      "temperature_change": 10
+    },
+    {
+      "nodes": [
+        1,
+        4
+      ],
+      "elements": 1,
+      "E": 30000000.0,
+      "A": 0.1,
+      "alpha": 7e-06,
+      "temperature_change": 10
+    },
+    {
+      "nodes": [
+        2,
+        5
+      ],
+      "elements": 1,
+      "E": 16000000.0,
+      "A": 0.1,
+      "alpha": 9.2e-06,
+      "temperature_change": 10
+    }
+  ],
+  "dirichlet": [
+    {
+      "node": 0,
+      "values": [
+        0
+      ]
+    },
+    {
+      "node": 1,
+      "values": [
+        0
+      ]
+    },
+    {
+      "node": 2,
+      "values": [
+        0
+      ]
+    }
+  ],
+  "equal_displacement": [
+    {
+      "nodes": [
+        4,
+        3,
+        5
+      ],
+      "component": 0
+    }
+  ],
+  "nodal_loads": [
+    {
+      "node": 4,
+      "value": [
+        0,
+        -4000,
+        0
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "name": "m0_s0",
+      "member": 0,
+      "s": 0
+    },
+    {
+      "name": "m0_s0.25",
+      "member": 0,
+      "s": 0.25
+    },
+    {
+      "name": "m0_s0.5",
+      "member": 0,
+      "s": 0.5
+    },
+    {
+      "name": "m0_s0.75",
+      "member": 0,
+      "s": 0.75
+    },
+    {
+      "name": "m0_s1",
+      "member": 0,
+      "s": 1
+    },
+    {
+      "name": "m1_s0",
+      "member": 1,
+      "s": 0
+    },
+    {
+      "name": "m1_s0.25",
+      "member": 1,
+      "s": 0.25
+    },
+    {
+      "name": "m1_s0.5",
+      "member": 1,
+      "s": 0.5
+    },
+    {
+      "name": "m1_s0.75",
+      "member": 1,
+      "s": 0.75
+    },
+    {
+      "name": "m1_s1",
+      "member": 1,
+      "s": 1
+    },
+    {
+      "name": "m2_s0",
+      "member": 2,
+      "s": 0
+    },
+    {
+      "name": "m2_s0.25",
+      "member": 2,
+      "s": 0.25
+    },
+    {
+      "name": "m2_s0.5",
+      "member": 2,
+      "s": 0.5
+    },
+    {
+      "name": "m2_s0.75",
+      "member": 2,
+      "s": 0.75
+    },
+    {
+      "name": "m2_s1",
+      "member": 2,
+      "s": 1
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "nodes_type": "physical surface at Greville parameters, not interpolatory DOF positions",
+  "ordering": "u basis major, v basis minor, Cartesian component xyz interleaved",
+  "solution_type": "B-spline control coefficients, not nodal displacement values",
+  "u_knots": [
+    0.3141592653589793,
+    0.3141592653589793,
+    0.3141592653589793,
+    0.3141592653589793,
+    0.6283185307179586,
+    0.9424777960769379,
+    1.2566370614359172,
+    1.5707963267948966,
+    1.5707963267948966,
+    1.5707963267948966,
+    1.5707963267948966
+  ],
+  "v_knots": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.39269908169872414,
+    0.7853981633974483,
+    1.1780972450961724,
+    1.5707963267948966,
+    1.5707963267948966,
+    1.5707963267948966,
+    1.5707963267948966
+  ]
+}

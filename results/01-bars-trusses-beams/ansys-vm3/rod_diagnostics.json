@@ -1,0 +1,534 @@
+{
+  "degree": 1,
+  "elastic_quadratic_energy": 32.72519251612903,
+  "equality_constraint_groups": [
+    {
+      "component": 0,
+      "nodes": [
+        4,
+        3,
+        5
+      ]
+    }
+  ],
+  "free_dofs": 1,
+  "free_residual_linf": 4.547473508864641e-13,
+  "full_dofs": 18,
+  "gauss_points": 2,
+  "joint_count": 6,
+  "joint_results": [
+    {
+      "node": 0,
+      "reaction": [
+        0.0,
+        1015.2258064516127,
+        0.0
+      ],
+      "u": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "node": 1,
+      "reaction": [
+        0.0,
+        1969.5483870967741,
+        0.0
+      ],
+      "u": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "node": 2,
+      "reaction": [
+        0.0,
+        1015.2258064516127,
+        0.0
+      ],
+      "u": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "node": 3,
+      "reaction": [
+        0.0,
+        -1015.2258064516127,
+        0.0
+      ],
+      "u": [
+        0.0,
+        -0.01453032258064516,
+        0.0
+      ]
+    },
+    {
+      "node": 4,
+      "reaction": [
+        0.0,
+        2030.4516129032259,
+        0.0
+      ],
+      "u": [
+        0.0,
+        -0.01453032258064516,
+        0.0
+      ]
+    },
+    {
+      "node": 5,
+      "reaction": [
+        0.0,
+        -1015.2258064516127,
+        0.0
+      ],
+      "u": [
+        0.0,
+        -0.01453032258064516,
+        0.0
+      ]
+    }
+  ],
+  "latent_dofs_before_BC": 6,
+  "load_work": 65.45038503225807,
+  "mechanical_load_work": 58.12129032258064,
+  "model": {
+    "dirichlet": [
+      {
+        "node": 0,
+        "values": [
+          0
+        ]
+      },
+      {
+        "node": 1,
+        "values": [
+          0
+        ]
+      },
+      {
+        "node": 2,
+        "values": [
+          0
+        ]
+      }
+    ],
+    "equal_displacement": [
+      {
+        "component": 0,
+        "nodes": [
+          4,
+          3,
+          5
+        ]
+      }
+    ],
+    "joint_basis": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "label": "ANSYS VM3",
+    "members": [
+      {
+        "A": 0.1,
+        "E": 16000000.0,
+        "alpha": 9.2e-06,
+        "elements": 1,
+        "nodes": [
+          0,
+          3
+        ],
+        "temperature_change": 10
+      },
+      {
+        "A": 0.1,
+        "E": 30000000.0,
+        "alpha": 7e-06,
+        "elements": 1,
+        "nodes": [
+          1,
+          4
+        ],
+        "temperature_change": 10
+      },
+      {
+        "A": 0.1,
+        "E": 16000000.0,
+        "alpha": 9.2e-06,
+        "elements": 1,
+        "nodes": [
+          2,
+          5
+        ],
+        "temperature_change": 10
+      }
+    ],
+    "model": "small_strain_axial_rods",
+    "nodal_loads": [
+      {
+        "node": 4,
+        "value": [
+          0,
+          -4000,
+          0
+        ]
+      }
+    ],
+    "nodes": [
+      [
+        -10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        -10,
+        -20,
+        0
+      ],
+      [
+        0,
+        -20,
+        0
+      ],
+      [
+        10,
+        -20,
+        0
+      ]
+    ],
+    "probes": [
+      {
+        "member": 0,
+        "name": "m0_s0",
+        "s": 0
+      },
+      {
+        "member": 0,
+        "name": "m0_s0.25",
+        "s": 0.25
+      },
+      {
+        "member": 0,
+        "name": "m0_s0.5",
+        "s": 0.5
+      },
+      {
+        "member": 0,
+        "name": "m0_s0.75",
+        "s": 0.75
+      },
+      {
+        "member": 0,
+        "name": "m0_s1",
+        "s": 1
+      },
+      {
+        "member": 1,
+        "name": "m1_s0",
+        "s": 0
+      },
+      {
+        "member": 1,
+        "name": "m1_s0.25",
+        "s": 0.25
+      },
+      {
+        "member": 1,
+        "name": "m1_s0.5",
+        "s": 0.5
+      },
+      {
+        "member": 1,
+        "name": "m1_s0.75",
+        "s": 0.75
+      },
+      {
+        "member": 1,
+        "name": "m1_s1",
+        "s": 1
+      },
+      {
+        "member": 2,
+        "name": "m2_s0",
+        "s": 0
+      },
+      {
+        "member": 2,
+        "name": "m2_s0.25",
+        "s": 0.25
+      },
+      {
+        "member": 2,
+        "name": "m2_s0.5",
+        "s": 0.5
+      },
+      {
+        "member": 2,
+        "name": "m2_s0.75",
+        "s": 0.75
+      },
+      {
+        "member": 2,
+        "name": "m2_s1",
+        "s": 1
+      }
+    ]
+  },
+  "pipeline": "PolyFEM State -> VarFormFactory -> LinearRodVarForm -> FESpace/LineQuadrature -> polysolve",
+  "probes": [
+    {
+      "axial_force": 1015.2258064516129,
+      "mechanical_strain": 0.0006345161290322581,
+      "member": 0,
+      "name": "m0_s0",
+      "s": 0.0,
+      "strain": 0.000726516129032258,
+      "stress": 10152.258064516129,
+      "thermal_strain": 9.2e-05,
+      "u": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1015.2258064516129,
+      "mechanical_strain": 0.0006345161290322581,
+      "member": 0,
+      "name": "m0_s0.25",
+      "s": 0.25,
+      "strain": 0.000726516129032258,
+      "stress": 10152.258064516129,
+      "thermal_strain": 9.2e-05,
+      "u": [
+        0.0,
+        -0.00363258064516129,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1015.2258064516129,
+      "mechanical_strain": 0.0006345161290322581,
+      "member": 0,
+      "name": "m0_s0.5",
+      "s": 0.5,
+      "strain": 0.000726516129032258,
+      "stress": 10152.258064516129,
+      "thermal_strain": 9.2e-05,
+      "u": [
+        0.0,
+        -0.00726516129032258,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1015.2258064516129,
+      "mechanical_strain": 0.0006345161290322581,
+      "member": 0,
+      "name": "m0_s0.75",
+      "s": 0.75,
+      "strain": 0.000726516129032258,
+      "stress": 10152.258064516129,
+      "thermal_strain": 9.2e-05,
+      "u": [
+        0.0,
+        -0.01089774193548387,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1015.2258064516129,
+      "mechanical_strain": 0.0006345161290322581,
+      "member": 0,
+      "name": "m0_s1",
+      "s": 1.0,
+      "strain": 0.000726516129032258,
+      "stress": 10152.258064516129,
+      "thermal_strain": 9.2e-05,
+      "u": [
+        0.0,
+        -0.01453032258064516,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1969.5483870967741,
+      "mechanical_strain": 0.0006565161290322581,
+      "member": 1,
+      "name": "m1_s0",
+      "s": 0.0,
+      "strain": 0.000726516129032258,
+      "stress": 19695.483870967742,
+      "thermal_strain": 7e-05,
+      "u": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1969.5483870967741,
+      "mechanical_strain": 0.0006565161290322581,
+      "member": 1,
+      "name": "m1_s0.25",
+      "s": 0.25,
+      "strain": 0.000726516129032258,
+      "stress": 19695.483870967742,
+      "thermal_strain": 7e-05,
+      "u": [
+        0.0,
+        -0.00363258064516129,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1969.5483870967741,
+      "mechanical_strain": 0.0006565161290322581,
+      "member": 1,
+      "name": "m1_s0.5",
+      "s": 0.5,
+      "strain": 0.000726516129032258,
+      "stress": 19695.483870967742,
+      "thermal_strain": 7e-05,
+      "u": [
+        0.0,
+        -0.00726516129032258,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1969.5483870967741,
+      "mechanical_strain": 0.0006565161290322581,
+      "member": 1,
+      "name": "m1_s0.75",
+      "s": 0.75,
+      "strain": 0.000726516129032258,
+      "stress": 19695.483870967742,
+      "thermal_strain": 7e-05,
+      "u": [
+        0.0,
+        -0.01089774193548387,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1969.5483870967741,
+      "mechanical_strain": 0.0006565161290322581,
+      "member": 1,
+      "name": "m1_s1",
+      "s": 1.0,
+      "strain": 0.000726516129032258,
+      "stress": 19695.483870967742,
+      "thermal_strain": 7e-05,
+      "u": [
+        0.0,
+        -0.01453032258064516,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1015.2258064516129,
+      "mechanical_strain": 0.0006345161290322581,
+      "member": 2,
+      "name": "m2_s0",
+      "s": 0.0,
+      "strain": 0.000726516129032258,
+      "stress": 10152.258064516129,
+      "thermal_strain": 9.2e-05,
+      "u": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1015.2258064516129,
+      "mechanical_strain": 0.0006345161290322581,
+      "member": 2,
+      "name": "m2_s0.25",
+      "s": 0.25,
+      "strain": 0.000726516129032258,
+      "stress": 10152.258064516129,
+      "thermal_strain": 9.2e-05,
+      "u": [
+        0.0,
+        -0.00363258064516129,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1015.2258064516129,
+      "mechanical_strain": 0.0006345161290322581,
+      "member": 2,
+      "name": "m2_s0.5",
+      "s": 0.5,
+      "strain": 0.000726516129032258,
+      "stress": 10152.258064516129,
+      "thermal_strain": 9.2e-05,
+      "u": [
+        0.0,
+        -0.00726516129032258,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1015.2258064516129,
+      "mechanical_strain": 0.0006345161290322581,
+      "member": 2,
+      "name": "m2_s0.75",
+      "s": 0.75,
+      "strain": 0.000726516129032258,
+      "stress": 10152.258064516129,
+      "thermal_strain": 9.2e-05,
+      "u": [
+        0.0,
+        -0.01089774193548387,
+        0.0
+      ]
+    },
+    {
+      "axial_force": 1015.2258064516129,
+      "mechanical_strain": 0.0006345161290322581,
+      "member": 2,
+      "name": "m2_s1",
+      "s": 1.0,
+      "strain": 0.000726516129032258,
+      "stress": 10152.258064516129,
+      "thermal_strain": 9.2e-05,
+      "u": [
+        0.0,
+        -0.01453032258064516,
+        0.0
+      ]
+    }
+  ],
+  "strain_energy": 25.813945806451606,
+  "support_and_constraint_work": -7.105427357601002e-15,
+  "support_work": -7.105427357601002e-15,
+  "thermal_constant_energy": 0.417848,
+  "thermal_linear_work": 7.329094709677419
+}

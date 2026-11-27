@@ -1,0 +1,31 @@
+{
+  "geometry": {
+    "mesh": "carrier.msh",
+    "advanced": {
+      "normalize_mesh": false
+    }
+  },
+  "materials": {
+    "type": "AxisymmetricShell",
+    "E": 210000000000.0,
+    "nu": 0.3,
+    "shell_file": "shell.json"
+  },
+  "space": {
+    "discr_order": 4,
+    "advanced": {
+      "quadrature_order": 7
+    }
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SparseLU"
+    }
+  },
+  "contact": {
+    "enabled": false
+  },
+  "output": {
+    "json": "stats.json"
+  }
+}

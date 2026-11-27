@@ -1,0 +1,29 @@
+{
+  "geometry": {
+    "mesh": "carrier.msh",
+    "advanced": {
+      "normalize_mesh": false
+    }
+  },
+  "materials": {
+    "type": "LinearBeam",
+    "beam_file": "beam.json"
+  },
+  "space": {
+    "discr_order": 3,
+    "advanced": {
+      "quadrature_order": 6
+    }
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SparseLU"
+    }
+  },
+  "contact": {
+    "enabled": false
+  },
+  "output": {
+    "json": "stats.json"
+  }
+}

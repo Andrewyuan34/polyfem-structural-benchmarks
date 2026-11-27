@@ -1,0 +1,124 @@
+{
+  "geometry": {
+    "mesh": "../meshes/square_quads_2x2.msh",
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-x",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 2,
+        "axis": "+x",
+        "position": 0.99999999,
+        "relative": false
+      },
+      {
+        "id": 3,
+        "axis": "-y",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 4,
+        "axis": "+y",
+        "position": 0.99999999,
+        "relative": false
+      }
+    ],
+    "advanced": {
+      "normalize_mesh": false
+    }
+  },
+  "space": {
+    "discr_order": 1,
+    "advanced": {
+      "bc_method": "sample"
+    }
+  },
+  "materials": {
+    "type": "HookeLinearElasticity",
+    "elasticity_tensor": [
+      50.45408678102926,
+      3.0272452068617555,
+      0.0,
+      20.181634712411704,
+      0.0,
+      7.0
+    ],
+    "fiber_direction": []
+  },
+  "contact": {
+    "enabled": false
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "boundary_conditions": {
+    "rhs": [
+      0.0,
+      0.0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          "(0.00015050000000000003)*x + (0.00029999999999999997)*y",
+          "(0.00029999999999999997)*x + (-0.00019600000000000002)*y"
+        ]
+      }
+    ],
+    "neumann_boundary": [
+      {
+        "id": 2,
+        "value": [
+          0.007,
+          0.0042
+        ]
+      },
+      {
+        "id": 3,
+        "value": [
+          -0.0042,
+          0.0035
+        ]
+      },
+      {
+        "id": 4,
+        "value": [
+          0.0042,
+          -0.0035
+        ]
+      }
+    ]
+  },
+  "output": {
+    "directory": "../results/ortho_2d_identity_mixed_packed_q1",
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    },
+    "reference": {
+      "solution": [
+        "(0.00015050000000000003)*x + (0.00029999999999999997)*y",
+        "(0.00029999999999999997)*x + (-0.00019600000000000002)*y"
+      ],
+      "gradient": [
+        "0.00015050000000000003",
+        "0.00029999999999999997",
+        "0.00029999999999999997",
+        "-0.00019600000000000002"
+      ]
+    },
+    "advanced": {
+      "compute_error": true
+    }
+  }
+}

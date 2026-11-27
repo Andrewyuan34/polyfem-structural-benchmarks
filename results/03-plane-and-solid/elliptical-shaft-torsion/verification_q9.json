@@ -1,0 +1,128 @@
+{
+  "tau_minor_axis_MPa": 2.548644625037685,
+  "tau_exact_MPa": 2.5464790894703255,
+  "tau_relative_error": 0.0008504038286880622,
+  "twist_rad": 0.00039409786791232723,
+  "twist_exact_rad": 0.00039409795432278854,
+  "twist_relative_error": 2.1926137994121575e-07,
+  "J_mm4": 31415933.424198844,
+  "J_exact_mm4": 31415926.53589793,
+  "J_relative_error": 2.1926142790285041e-07,
+  "displacement_L2_relative": 5.968206146973236e-07,
+  "stress_L2_relative": 0.00046628175780833315,
+  "stress_sample_max_error_over_tau_max": 0.0016886028421048383,
+  "volume_mm3": 3926990.816987239,
+  "geometry_volume_relative": 6.661338147750939e-16,
+  "independent_free_residual_relative": 1.3252119281926585e-09,
+  "energy_Nmm": 49.26223357380853,
+  "load_work_Nmm": 98.52446715366199,
+  "energy_balance_relative": 6.135458807676741e-11,
+  "quarter_external_torque_Nmm": 250000.00000000026,
+  "quarter_reaction_torque_Nmm": -249999.9999783072,
+  "torque_balance_relative": 8.677225559949866e-11,
+  "applied_torque_relative": 1.1102230246251565e-15,
+  "prescribed_displacement_absolute_mm": 0.0,
+  "positive_min_J": 526.2679382716204,
+  "nodes": 4085,
+  "cells": 384,
+  "geometry_coordinate_max_error_mm": 3.552713678800501e-15,
+  "probe_incident_stress_tensors_MPa": [
+    [
+      [
+        -5.525020446409203e-06,
+        5.496819320829797e-08,
+        -2.5486445978634498
+      ],
+      [
+        5.496819320829797e-08,
+        -2.3678659056039443e-06,
+        0.0
+      ],
+      [
+        -2.5486445978634498,
+        0.0,
+        -2.3678659056039443e-06
+      ]
+    ],
+    [
+      [
+        -5.525020446409203e-06,
+        5.496819320829797e-08,
+        -2.5486446522119204
+      ],
+      [
+        5.496819320829797e-08,
+        -2.3678659056039443e-06,
+        0.0
+      ],
+      [
+        -2.5486446522119204,
+        0.0,
+        -2.3678659056039443e-06
+      ]
+    ]
+  ],
+  "probe_tau_spread_over_exact": 2.1342594501379932e-08,
+  "audit_gauss_points_per_axis": 9,
+  "native_rhs_relative": 1.6079506417813817e-15,
+  "native_reaction_relative": 3.6293900240748e-10,
+  "outer_traction_RMS_over_tau_max": 0.0001024919873863267,
+  "outer_traction_max_sample_over_tau_max": 0.0005098085038185675,
+  "mid_section_quarter_torque_Nmm": 250000.0000411469,
+  "mid_section_torque_relative_to_T": 1.6458767682081543e-10,
+  "geometry_affine_gradient_absolute": 8.242295734817162e-13,
+  "partition_unity_absolute": 8.881784197001252e-16,
+  "geometry_reconstruction_absolute_mm": 7.958078640513122e-13,
+  "translation_gradient_absolute_per_mm": 8.326672684688674e-16,
+  "rigid_K_force_relative": 6.6220866266682684e-18,
+  "rigid_K_energy_relative": 7.287106963307103e-20,
+  "native_rigid_nullspace_checks": [
+    {
+      "energy_relative_Frobenius_scale": 1.948069206521177e-20,
+      "force_relative_Frobenius_scale": 2.9847263045529493e-18,
+      "mode": 0
+    },
+    {
+      "energy_relative_Frobenius_scale": 6.119687286457747e-20,
+      "force_relative_Frobenius_scale": 6.6220866266682684e-18,
+      "mode": 1
+    },
+    {
+      "energy_relative_Frobenius_scale": 3.804078123508191e-21,
+      "force_relative_Frobenius_scale": 2.204937326273685e-18,
+      "mode": 2
+    },
+    {
+      "energy_relative_Frobenius_scale": 3.324369846508214e-20,
+      "force_relative_Frobenius_scale": 5.859845808075262e-18,
+      "mode": 3
+    },
+    {
+      "energy_relative_Frobenius_scale": 4.09813386564446e-21,
+      "force_relative_Frobenius_scale": 2.699047795214253e-18,
+      "mode": 4
+    },
+    {
+      "energy_relative_Frobenius_scale": 7.287106963307103e-20,
+      "force_relative_Frobenius_scale": 5.821409092324277e-18,
+      "mode": 5
+    }
+  ],
+  "checks": {
+    "geometry_volume_relative": true,
+    "independent_free_residual_relative": true,
+    "energy_balance_relative": true,
+    "torque_balance_relative": true,
+    "prescribed_displacement_absolute_mm": true,
+    "geometry_affine_gradient_absolute": true,
+    "partition_unity_absolute": true,
+    "rigid_K_force_relative": true,
+    "tau_relative_error": true,
+    "twist_relative_error": true,
+    "J_relative_error": true,
+    "displacement_L2_relative": true,
+    "stress_L2_relative": true,
+    "applied_torque_relative": true
+  },
+  "all_case_gates_passed": true
+}

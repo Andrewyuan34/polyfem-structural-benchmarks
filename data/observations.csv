@@ -1,0 +1,111 @@
+problem,observation,quantity,unit,reference_kind,reference,reference_lower,reference_upper,polyfem,relative_difference,nominal_difference_percent,class,primary,source_id
+CAEFEM-1,O01,"Tip displacement $u_y$, 6 elements",,A,0.1081,,,0.107035309293325,0.009849127721322879,,Q,no,CAEFEM-1-web
+CAEFEM-1,O02,"Largest $|\sigma_{xx}|$ on the clamped edge, 6 elements",,B,9000,,,9136.040257535284,,1.5115584170587004,N,no,CAEFEM-1-web
+CAEFEM-1,O03,"First natural frequency, 96 elements",Hz,A,178,,,178.13851992209175,0.0007782018095041892,,Q,no,CAEFEM-1-web
+CAEFEM-1,O04,"Buckling load, 96 elements",,A,45.69,,,45.69790063907641,0.00017291834266602537,,Q,no,CAEFEM-1-web
+CAEFEM-1,O05,"Tip displacement $u_y$, 384 elements",,A,0.1081,,,0.107998807956763,0.0009360966071877638,,Q,yes,CAEFEM-1-web
+CAEFEM-1,O06,"Largest $|\sigma_{xx}|$ on the clamped edge, 384 elements",,B,9000,,,9887.393525260359,,9.85992805844842,N,no,CAEFEM-1-web
+CAEFEM-2,O01,"Tip displacement $u_y$, 6 elements",,A,0.1081,,,0.106059600516815,0.018875110852775247,,Q,no,CAEFEM-2-web
+CAEFEM-2,O02,"Largest $|\sigma_{xx}|$ on the clamped edge, 6 elements",,B,9000,,,9157.07514049624,,1.7452793388470944,N,no,CAEFEM-2-web
+CAEFEM-2,O03,"First natural frequency, 96 elements",Hz,A,178,,,178.14472843651524,0.0008130811040181856,,Q,no,CAEFEM-2-web
+CAEFEM-2,O04,"Buckling load, 96 elements",,A,45.69,,,45.69963132139151,0.00021079714142065165,,Q,no,CAEFEM-2-web
+CAEFEM-2,O05,"Tip displacement $u_y$, 384 elements",,A,0.1081,,,0.10799820275244,0.000941695167067539,,Q,yes,CAEFEM-2-web
+CAEFEM-2,O06,"Largest $|\sigma_{xx}|$ on the clamped edge, 384 elements",,B,9000,,,9959.49132534941,,10.661014726104568,N,no,CAEFEM-2-web
+CAEFEM-3,O01,"Tip displacement $u_y$, 6 elements",,A,0.1081,,,0.106076216588308,0.01872140066320075,,Q,no,CAEFEM-3-web
+CAEFEM-3,O02,"Largest $|\sigma_{xx}|$ on the clamped edge, 6 elements",,B,9000,,,9143.204317757443,,1.5911590861938052,N,no,CAEFEM-3-web
+CAEFEM-3,O03,"First natural frequency, 96 elements",Hz,A,178,,,178.15137621837363,0.0008504281931102673,,Q,no,CAEFEM-3-web
+CAEFEM-3,O04,"Buckling load, 96 elements",,A,45.69,,,45.70131385033812,0.00024762202534732723,,Q,no,CAEFEM-3-web
+CAEFEM-3,O05,"Tip displacement $u_y$, 384 elements",,A,0.1081,,,0.107998208551868,0.0009416415183349452,,Q,yes,CAEFEM-3-web
+CAEFEM-3,O06,"Largest $|\sigma_{xx}|$ on the clamped edge, 384 elements",,B,9000,,,9959.491262764817,,10.661014030720196,N,no,CAEFEM-3-web
+CAEFEM-4,O01,"Tip displacement $w$, original mesh",,A,0.432,,,0.424191501581321,0.01807522782101615,,Q,no,CAEFEM-4-web
+CAEFEM-4,O02,"Largest $|\sigma_{xx}|$ on the clamped edge, original mesh",,B,18000,,,17781.766219223013,,-1.2124098932054794,N,no,CAEFEM-4-web
+CAEFEM-4,O03,"First natural frequency, refined mesh",Hz,A,89.09,,,89.31152198312428,0.0024864966115644435,,Q,no,CAEFEM-4-web
+CAEFEM-4,O04,"Buckling load, refined mesh",,A,11.42,,,11.457026802311537,0.0032422769099419626,,Q,no,CAEFEM-4-web
+CAEFEM-4,O05,"Tip displacement $w$, refined mesh",,A,0.432,,,0.430132755949898,0.0043223241900508524,,Q,yes,CAEFEM-4-web
+CAEFEM-4,O06,"Largest $|\sigma_{xx}|$ on the clamped edge, refined mesh",,B,18000,,,19436.18662661737,,7.978814592318728,N,no,CAEFEM-4-web
+CAEFEM-5,O01,"Tip displacement $w$, original mesh",,A,0.432,,,0.42214118697693404,0.022821326442282314,,Q,no,CAEFEM-5-web
+CAEFEM-5,O02,"Largest $|\sigma_{xx}|$ on the clamped edge, original mesh",,B,18000,,,17743.34644750612,,-1.4258530694104543,N,no,CAEFEM-5-web
+CAEFEM-5,O03,"First natural frequency, refined mesh",Hz,A,89.096,,,89.33509543961429,0.0026835709752883272,,Q,no,CAEFEM-5-web
+CAEFEM-5,O04,"Buckling load, refined mesh",,A,11.42,,,11.461063247458595,0.003595730950840214,,Q,no,CAEFEM-5-web
+CAEFEM-5,O05,"Tip displacement $w$, refined mesh",,A,0.432,,,0.430228470510847,0.004100762706372662,,Q,yes,CAEFEM-5-web
+CAEFEM-5,O06,"Largest $|\sigma_{xx}|$ on the clamped edge, refined mesh",,B,18000,,,19062.370407468592,,5.902057819269957,N,no,CAEFEM-5-web
+CAEFEM-6,O01,"Tip displacement $w$, original mesh",,A,0.432,,,0.423407654869712,0.0198896878015926,,Q,no,CAEFEM-6-web
+CAEFEM-6,O02,"Largest $|\sigma_{xx}|$ on the clamped edge, original mesh",,B,18000,,,17789.137327061242,,-1.1714592941042157,N,no,CAEFEM-6-web
+CAEFEM-6,O03,"First natural frequency, refined mesh",Hz,A,89.096,,,89.31215257849455,0.0024260637794574834,,Q,no,CAEFEM-6-web
+CAEFEM-6,O04,"Buckling load, refined mesh",,A,11.42,,,11.457356547887828,0.0032711513036627307,,Q,no,CAEFEM-6-web
+CAEFEM-6,O05,"Tip displacement $w$, refined mesh",,A,0.432,,,0.43015356320680054,0.004274159243517262,,Q,yes,CAEFEM-6-web
+CAEFEM-6,O06,"Largest $|\sigma_{xx}|$ on the clamped edge, refined mesh",,B,18000,,,19061.83020067755,,5.8990566704308245,N,no,CAEFEM-6-web
+CAEFEM-8,O01,"Maximum $u_z$ on the end face, 6 elements",,A,0.5022,,,0.472911584639599,0.058320221745123454,,Q,no,CAEFEM-8-reference-figure
+CAEFEM-8,O02,"Maximum $u_z$ on the end face, 768 elements",,A,0.5022,,,0.503699767990604,0.0029863958395141945,,Q,yes,CAEFEM-8-reference-figure
+CAEFEM-8,O03,"End-face centre $u_z$, 768 elements",,,,,,0.49740189524391,,,M,no,CAEFEM-8-web
+CAEFEM-8,O04,"End-face mean $u_z$, 768 elements",,,,,,0.4974017568185294,,,M,no,CAEFEM-8-web
+CAEFEM-9,O01,"Upper tip-corner $u_x$, refined mesh",,A,0.015225,,,0.015197795032875897,0.0017868615516652992,,Q,yes,CAEFEM-9-web
+CAEFEM-9,O02,"Upper tip-corner $u_y$, refined mesh",,A,-0.1152,,,-0.11377477160740986,0.012371774241233868,,Q,no,CAEFEM-9-web
+CAEFEM-9,O03,"Upper tip-corner $u_x$, original mesh",,A,0.015225,,,0.0152756606335615,0.003327463616518843,,Q,no,CAEFEM-9-web
+CAEFEM-9,O04,"Upper tip-corner $u_y$, original mesh",,A,-0.1152,,,-0.114976710411719,0.0019382776760503027,,Q,no,CAEFEM-9-web
+CAEFEM-10,O01,"Radial displacement at the load, 4096 elements",,T,0.094,,,0.0935195396116578,0.005111280727044614,,Q,yes,CAEFEM-10-reference-figure
+CAEFEM-10,O02,"Radial displacement at the load, 16 elements",,T,0.094,,,0.03737553790984332,0.602387894576135,,Q,no,CAEFEM-10-reference-figure
+Ansys VM145,O01,Free-corner displacement $u_x$,in,A,9e-06,,,9e-06,0,,D,yes,ANSYS_VM145
+Ansys VM145,O02,Free-corner displacement $u_y$,in,A,9.5e-06,,,9.5e-06,0,,D,no,ANSYS_VM145
+Ansys VM145,O03,Free-corner displacement $u_z$,in,A,-1.75e-06,,,-1.75e-06,0,,D,no,ANSYS_VM145
+NAFEMS LE1,O01,"Stress $\sigma_{yy}$ at D, 3072 elements",MPa,T,92.7,,,92.81495675164014,0.0012400944081999588,,Q,yes,ABAQUS_LE1
+NAFEMS LE1,O02,"Stress $\sigma_{yy}$ at D, coarse triangular mesh",MPa,P,51.04,,,51.03621536608784,7.415035094360187e-05,,D,no,ABAQUS_LE1
+NAFEMS LE1,O03,"Stress $\sigma_{yy}$ at D, fine triangular mesh",MPa,P,71.26,,,71.25933163048417,9.379308389500708e-06,,D,no,ABAQUS_LE1
+NAFEMS LE1,O04,"Stress $\sigma_{yy}$ at D, fine quadrilateral mesh",MPa,P,84.54,,,84.5390287306405,1.148887342690477e-05,,D,no,ABAQUS_LE1
+Ansys VM142,O01,"Maximum hole-edge $\sigma_x$, circle-projected nodes",psi,T,3018,,,3061.0329106690647,0.014258751050054565,,Q,yes,ANSYS_VM142
+Ansys VM142,O02,"Maximum hole-edge $\sigma_x$, fixed polygon",psi,T,3018,,,3084.090473170803,0.021898765132804126,,Q,no,ANSYS_VM142
+NAFEMS LE10,O01,Top-surface $\sigma_{yy}$ at D,MPa,T,-5.38,,,-5.360670741275114,0.0035927990194955187,,Q,yes,COMSOL_LE10
+Ansys VM38,O01,"Radial stress at $r=4.4$ in, 5 elements",psi,A,-9984,,,-9950.724485354032,0.0033328840791233606,,Q,yes,ANSYS_VM38
+Ansys VM38,O02,"Hoop stress at $r=4.4$ in, 5 elements",psi,A,18645,,,18672.15932729066,0.0014566547219448198,,Q,no,ANSYS_VM38
+Ansys VM38,O03,"Uniform axial strain, 20 elements",1,A,-8.66e-05,,,-8.660000000000896e-05,1.0344365415890854e-13,,D,no,
+Ansys VM38,O04,"Radial stress at the worst Gauss point, 20 elements",psi,A,-12899.359722936293,,,-11612.97187761188,0.09972493774532794,,D,no,
+Ansys VM191,O01,Approach with initial gap subtracted,mm,T,-0.4181,,,-0.42716571686241483,0.021683130500872536,,Q,yes,ANSYS_VM191
+Ansys VM191,O02,"Contact half-width, lower nodal endpoint",mm,T,1.2,,,1.247560234499706,0.03963352874975512,,Q,no,ANSYS_VM191
+Ansys VM191,O03,"Contact half-width, upper nodal endpoint",mm,T,1.2,,,1.276416478605946,0.06368039883828835,,Q,no,ANSYS_VM191
+Ansys VM191,O04,Half-model reaction force,N/mm,L,1600,,,1599.999999308662,4.3208629563196153e-10,,D,no,
+Scordelis-Lo roof,O01,"Free-edge midpoint $u_z$, converged shell reference",m,T,-0.302,,,-0.300592456513873,0.004660740020288024,,Q,yes,COMSOL_ROOF
+Scordelis-Lo roof,O02,"Free-edge midpoint $u_z$, MacNeal--Harder reference",m,T,-0.3086,,,-0.300592456513873,0.025947969818946787,,Q,no,COMSOL_ROOF
+NAFEMS LE5,O01,"Midsurface axial stress at A, refined mesh",MPa,T,-108,,,-109.47918723577592,0.013696178109036339,,Q,yes,ABAQUS_LE5
+NAFEMS LE5,O02,"Midsurface axial stress at A, 24 elements",MPa,T,-108,,,-108.9672381869481,0.008955909138408281,,Q,no,ABAQUS_LE5
+NAFEMS LE11,O01,Thermal stress $\sigma_{zz}$ at A,MPa,T,-105,,,-105.8211139194879,0.007820132566551424,,Q,yes,ABAQUS_LE11
+NAFEMS LE8,O01,"Outer hoop stress at D, smooth geometry",MPa,T,94.5,,,91.16629114190843,0.035277342413667395,,Q,yes,ABAQUS_LE8
+NAFEMS LE8,O02,"Outer hoop stress at D, same-model numerical reference",MPa,S,91.16629746304505,,,91.16629114190843,6.933633151519098e-08,,D,no,
+NAFEMS LE8,O03,"Outer hoop stress at D, source geometry (sphere side)",MPa,T,94.5,,,90.62710678404754,0.04098299699420591,,Q,no,ABAQUS_LE8
+NAFEMS LE8,O04,"Outer hoop stress at D, source geometry (knuckle side)",MPa,T,94.5,,,90.90272420145163,0.03806641056664938,,Q,no,ABAQUS_LE8
+NAFEMS LE9,O01,"Outer axial stress at C, upper cylinder",MPa,T,-319.9,,,-317.46248773729735,0.007619606948116993,,Q,yes,ABAQUS_LE9
+NAFEMS LE9,O02,"Axial stress at C, upper cylinder; outermost thickness point",MPa,,,,,-245.90529608783,,,N,no,
+NAFEMS LE9,O03,"Outer axial stress at C, upper cylinder; source geometry",MPa,T,-319.9,,,-317.47003314320926,0.00759602018377841,,Q,no,ABAQUS_LE9
+Ansys VM1,O01,Upper axial reaction $R_1$,lb,A,900,,,900.0000000000093,1.0358134103525016e-14,,D,yes,
+Ansys VM1,O02,Lower axial reaction $R_2$,lb,A,600,,,600.0000000000064,1.0610771520684163e-14,,D,no,
+COMSOL channel beam,O01,"Fixed-end conservative von Mises stress, sharp section",MPa,P,58.6,,,58.62035892444052,0.0003474219187801216,,D,yes,
+COMSOL channel beam,O02,"Normal stress at corner 1, sharp section",MPa,A,5.5,,,5.592182040156837,0.01676037093760676,,Q,no,
+COMSOL channel beam,O03,"Shear-centre offset along principal axis 1, rounded section",m,P,-0.014,,,-0.014281136093795225,0.020081149556801757,,Q,no,
+COMSOL channel beam,O04,"11th sorted frequency, 10 elements",Hz,P,981.8,,,981.8267691192341,2.7265348578255982e-05,,Q,no,
+COMSOL channel beam,O05,"11th sorted frequency, 256 elements",Hz,P,981.8,,,910.3515547123075,0.0727729122913959,,Q,no,
+COMSOL free cylinder,O01,First elastic meridional frequency,Hz,T,243.53,,,243.49553471744792,0.00014152376525305635,,D,yes,
+COMSOL free cylinder,O02,Second elastic meridional frequency,Hz,T,377.41,,,377.3850719078361,6.605042835091369e-05,,D,no,
+COMSOL free cylinder,O03,Fifth elastic meridional frequency,Hz,T,405.28,,,405.32242904122376,0.00010469068600420394,,D,no,
+COMSOL free cylinder,O04,First elastic torsional frequency,Hz,A,155.04341823651058,,,155.04341849255496,1.651436677430406e-09,,D,no,
+COMSOL in-plane and space truss,O01,"Vertical displacement at d, plane truss",m,A,-0.000515,,,-0.0005144664663754852,0.0010359876204171752,,Q,yes,
+COMSOL in-plane and space truss,O02,"Vertical displacement at c, plane truss",m,A,-0.000213,,,-0.00021309898775888746,0.0004647312623824304,,Q,no,
+COMSOL in-plane and space truss,O03,"Axial force in cd, plane truss",kN,A,14.6,,,14.644660940672509,0.003058968539212955,,D,no,
+COMSOL in-plane and space truss,O04,"Vertical displacement at d, space truss",m,A,-0.0005144664663754889,,,-0.0005144664663754883,1.053715104235956e-15,,Q,no,
+COMSOL large-deformation beam,O01,"Tip $u_y$ at full load, solid model",m,G,-1.36,-1.3800000000000001,-1.34,-1.3314438800726425,0.020997147005410017,,Q,yes,
+COMSOL large-deformation beam,O02,"Tip $u_x$ at full load, solid model",m,G,-5.04,-5.08,-5,-5.088347509657851,0.009592759852748161,,Q,no,
+COMSOL large-deformation beam,O03,"Largest downward tip deflection, solid load path",m,G,-2.58,-2.6,-2.56,-2.5807899580722076,0.0003061852993052315,,Q,no,
+COMSOL large-deformation beam,O04,"Tip $u_y$ at full load, beam model",m,G,-1.36,-1.38,-1.34,-1.350535061854961,0.006959513341940533,,Q,no,
+COMSOL thermally loaded beam,O01,"Maximum $|u_z|$, thermally loaded beam",mm,A,15.46875,,,15.468750000002219,1.4342915183262467e-13,,Q,yes,
+COMSOL thermally loaded beam,O02,"Maximum transverse displacement, thermally loaded beam",mm,A,21.876116042958813,,,21.876116042961954,1.4356291061413053e-13,,Q,no,
+COMSOL thermally loaded beam,O03,"End axial extension, thermally loaded beam",mm,A,6.6,,,6.599999999999996,5.382899513334092e-16,,D,no,
+Dlubal VE0063,O01,"Maximum sampled hoop stress, inner edge",MPa,A,3.888657741969,,,3.890621683319522,0.000505043508798984,,Q,yes,
+Dlubal VE0063,O02,"Maximum sampled hoop stress, outer edge",MPa,A,0.882701450631,,,0.8830736634989331,0.00042167469835584887,,Q,no,
+Dlubal VE0063,O03,"Radial displacement at $45^\circ$, outer edge",mm,A,0.062308337691600005,,,0.062298072953878576,0.00016474099778162306,,D,no,
+Ansys VM3,O01,"Axial stress, steel bar",psi,A,19695.483870967742,,,19695.483870967742,0,,D,yes,
+Ansys VM3,O02,"Axial stress, outer copper bar",psi,A,10152.258064516129,,,10152.258064516129,0,,D,no,
+Ansys VM3,O03,Common bottom vertical displacement,in,A,-0.01453032258064516,,,-0.01453032258064516,0,,D,no,
+Ansys VM35,O01,End-centreline displacement $u_z$,in,A,0.75,,,0.7500000000173885,2.3184713408378837e-11,,Q,yes,
+Ansys VM35,O02,End-centreline displacement $u_x$,in,A,0.015,,,0.015000000000000123,8.211024452956888e-15,,Q,no,
+Ansys VM35,O03,Top-layer $\sigma_x$ at node 1,psi,A,7500,,,7500.000000714045,9.520602664755036e-11,,Q,no,
+Saint-Venant torsion of an elliptical shaft,O01,"Midsection shear stress, minor-axis endpoint",MPa,A,2.5464790894703255,,,2.548644625037685,0.0008504038286880186,,Q,yes,
+Saint-Venant torsion of an elliptical shaft,O02,End-face rotation,rad,A,0.00039409795432278854,,,0.00039409786791232723,2.1926137996408948e-07,,Q,no,
+Saint-Venant torsion of an elliptical shaft,O03,Saint-Venant torsion constant,mm^4,A,31415926.53589793,,,31415933.424198844,2.1926142800360633e-07,,Q,no,

@@ -1,0 +1,79 @@
+{
+  "geometry": {
+    "mesh": "vm38_coupled_r20.msh",
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-z",
+        "position": 1e-09
+      },
+      {
+        "id": 2,
+        "axis": "-x",
+        "position": 4.00001
+      }
+    ]
+  },
+  "materials": {
+    "type": "HookeLinearElasticity",
+    "E": 30000000.0,
+    "nu": 0.3
+  },
+  "space": {
+    "discr_order": 1
+  },
+  "boundary_conditions": {
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "dimension": [
+          false,
+          false,
+          true
+        ]
+      }
+    ],
+    "normal_aligned_neumann_boundary": [
+      {
+        "id": 2,
+        "value": -12990
+      }
+    ]
+  },
+  "constraints": {
+    "hard": [
+      "vm38_direct_fem_r20.h5"
+    ]
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SparseLU"
+    },
+    "augmented_lagrangian": {
+      "initial_weight": 1000000000.0,
+      "max_weight": 1000000000000.0
+    }
+  },
+  "contact": {
+    "enabled": false
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "stress_mat": "stress.txt"
+    },
+    "paraview": {
+      "file_name": "solution.vtu"
+    },
+    "advanced": {
+      "compute_error": false
+    }
+  }
+}

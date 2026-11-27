@@ -1,0 +1,180 @@
+{
+  "geometry": {
+    "mesh": "mesh.msh",
+    "advanced": {
+      "normalize_mesh": false
+    },
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-x",
+        "position": 1e-09,
+        "relative": false
+      },
+      {
+        "id": 2,
+        "axis": "-y",
+        "position": 1e-09,
+        "relative": false
+      },
+      {
+        "id": 3,
+        "axis": "-z",
+        "position": 1e-09,
+        "relative": false
+      },
+      {
+        "id": 4,
+        "axis": "+z",
+        "position": 1.789999999,
+        "relative": false
+      },
+      {
+        "id": 5,
+        "box": [
+          [
+            -10,
+            -10,
+            -10
+          ],
+          [
+            10,
+            10,
+            10
+          ]
+        ],
+        "relative": false
+      }
+    ]
+  },
+  "space": {
+    "discr_order": 2,
+    "advanced": {
+      "bc_method": "sample",
+      "quadrature_order": 7,
+      "mass_quadrature_order": 7,
+      "n_boundary_samples": 7
+    }
+  },
+  "materials": {
+    "type": "LinearElasticity",
+    "E": 210000000000.0,
+    "nu": 0.3
+  },
+  "contact": {
+    "enabled": false
+  },
+  "boundary_conditions": {
+    "rhs": [
+      "120750000.0*x/sqrt(x*x+y*y)",
+      "120750000.0*y/sqrt(x*x+y*y)",
+      120750000.0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "dimension": [
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "id": 2,
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "dimension": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "id": 3,
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "dimension": [
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "id": 4,
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "dimension": [
+          false,
+          false,
+          true
+        ]
+      }
+    ],
+    "normal_aligned_neumann_boundary": [
+      {
+        "id": 1,
+        "value": "120750000.0*(sqrt(x*x+y*y)+z)"
+      },
+      {
+        "id": 2,
+        "value": "120750000.0*(sqrt(x*x+y*y)+z)"
+      },
+      {
+        "id": 3,
+        "value": "120750000.0*(sqrt(x*x+y*y)+z)"
+      },
+      {
+        "id": 4,
+        "value": "120750000.0*(sqrt(x*x+y*y)+z)"
+      },
+      {
+        "id": 5,
+        "value": "120750000.0*(sqrt(x*x+y*y)+z)"
+      }
+    ]
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::ConjugateGradient",
+      "precond": "Eigen::IncompleteCholesky",
+      "Eigen::ConjugateGradient": {
+        "max_iter": 20000,
+        "tolerance": 1e-15
+      }
+    },
+    "advanced": {
+      "cache_size": 0
+    }
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    },
+    "paraview": {
+      "file_name": "result.vtu",
+      "high_order_mesh": true,
+      "options": {
+        "tensor_values": true
+      }
+    }
+  }
+}

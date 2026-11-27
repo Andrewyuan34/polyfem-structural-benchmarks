@@ -1,0 +1,65 @@
+{
+  "geometry": {
+    "mesh": "mesh.obj",
+    "surface_selection": "boundaries.txt"
+  },
+  "space": {
+    "discr_order": 2
+  },
+  "materials": {
+    "type": "HookeLinearElasticity",
+    "E": 210000.0,
+    "nu": 0.3
+  },
+  "boundary_conditions": {
+    "rhs": [
+      0,
+      0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          0,
+          0
+        ],
+        "dimension": [
+          true,
+          false
+        ]
+      },
+      {
+        "id": 2,
+        "value": [
+          0,
+          0
+        ],
+        "dimension": [
+          false,
+          true
+        ]
+      }
+    ],
+    "normal_aligned_neumann_boundary": [
+      {
+        "id": 3,
+        "value": 10.0
+      }
+    ]
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    }
+  }
+}

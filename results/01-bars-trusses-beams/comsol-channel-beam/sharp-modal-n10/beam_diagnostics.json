@@ -1,0 +1,516 @@
+{
+  "analysis": "modal",
+  "axial_twist_degree": 1,
+  "degree": 3,
+  "density": 8000.0,
+  "double_residual_role": "Rounded display projection only; solved DD state and its native K/M are beam_highprecision.json. Both native and independent exact integral residuals are externally verified without changing the 1e-8 gate.",
+  "eigenvalues_omega2": [
+    17441.99142188928,
+    97050.68352937287,
+    676369.5540574087,
+    685060.0424951102,
+    2777013.5791001734,
+    5373361.444864956,
+    7219898.418309669,
+    12952191.726494145,
+    20518004.991805278,
+    20662721.403447244,
+    38056555.20022196,
+    55615970.024614945,
+    56640920.02088473,
+    61811966.31645571,
+    66138678.685274445,
+    93444000.86313789,
+    127121750.25026241,
+    132463413.55036761,
+    170238125.85235944,
+    196465884.99219912
+  ],
+  "free_dofs": 60,
+  "frequencies_Hz": [
+    21.019295991691326,
+    49.5814736784164,
+    130.89171459333934,
+    131.7299267171993,
+    265.22174817748,
+    368.9293095336218,
+    427.64724175439795,
+    572.7851683857748,
+    720.9210344672128,
+    723.4589466357337,
+    981.8267691192341,
+    1186.9157417768504,
+    1197.8026819041427,
+    1251.285498042274,
+    1294.3385578097664,
+    1538.4941315884798,
+    1794.4446356771666,
+    1831.7580251105585,
+    2076.5794237407777,
+    2230.8157707859373
+  ],
+  "full_dofs": 66,
+  "gauss_points": 8,
+  "mass_orthogonality_error": 2.220446049250313e-16,
+  "modal_residuals": [
+    6.871940611860715e-13,
+    7.91442922468022e-13,
+    4.3235957802913383e-13,
+    2.5933157830009136e-14,
+    3.9603109104861265e-14,
+    2.475068376810968e-15,
+    1.4325988352291886e-14,
+    1.2108147586875712e-14,
+    9.761688428213197e-16,
+    6.166461577083978e-16,
+    8.608318345989847e-16,
+    1.912048311210159e-15,
+    4.635906296600723e-16,
+    3.1313935498374323e-15,
+    1.924621112249385e-15,
+    3.240242295081448e-16,
+    1.7547365813389143e-16,
+    1.4025234029479447e-16,
+    3.031623325456819e-16,
+    3.5879461239917314e-16
+  ],
+  "mode_count": 20,
+  "model": {
+    "analysis": "modal",
+    "density": 8000.0,
+    "dirichlet": [
+      {
+        "s": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "elements": 10,
+    "frame": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "label": "sharp_modes",
+    "length": 1.0,
+    "line_force_global": [
+      0,
+      0,
+      0
+    ],
+    "line_moment_global": [
+      0,
+      0,
+      0
+    ],
+    "mode_count": 20,
+    "model": "linear_euler_bernoulli_beam",
+    "nodal_loads": [],
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "probes": [
+      {
+        "name": "s0",
+        "s": 0
+      },
+      {
+        "name": "s0.25",
+        "s": 0.25
+      },
+      {
+        "name": "s0.5",
+        "s": 0.5
+      },
+      {
+        "name": "s0.75",
+        "s": 0.75
+      },
+      {
+        "name": "s1",
+        "s": 1
+      }
+    ],
+    "section": {
+      "A": 0.00049,
+      "E": 200000000000.0,
+      "Iyy": 2.7653486394557852e-08,
+      "Izz": 1.6896333333333337e-07,
+      "J": 5.183333333333334e-09,
+      "nu": 0.25
+    },
+    "shear_center_y": 0.0,
+    "shear_center_z": 0.014823449196601446,
+    "strain0": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "pipeline": "PolyFEM State -> VarFormFactory -> LinearBeamVarForm C1 polynomial element -> nativeLineQuadrature -> polysolve",
+  "precise_refinement_history": [
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1.3957981022226481e-12
+        },
+        {
+          "iteration": 1,
+          "residual": 2.9358313815375143e-27
+        },
+        {
+          "iteration": 2,
+          "residual": 9.153254626054878e-29
+        }
+      ],
+      "mode": 1
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1.312694904691157e-12
+        },
+        {
+          "iteration": 1,
+          "residual": 4.5595114134291865e-26
+        },
+        {
+          "iteration": 2,
+          "residual": 4.680939813191355e-29
+        }
+      ],
+      "mode": 2
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 6.02157912033158e-13
+        },
+        {
+          "iteration": 1,
+          "residual": 3.5894538152581634e-26
+        },
+        {
+          "iteration": 2,
+          "residual": 4.056355781391973e-29
+        }
+      ],
+      "mode": 3
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 6.25588641888158e-14
+        },
+        {
+          "iteration": 1,
+          "residual": 1.1871137213773221e-27
+        },
+        {
+          "iteration": 2,
+          "residual": 2.088051649664863e-30
+        }
+      ],
+      "mode": 4
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 4.4163734889526954e-14
+        },
+        {
+          "iteration": 1,
+          "residual": 3.801392419430924e-27
+        },
+        {
+          "iteration": 2,
+          "residual": 3.081812910326934e-30
+        }
+      ],
+      "mode": 5
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 7.325733765173108e-14
+        },
+        {
+          "iteration": 1,
+          "residual": 6.693993916575587e-29
+        },
+        {
+          "iteration": 2,
+          "residual": 2.121261983066684e-31
+        }
+      ],
+      "mode": 6
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 4.63360871453479e-14
+        },
+        {
+          "iteration": 1,
+          "residual": 8.434004096587352e-28
+        },
+        {
+          "iteration": 2,
+          "residual": 1.328383532693047e-30
+        }
+      ],
+      "mode": 7
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 2.1919221119384794e-14
+        },
+        {
+          "iteration": 1,
+          "residual": 1.8178520855088515e-28
+        },
+        {
+          "iteration": 2,
+          "residual": 2.0757707729893748e-30
+        }
+      ],
+      "mode": 8
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1.8335888663593725e-14
+        },
+        {
+          "iteration": 1,
+          "residual": 3.432165230541814e-29
+        },
+        {
+          "iteration": 2,
+          "residual": 2.121544662423882e-31
+        }
+      ],
+      "mode": 9
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1.259603312935396e-13
+        },
+        {
+          "iteration": 1,
+          "residual": 2.878332989721848e-29
+        },
+        {
+          "iteration": 2,
+          "residual": 5.462361131213091e-32
+        }
+      ],
+      "mode": 10
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 5.6214337870407946e-14
+        },
+        {
+          "iteration": 1,
+          "residual": 7.209209292208046e-29
+        },
+        {
+          "iteration": 2,
+          "residual": 1.0156996215844342e-31
+        }
+      ],
+      "mode": 11
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1.5399371423860872e-13
+        },
+        {
+          "iteration": 1,
+          "residual": 4.704637407858479e-28
+        },
+        {
+          "iteration": 2,
+          "residual": 3.703694458226499e-31
+        }
+      ],
+      "mode": 12
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1.5626767587436883e-13
+        },
+        {
+          "iteration": 1,
+          "residual": 1.8911527684674627e-28
+        },
+        {
+          "iteration": 2,
+          "residual": 1.870123262856958e-32
+        }
+      ],
+      "mode": 13
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 4.684003294951762e-15
+        },
+        {
+          "iteration": 1,
+          "residual": 4.166067842685521e-30
+        },
+        {
+          "iteration": 2,
+          "residual": 1.377814350055596e-31
+        }
+      ],
+      "mode": 14
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1.5231818941622123e-13
+        },
+        {
+          "iteration": 1,
+          "residual": 5.167996628128063e-29
+        },
+        {
+          "iteration": 2,
+          "residual": 1.6592510954760833e-31
+        }
+      ],
+      "mode": 15
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 7.559121511982074e-14
+        },
+        {
+          "iteration": 1,
+          "residual": 6.236197195630964e-29
+        },
+        {
+          "iteration": 2,
+          "residual": 4.468268146864429e-32
+        }
+      ],
+      "mode": 16
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 2.8993823789157704e-13
+        },
+        {
+          "iteration": 1,
+          "residual": 5.8786635559637995e-28
+        },
+        {
+          "iteration": 2,
+          "residual": 2.8436357236399186e-32
+        }
+      ],
+      "mode": 17
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1.0934777849532521e-13
+        },
+        {
+          "iteration": 1,
+          "residual": 6.005729950619684e-29
+        },
+        {
+          "iteration": 2,
+          "residual": 1.2040923312619375e-32
+        }
+      ],
+      "mode": 18
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 2.8018807504521785e-13
+        },
+        {
+          "iteration": 1,
+          "residual": 1.3589017424495565e-28
+        },
+        {
+          "iteration": 2,
+          "residual": 2.510221846623019e-32
+        }
+      ],
+      "mode": 19
+    },
+    {
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1.362115445613569e-13
+        },
+        {
+          "iteration": 1,
+          "residual": 1.4626108490975262e-27
+        },
+        {
+          "iteration": 2,
+          "residual": 4.582647948055611e-32
+        }
+      ],
+      "mode": 20
+    }
+  ],
+  "shear_center_y": 0.0,
+  "shear_center_z": 0.014823449196601446
+}

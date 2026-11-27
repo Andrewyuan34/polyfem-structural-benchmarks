@@ -1,0 +1,253 @@
+{
+  "constraint_linf": 0.0,
+  "degree": 4,
+  "derivative_partition_error": 1.3642420526593924e-12,
+  "endpoint_residuals": [
+    {
+      "nodal_residual": [
+        2.371014170039201e-06,
+        5.550535031595416e-10,
+        -7.031427051717998e-09
+      ],
+      "patch": 0,
+      "side": "start"
+    },
+    {
+      "nodal_residual": [
+        -142651.6970680881,
+        -70685.8347062164,
+        2148.434413620096
+      ],
+      "patch": 0,
+      "side": "end"
+    },
+    {
+      "nodal_residual": [
+        142651.6970671645,
+        70685.83470626122,
+        -2148.434412692299
+      ],
+      "patch": 1,
+      "side": "start"
+    },
+    {
+      "nodal_residual": [
+        65625.99501143322,
+        -196349.54084929888,
+        -698.493272570493
+      ],
+      "patch": 1,
+      "side": "end"
+    },
+    {
+      "nodal_residual": [
+        -65625.99501142751,
+        196349.54084932245,
+        698.4932725757594
+      ],
+      "patch": 2,
+      "side": "start"
+    },
+    {
+      "nodal_residual": [
+        -9.207496987073682e-10,
+        -196349.5408496099,
+        2.390224823622944e-10
+      ],
+      "patch": 2,
+      "side": "end"
+    }
+  ],
+  "external_half_work": 38.80468162140673,
+  "formulation": "AxisymmetricShell",
+  "free_dofs": 2304,
+  "free_residual_linf": 2.4099429651869286e-06,
+  "gauss_points_per_element": 7,
+  "integrated_axial_load": 196349.54084936195,
+  "integrated_radial_scalar_load_not_rigid_force": 833482.6895857089,
+  "model": "linear_sax_corrected",
+  "partition_error": 2.220446049250313e-16,
+  "patch_counts": [
+    64,
+    64,
+    64
+  ],
+  "patch_offsets": [
+    0,
+    257,
+    514
+  ],
+  "pipeline": "PolyFEM State -> VarFormFactory -> AxisymmetricShellVarForm -> FESpace/LineQuadrature -> polysolve",
+  "probes": [
+    {
+      "curvature": [
+        0.11369119807898953,
+        0.019727668336419115
+      ],
+      "element": 0,
+      "eps": [
+        -0.00011972300997020388,
+        0.00016179569247208453
+      ],
+      "gamma": 3.8885827757397813e-05,
+      "name": "D_outer",
+      "normal": [
+        -0.587785252292473,
+        0.8090169943749475
+      ],
+      "patch": 1,
+      "phi": 0.003676326704959962,
+      "q": 0.006856611867634083,
+      "r": 0.15076342173172044,
+      "sigma_ss": 121583813.23176873,
+      "sigma_tt": 91166291.14190844,
+      "ur": 2.4392872218544626e-05,
+      "uz": 0.00048125477403195135,
+      "xi": 0.4388231595285813,
+      "z": 0.5505635621484342,
+      "zeta": 0.005
+    },
+    {
+      "curvature": [
+        0.11369119807898953,
+        0.019727668336419115
+      ],
+      "element": 0,
+      "eps": [
+        -0.00011972300997020388,
+        0.00016179569247208453
+      ],
+      "gamma": 3.8885827757397813e-05,
+      "name": "D_inner",
+      "normal": [
+        -0.587785252292473,
+        0.8090169943749475
+      ],
+      "patch": 1,
+      "phi": 0.003676326704959962,
+      "q": 0.006856611867634083,
+      "r": 0.15076342173172044,
+      "sigma_ss": -154438106.56803572,
+      "sigma_tt": -33068388.30451303,
+      "ur": 2.4392872218544626e-05,
+      "uz": 0.00048125477403195135,
+      "xi": 0.4388231595285813,
+      "z": 0.5505635621484342,
+      "zeta": -0.005
+    }
+  ],
+  "reduced_rhs_linf": 4363.323129985825,
+  "relative_free_residual": 1.758380893603674e-10,
+  "shell_definition": {
+    "dirichlet": [
+      {
+        "patch": 0,
+        "side": "start",
+        "values": [
+          0.0,
+          null,
+          0.0
+        ]
+      },
+      {
+        "patch": 2,
+        "side": "end",
+        "values": [
+          null,
+          0.0,
+          null
+        ]
+      }
+    ],
+    "label": "le8",
+    "model": "linear_sax_corrected",
+    "nodal_loads": [],
+    "patches": [
+      {
+        "angle0": -1.5707963267948966,
+        "angle1": -0.9272952180016123,
+        "center": [
+          0,
+          0.75
+        ],
+        "elements": 64,
+        "kind": "circle",
+        "pressure": 1000000.0,
+        "radius": 0.25
+      },
+      {
+        "angle0": 2.214297435588181,
+        "angle1": 0,
+        "center": [
+          0.1875,
+          0.5
+        ],
+        "elements": 64,
+        "kind": "circle",
+        "pressure": 1000000.0,
+        "radius": 0.0625
+      },
+      {
+        "elements": 64,
+        "end": [
+          0.25,
+          0
+        ],
+        "kind": "line",
+        "pressure": 1000000.0,
+        "start": [
+          0.25,
+          0.5
+        ]
+      }
+    ],
+    "probes": [
+      {
+        "name": "D_outer",
+        "patch": 1,
+        "q": 0.006856611867634083,
+        "side": "right",
+        "zeta": 0.005
+      },
+      {
+        "name": "D_inner",
+        "patch": 1,
+        "q": 0.006856611867634083,
+        "side": "right",
+        "zeta": -0.005
+      }
+    ],
+    "sample_resolution": 192,
+    "shear_factor": 0.8333333333333334,
+    "thickness": 0.01,
+    "ties": [
+      [
+        {
+          "patch": 0,
+          "side": "end"
+        },
+        {
+          "patch": 1,
+          "side": "start"
+        }
+      ],
+      [
+        {
+          "patch": 1,
+          "side": "end"
+        },
+        {
+          "patch": 2,
+          "side": "start"
+        }
+      ]
+    ]
+  },
+  "solver_info": {
+    "solver_info": "Success"
+  },
+  "strain_energy": 38.80468162420502,
+  "total_axial_reaction": -196349.5408421454,
+  "total_dofs": 2313,
+  "unknowns": "ur,uz,phi about global positive azimuth e_theta; nodal Lagrange values"
+}

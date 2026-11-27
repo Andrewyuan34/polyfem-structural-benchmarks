@@ -1,0 +1,29 @@
+{
+  "geometry": {
+    "mesh": "carrier.msh",
+    "advanced": {
+      "normalize_mesh": false
+    }
+  },
+  "materials": {
+    "type": "CurvedHexLinear",
+    "model_file": "model.json"
+  },
+  "space": {
+    "discr_order": 2,
+    "advanced": {
+      "quadrature_order": 7
+    }
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "contact": {
+    "enabled": false
+  },
+  "output": {
+    "json": "stats.json"
+  }
+}

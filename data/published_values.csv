@@ -1,0 +1,311 @@
+problem,observation,program,kind,value,unit,source_error_percent,reading_lower_percent,reading_upper_percent,reference,relative_difference,model_or_mesh,source_id,source_locator
+CAEFEM-1,O01,MSC NASTRAN CQUAD4,chart bar,,,9.51,9.48,9.54,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-1,O01,ANSYS v5.3,chart bar,,,0.62,0.59,0.65,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-1,O01,CAEFEM v6.0,chart bar,,,0.62,0.59,0.65,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-1,O01,MSC NASTRAN CQUADR,chart bar,,,0.62,0.59,0.65,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUADR, Tip Displacement"
+CAEFEM-1,O02,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUAD4, Max.Normal Stress"
+CAEFEM-1,O02,ANSYS v5.3,chart bar,,,8.33,8.3,8.36,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, ANSYS v5.3, Max.Normal Stress"
+CAEFEM-1,O02,CAEFEM v6.0,chart bar,,,8.33,8.3,8.36,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, CAEFEM v6.0, Max.Normal Stress"
+CAEFEM-1,O02,MSC NASTRAN CQUADR,chart bar,,,8.33,8.3,8.36,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUADR, Max.Normal Stress"
+CAEFEM-1,O03,MSC NASTRAN CQUAD4,chart bar,,,3.87,3.84,3.9,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUAD4, Fundamental Frequency"
+CAEFEM-1,O03,ANSYS v5.3,chart bar,,,0.45,0.42,0.48,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, ANSYS v5.3, Fundamental Frequency"
+CAEFEM-1,O03,CAEFEM v6.0,chart bar,,,0.9,0.87,0.93,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, CAEFEM v6.0, Fundamental Frequency"
+CAEFEM-1,O03,MSC NASTRAN CQUADR,chart bar,,,0.9,0.87,0.93,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUADR, Fundamental Frequency"
+CAEFEM-1,O04,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUAD4, Buckling Load"
+CAEFEM-1,O04,ANSYS v5.3,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, ANSYS v5.3, Buckling Load"
+CAEFEM-1,O04,CAEFEM v6.0,chart bar,,,0.84,0.81,0.87,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, CAEFEM v6.0, Buckling Load"
+CAEFEM-1,O04,MSC NASTRAN CQUADR,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUADR, Buckling Load"
+CAEFEM-1,O05,MSC NASTRAN CQUAD4,chart bar,,,9.51,9.48,9.54,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-1,O05,ANSYS v5.3,chart bar,,,0.62,0.59,0.65,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-1,O05,CAEFEM v6.0,chart bar,,,0.62,0.59,0.65,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-1,O05,MSC NASTRAN CQUADR,chart bar,,,0.62,0.59,0.65,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUADR, Tip Displacement"
+CAEFEM-1,O06,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUAD4, Max.Normal Stress"
+CAEFEM-1,O06,ANSYS v5.3,chart bar,,,8.33,8.3,8.36,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, ANSYS v5.3, Max.Normal Stress"
+CAEFEM-1,O06,CAEFEM v6.0,chart bar,,,8.33,8.3,8.36,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, CAEFEM v6.0, Max.Normal Stress"
+CAEFEM-1,O06,MSC NASTRAN CQUADR,chart bar,,,8.33,8.3,8.36,,,,CAEFEM-source-PDF,"FeaTests.PDF page 1, chart, MSC NASTRAN CQUADR, Max.Normal Stress"
+CAEFEM-2,O01,MSC NASTRAN CQUAD4,chart label,,,93,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-2,O01,ANSYS v5.3,chart label,,,95,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-2,O01,CAEFEM v6.0,chart label,,,1.09,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-2,O01,MSC NASTRAN CQUADR,chart label,,,1.3,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUADR, Tip Displacement"
+CAEFEM-2,O02,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUAD4, Max.Normal Stress"
+CAEFEM-2,O02,ANSYS v5.3,chart label,,,92,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, ANSYS v5.3, Max.Normal Stress"
+CAEFEM-2,O02,CAEFEM v6.0,chart label,,,18.11,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, CAEFEM v6.0, Max.Normal Stress"
+CAEFEM-2,O02,MSC NASTRAN CQUADR,chart label,,,18.15,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUADR, Max.Normal Stress"
+CAEFEM-2,O03,MSC NASTRAN CQUAD4,chart label,,,227,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUAD4, Fundamental Frequency"
+CAEFEM-2,O03,ANSYS v5.3,chart label,,,299,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, ANSYS v5.3, Fundamental Frequency"
+CAEFEM-2,O03,CAEFEM v6.0,chart label,,,0.65,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, CAEFEM v6.0, Fundamental Frequency"
+CAEFEM-2,O03,MSC NASTRAN CQUADR,chart label,,,0.58,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUADR, Fundamental Frequency"
+CAEFEM-2,O04,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUAD4, Buckling Load"
+CAEFEM-2,O04,ANSYS v5.3,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, ANSYS v5.3, Buckling Load"
+CAEFEM-2,O04,CAEFEM v6.0,chart label,,,0.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, CAEFEM v6.0, Buckling Load"
+CAEFEM-2,O04,MSC NASTRAN CQUADR,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUADR, Buckling Load"
+CAEFEM-2,O05,MSC NASTRAN CQUAD4,chart label,,,93,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-2,O05,ANSYS v5.3,chart label,,,95,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-2,O05,CAEFEM v6.0,chart label,,,1.09,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-2,O05,MSC NASTRAN CQUADR,chart label,,,1.3,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUADR, Tip Displacement"
+CAEFEM-2,O06,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUAD4, Max.Normal Stress"
+CAEFEM-2,O06,ANSYS v5.3,chart label,,,92,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, ANSYS v5.3, Max.Normal Stress"
+CAEFEM-2,O06,CAEFEM v6.0,chart label,,,18.11,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, CAEFEM v6.0, Max.Normal Stress"
+CAEFEM-2,O06,MSC NASTRAN CQUADR,chart label,,,18.15,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 2, chart, MSC NASTRAN CQUADR, Max.Normal Stress"
+CAEFEM-3,O01,MSC NASTRAN CQUAD4,chart label,,,92,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-3,O01,ANSYS v5.3,chart label,,,36,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-3,O01,CAEFEM v6.0,chart label,,,1.48,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-3,O01,MSC NASTRAN CQUADR,chart label,,,1.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUADR, Tip Displacement"
+CAEFEM-3,O02,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUAD4, Max.Normal Stress"
+CAEFEM-3,O02,ANSYS v5.3,chart label,,,82,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, ANSYS v5.3, Max.Normal Stress"
+CAEFEM-3,O02,CAEFEM v6.0,chart label,,,0.88,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, CAEFEM v6.0, Max.Normal Stress"
+CAEFEM-3,O02,MSC NASTRAN CQUADR,chart label,,,0.92,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUADR, Max.Normal Stress"
+CAEFEM-3,O03,MSC NASTRAN CQUAD4,chart label,,,220,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUAD4, Fundamental Frequency"
+CAEFEM-3,O03,ANSYS v5.3,chart label,,,35,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, ANSYS v5.3, Fundamental Frequency"
+CAEFEM-3,O03,CAEFEM v6.0,chart label,,,0.82,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, CAEFEM v6.0, Fundamental Frequency"
+CAEFEM-3,O03,MSC NASTRAN CQUADR,chart label,,,0.82,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUADR, Fundamental Frequency"
+CAEFEM-3,O04,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUAD4, Buckling Load"
+CAEFEM-3,O04,ANSYS v5.3,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, ANSYS v5.3, Buckling Load"
+CAEFEM-3,O04,CAEFEM v6.0,chart label,,,1.66,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, CAEFEM v6.0, Buckling Load"
+CAEFEM-3,O04,MSC NASTRAN CQUADR,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUADR, Buckling Load"
+CAEFEM-3,O05,MSC NASTRAN CQUAD4,chart label,,,92,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-3,O05,ANSYS v5.3,chart label,,,36,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-3,O05,CAEFEM v6.0,chart label,,,1.48,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-3,O05,MSC NASTRAN CQUADR,chart label,,,1.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUADR, Tip Displacement"
+CAEFEM-3,O06,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUAD4, Max.Normal Stress"
+CAEFEM-3,O06,ANSYS v5.3,chart label,,,82,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, ANSYS v5.3, Max.Normal Stress"
+CAEFEM-3,O06,CAEFEM v6.0,chart label,,,0.88,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, CAEFEM v6.0, Max.Normal Stress"
+CAEFEM-3,O06,MSC NASTRAN CQUADR,chart label,,,0.92,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 3, chart, MSC NASTRAN CQUADR, Max.Normal Stress"
+CAEFEM-4,O01,MSC NASTRAN CQUAD4,chart label,,,1.35,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-4,O01,ANSYS v5.3,chart label,,,2.3,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-4,O01,CAEFEM v6.0,chart label,,,1.33,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-4,O02,MSC NASTRAN CQUAD4,chart label,,,8.3,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, MSC NASTRAN CQUAD4, Max.Normal Stress"
+CAEFEM-4,O02,ANSYS v5.3,chart label,,,8,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, ANSYS v5.3, Max.Normal Stress"
+CAEFEM-4,O02,CAEFEM v6.0,chart label,,,0,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, CAEFEM v6.0, Max.Normal Stress"
+CAEFEM-4,O03,MSC NASTRAN CQUAD4,chart label,,,0.45,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, MSC NASTRAN CQUAD4, Fundamental Frequency"
+CAEFEM-4,O03,ANSYS v5.3,chart label,,,1.46,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, ANSYS v5.3, Fundamental Frequency"
+CAEFEM-4,O03,CAEFEM v6.0,chart label,,,0.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, CAEFEM v6.0, Fundamental Frequency"
+CAEFEM-4,O04,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, MSC NASTRAN CQUAD4, Buckling Load"
+CAEFEM-4,O04,ANSYS v5.3,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, ANSYS v5.3, Buckling Load"
+CAEFEM-4,O04,CAEFEM v6.0,chart label,,,1.23,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, CAEFEM v6.0, Buckling Load"
+CAEFEM-4,O05,MSC NASTRAN CQUAD4,chart label,,,1.35,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-4,O05,ANSYS v5.3,chart label,,,2.3,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-4,O05,CAEFEM v6.0,chart label,,,1.33,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-4,O06,MSC NASTRAN CQUAD4,chart label,,,8.3,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, MSC NASTRAN CQUAD4, Max.Normal Stress"
+CAEFEM-4,O06,ANSYS v5.3,chart label,,,8,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, ANSYS v5.3, Max.Normal Stress"
+CAEFEM-4,O06,CAEFEM v6.0,chart label,,,0,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 4, chart, CAEFEM v6.0, Max.Normal Stress"
+CAEFEM-5,O01,CAEFEM v6.0,chart label,,,1.27,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-5,O01,MSC NASTRAN CQUAD4,chart label,,,1.95,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-5,O01,ANSYS v5.3,chart label,,,2.25,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-5,O02,CAEFEM v6.0,chart label,,,1.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, CAEFEM v6.0, Max. Normal Stress"
+CAEFEM-5,O02,MSC NASTRAN CQUAD4,chart label,,,5.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, MSC NASTRAN CQUAD4, Max. Normal Stress"
+CAEFEM-5,O02,ANSYS v5.3,chart label,,,8.4,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, ANSYS v5.3, Max. Normal Stress"
+CAEFEM-5,O03,CAEFEM v6.0,chart label,,,0.58,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, CAEFEM v6.0, Fundamental Frequency"
+CAEFEM-5,O03,MSC NASTRAN CQUAD4,chart label,,,0.006,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, MSC NASTRAN CQUAD4, Fundamental Frequency"
+CAEFEM-5,O03,ANSYS v5.3,chart label,,,1.39,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, ANSYS v5.3, Fundamental Frequency"
+CAEFEM-5,O04,CAEFEM v6.0,chart label,,,0.54,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, CAEFEM v6.0, Buckling Load"
+CAEFEM-5,O04,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, MSC NASTRAN CQUAD4, Buckling Load"
+CAEFEM-5,O04,ANSYS v5.3,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, ANSYS v5.3, Buckling Load"
+CAEFEM-5,O05,CAEFEM v6.0,chart label,,,1.27,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-5,O05,MSC NASTRAN CQUAD4,chart label,,,1.95,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-5,O05,ANSYS v5.3,chart label,,,2.25,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-5,O06,CAEFEM v6.0,chart label,,,1.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, CAEFEM v6.0, Max. Normal Stress"
+CAEFEM-5,O06,MSC NASTRAN CQUAD4,chart label,,,5.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, MSC NASTRAN CQUAD4, Max. Normal Stress"
+CAEFEM-5,O06,ANSYS v5.3,chart label,,,8.4,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 5, chart, ANSYS v5.3, Max. Normal Stress"
+CAEFEM-6,O01,CAEFEM v6.0,chart label,,,1.26,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-6,O01,MSC NASTRAN CQUAD4,chart label,,,1.28,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-6,O01,ANSYS v5.3,chart label,,,2.4,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-6,O02,CAEFEM v6.0,chart label,,,1.2,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, CAEFEM v6.0, Max. Normal Stress"
+CAEFEM-6,O02,MSC NASTRAN CQUAD4,chart label,,,3.2,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, MSC NASTRAN CQUAD4, Max. Normal Stress"
+CAEFEM-6,O02,ANSYS v5.3,chart label,,,8,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, ANSYS v5.3, Max. Normal Stress"
+CAEFEM-6,O03,CAEFEM v6.0,chart label,,,0.39,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, CAEFEM v6.0, Fundamental Frequency"
+CAEFEM-6,O03,MSC NASTRAN CQUAD4,chart label,,,0.53,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, MSC NASTRAN CQUAD4, Fundamental Frequency"
+CAEFEM-6,O03,ANSYS v5.3,chart label,,,1.52,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, ANSYS v5.3, Fundamental Frequency"
+CAEFEM-6,O04,CAEFEM v6.0,chart label,,,0.97,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, CAEFEM v6.0, Buckling Load"
+CAEFEM-6,O04,MSC NASTRAN CQUAD4,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, MSC NASTRAN CQUAD4, Buckling Load"
+CAEFEM-6,O04,ANSYS v5.3,not reported,,,,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, ANSYS v5.3, Buckling Load"
+CAEFEM-6,O05,CAEFEM v6.0,chart label,,,1.26,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-6,O05,MSC NASTRAN CQUAD4,chart label,,,1.28,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-6,O05,ANSYS v5.3,chart label,,,2.4,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-6,O06,CAEFEM v6.0,chart label,,,1.2,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, CAEFEM v6.0, Max. Normal Stress"
+CAEFEM-6,O06,MSC NASTRAN CQUAD4,chart label,,,3.2,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, MSC NASTRAN CQUAD4, Max. Normal Stress"
+CAEFEM-6,O06,ANSYS v5.3,chart label,,,8,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 6, chart, ANSYS v5.3, Max. Normal Stress"
+CAEFEM-8,O01,CAEFEM v6.0,chart label,,,11.44,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 9, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-8,O01,MSC NASTRAN CQUAD4,chart label,,,5.73,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 9, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-8,O01,ANSYS v5.3,chart label,,,13.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 9, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-8,O02,CAEFEM v6.0,chart label,,,11.44,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 9, chart, CAEFEM v6.0, Tip Displacement"
+CAEFEM-8,O02,MSC NASTRAN CQUAD4,chart label,,,5.73,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 9, chart, MSC NASTRAN CQUAD4, Tip Displacement"
+CAEFEM-8,O02,ANSYS v5.3,chart label,,,13.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 9, chart, ANSYS v5.3, Tip Displacement"
+CAEFEM-8,O03,CAEFEM v6.0,no value,,,,,,,,,CAEFEM-8-chart,Source chart inspected; no matching auxiliary observable.
+CAEFEM-8,O03,MSC NASTRAN for Windows v1.0,no value,,,,,,,,,CAEFEM-8-chart,Source chart inspected; no matching auxiliary observable.
+CAEFEM-8,O03,ANSYS v5.3,no value,,,,,,,,,CAEFEM-8-chart,Source chart inspected; no matching auxiliary observable.
+CAEFEM-8,O04,CAEFEM v6.0,no value,,,,,,,,,CAEFEM-8-chart,Source chart inspected; no matching auxiliary observable.
+CAEFEM-8,O04,MSC NASTRAN for Windows v1.0,no value,,,,,,,,,CAEFEM-8-chart,Source chart inspected; no matching auxiliary observable.
+CAEFEM-8,O04,ANSYS v5.3,no value,,,,,,,,,CAEFEM-8-chart,Source chart inspected; no matching auxiliary observable.
+CAEFEM-9,O01,CAEFEM v6.0,chart label,,,0.3,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, CAEFEM v6.0, X Displacement"
+CAEFEM-9,O01,MSC NASTRAN CQUAD4,chart label,,,7.2,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, MSC NASTRAN CQUAD4, X Displacement"
+CAEFEM-9,O01,ANSYS v5.3,chart label,,,0.3,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, ANSYS v5.3, X Displacement"
+CAEFEM-9,O02,CAEFEM v6.0,chart label,,,1.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, CAEFEM v6.0, Y Displacement"
+CAEFEM-9,O02,MSC NASTRAN CQUAD4,chart label,,,28,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, MSC NASTRAN CQUAD4, Y Displacement"
+CAEFEM-9,O02,ANSYS v5.3,chart label,,,1.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, ANSYS v5.3, Y Displacement"
+CAEFEM-9,O03,CAEFEM v6.0,chart label,,,0.3,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, CAEFEM v6.0, X Displacement"
+CAEFEM-9,O03,MSC NASTRAN CQUAD4,chart label,,,7.2,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, MSC NASTRAN CQUAD4, X Displacement"
+CAEFEM-9,O03,ANSYS v5.3,chart label,,,0.3,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, ANSYS v5.3, X Displacement"
+CAEFEM-9,O04,CAEFEM v6.0,chart label,,,1.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, CAEFEM v6.0, Y Displacement"
+CAEFEM-9,O04,MSC NASTRAN CQUAD4,chart label,,,28,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, MSC NASTRAN CQUAD4, Y Displacement"
+CAEFEM-9,O04,ANSYS v5.3,chart label,,,1.5,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 7, chart, ANSYS v5.3, Y Displacement"
+CAEFEM-10,O01,CAEFEM v6.0,chart label,,,2.04,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 10, chart, CAEFEM v6.0, deflection under load"
+CAEFEM-10,O01,MSC NASTRAN CQUAD4,chart label,,,1.4,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 10, chart, MSC NASTRAN CQUAD4, deflection under load"
+CAEFEM-10,O01,ANSYS v5.3,chart label,,,0.67,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 10, chart, ANSYS v5.3, deflection under load"
+CAEFEM-10,O02,CAEFEM v6.0,chart label,,,2.04,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 10, chart, CAEFEM v6.0, deflection under load"
+CAEFEM-10,O02,MSC NASTRAN CQUAD4,chart label,,,1.4,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 10, chart, MSC NASTRAN CQUAD4, deflection under load"
+CAEFEM-10,O02,ANSYS v5.3,chart label,,,0.67,,,,,,CAEFEM-source-PDF,"FeaTests.PDF page 10, chart, ANSYS v5.3, deflection under load"
+Ansys VM145,O01,ANSYS Mechanical APDL,value,9e-06,in,,,,9e-06,0,"SOLID185, unit-cube models",ANSYS_VM145,Results Comparison / UX / Mechanical APDL
+Ansys VM145,O02,ANSYS Mechanical APDL,value,9.5e-06,in,,,,9.5e-06,0,"SOLID185, unit-cube models",ANSYS_VM145,Results Comparison / UY / Mechanical APDL
+Ansys VM145,O03,ANSYS Mechanical APDL,value,-1.75e-06,in,,,,-1.75e-06,0,"SOLID185, unit-cube models",ANSYS_VM145,Results Comparison / UZ / Mechanical APDL
+NAFEMS LE1,O01,Abaqus/Standard,value,92.81,MPa,0.12,,,92.7,0.0011866235167205979,"CPS8, fine mesh",ABAQUS_LE1,Table 1 / CPS8 / Fine Mesh
+NAFEMS LE1,O01,ANSYS Mechanical APDL,value,93.026,MPa,,,,92.7,0.0035167206040991736,"SHELL181, published mesh",ANSYS_LE1,Results Comparison / SHELL181 / SYY at C
+NAFEMS LE1,O01,COMSOL Multiphysics,value,92.7,MPa,0,,,92.7,0,"Quadratic quadrilaterals, fine mesh",COMSOL_LE1,Table 1 / Study 2 / Quadrilateral Quadratic Fine
+NAFEMS LE1,O01,Abaqus/Standard,value,51.04,MPa,,,,92.7,0.4494066882416397,"CPS3, coarse mesh",ABAQUS_LE1,Table 1 / CPS3 / Coarse Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,71.26,MPa,,,,92.7,0.23128371089536134,"CPS3, fine mesh",ABAQUS_LE1,Table 1 / CPS3 / Fine Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,66.73,MPa,,,,92.7,0.28015102481121895,"CPS4, coarse mesh",ABAQUS_LE1,Table 1 / CPS4 / Coarse Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,84.54,MPa,,,,92.7,0.08802588996763751,"CPS4, fine mesh",ABAQUS_LE1,Table 1 / CPS4 / Fine Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,58.82,MPa,,,,92.7,0.3654800431499461,"CPS4I, coarse mesh",ABAQUS_LE1,Table 1 / CPS4I / Coarse Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,78.21,MPa,,,,92.7,0.15631067961165057,"CPS4I, fine mesh",ABAQUS_LE1,Table 1 / CPS4I / Fine Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,40.48,MPa,,,,92.7,0.5633225458468177,"CPS4R, coarse mesh",ABAQUS_LE1,Table 1 / CPS4R / Coarse Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,56.18,MPa,,,,92.7,0.3939590075512406,"CPS4R, fine mesh",ABAQUS_LE1,Table 1 / CPS4R / Fine Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,89.1,MPa,,,,92.7,0.03883495145631077,"CPS6, coarse mesh",ABAQUS_LE1,Table 1 / CPS6 / Coarse Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,94.01,MPa,,,,92.7,0.014131607335490855,"CPS6, fine mesh",ABAQUS_LE1,Table 1 / CPS6 / Fine Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,85.88,MPa,,,,92.7,0.07357065803667753,"CPS6M, coarse mesh",ABAQUS_LE1,Table 1 / CPS6M / Coarse Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,93.71,MPa,,,,92.7,0.010895361380798175,"CPS6M, fine mesh",ABAQUS_LE1,Table 1 / CPS6M / Fine Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,84.54,MPa,,,,92.7,0.08802588996763751,"CPS8, coarse mesh",ABAQUS_LE1,Table 1 / CPS8 / Coarse Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,85.8,MPa,,,,92.7,0.07443365695792886,"CPS8R, coarse mesh",ABAQUS_LE1,Table 1 / CPS8R / Coarse Mesh
+NAFEMS LE1,O01,Abaqus/Standard,value,90.07,MPa,,,,92.7,0.028371089536138185,"CPS8R, fine mesh",ABAQUS_LE1,Table 1 / CPS8R / Fine Mesh
+NAFEMS LE1,O01,COMSOL Multiphysics,value,71,MPa,,,,92.7,0.2340884573894283,"Linear quadrilaterals, coarse mesh",COMSOL_LE1,Table 1 / Quadrilateral Linear / Coarse
+NAFEMS LE1,O01,COMSOL Multiphysics,value,85.5,MPa,,,,92.7,0.0776699029126214,"Linear quadrilaterals, fine mesh",COMSOL_LE1,Table 1 / Quadrilateral Linear / Fine
+NAFEMS LE1,O01,COMSOL Multiphysics,value,89,MPa,,,,92.7,0.03991370010787489,"Quadratic quadrilaterals, coarse mesh",COMSOL_LE1,Table 1 / Quadrilateral Quadratic / Coarse
+NAFEMS LE1,O01,COMSOL Multiphysics,value,93.7,MPa,,,,92.7,0.010787486515641855,"Cubic quadrilaterals, coarse mesh",COMSOL_LE1,Table 1 / Quadrilateral Cubic / Coarse
+NAFEMS LE1,O01,COMSOL Multiphysics,value,92.5,MPa,,,,92.7,0.0021574973031284017,"Cubic quadrilaterals, fine mesh",COMSOL_LE1,Table 1 / Quadrilateral Cubic / Fine
+NAFEMS LE1,O01,COMSOL Multiphysics,value,33.9,MPa,,,,92.7,0.6343042071197411,"Linear triangles, coarse mesh",COMSOL_LE1,Table 1 / Triangle Linear / Coarse
+NAFEMS LE1,O01,COMSOL Multiphysics,value,54.1,MPa,,,,92.7,0.41639697950377563,"Linear triangles, fine mesh",COMSOL_LE1,Table 1 / Triangle Linear / Fine
+NAFEMS LE1,O01,COMSOL Multiphysics,value,74.2,MPa,,,,92.7,0.19956850053937433,"Quadratic triangles, coarse mesh",COMSOL_LE1,Table 1 / Triangle Quadratic / Coarse
+NAFEMS LE1,O01,COMSOL Multiphysics,value,87.7,MPa,,,,92.7,0.05393743257820927,"Quadratic triangles, fine mesh",COMSOL_LE1,Table 1 / Triangle Quadratic / Fine
+NAFEMS LE1,O01,COMSOL Multiphysics,value,86,MPa,,,,92.7,0.07227615965480046,"Cubic triangles, coarse mesh",COMSOL_LE1,Table 1 / Triangle Cubic / Coarse
+NAFEMS LE1,O01,COMSOL Multiphysics,value,91.8,MPa,,,,92.7,0.009708737864077732,"Cubic triangles, fine mesh",COMSOL_LE1,Table 1 / Triangle Cubic / Fine
+NAFEMS LE1,O01,COMSOL Multiphysics,value,47.1,MPa,,,,92.7,0.4919093851132686,"Linear quadrilaterals, reduced integration, coarse mesh",COMSOL_LE1,Table 1 / Quadrilateral Linear reduced / Coarse
+NAFEMS LE1,O01,COMSOL Multiphysics,value,62.1,MPa,,,,92.7,0.3300970873786408,"Linear quadrilaterals, reduced integration, fine mesh",COMSOL_LE1,Table 1 / Quadrilateral Linear reduced / Fine
+NAFEMS LE1,O01,COMSOL Multiphysics,value,85,MPa,,,,92.7,0.08306364617044232,"Quadratic quadrilaterals, reduced integration, coarse mesh",COMSOL_LE1,Table 1 / Quadrilateral Quadratic reduced / Coarse
+NAFEMS LE1,O01,COMSOL Multiphysics,value,92.2,MPa,,,,92.7,0.005393743257820927,"Quadratic quadrilaterals, reduced integration, fine mesh",COMSOL_LE1,Table 1 / Quadrilateral Quadratic reduced / Fine
+NAFEMS LE1,O01,COMSOL Multiphysics,value,93.5,MPa,,,,92.7,0.008629989212513454,"Cubic quadrilaterals, reduced integration, coarse mesh",COMSOL_LE1,Table 1 / Quadrilateral Cubic reduced / Coarse
+NAFEMS LE1,O01,COMSOL Multiphysics,value,92.4,MPa,,,,92.7,0.003236245954692526,"Cubic quadrilaterals, reduced integration, fine mesh",COMSOL_LE1,Table 1 / Quadrilateral Cubic reduced / Fine
+NAFEMS LE1,O02,Abaqus/Standard,value,51.04,MPa,,,,51.04,0,"CPS3, coarse mesh",ABAQUS_LE1,Table 1 / CPS3 / Coarse Mesh
+NAFEMS LE1,O03,Abaqus/Standard,value,71.26,MPa,,,,71.26,0,"CPS3, fine mesh",ABAQUS_LE1,Table 1 / CPS3 / Fine Mesh
+NAFEMS LE1,O04,Abaqus/Standard,value,84.54,MPa,,,,84.54,0,"CPS4, fine mesh",ABAQUS_LE1,Table 1 / CPS4 / Fine Mesh
+Ansys VM142,O01,ANSYS Mechanical APDL,value,2721,psi,,,,3018,0.09840954274353876,"PLANE183, coarse mesh",ANSYS_VM142,Results Comparison / Coarse Model / Mechanical APDL
+Ansys VM142,O01,ANSYS Mechanical APDL,value,2975,psi,,,,3018,0.014247846255798542,"PLANE182, submodel with interpolated boundary",ANSYS_VM142,Results Comparison / Submodel / Mechanical APDL
+NAFEMS LE10,O01,Abaqus/Standard,value,-6.72,MPa,,,,-5.38,0.2490706319702602,"C3D20, coarse mesh",ABAQUS_LE10,Table 1 / C3D20 / Coarse Mesh
+NAFEMS LE10,O01,Abaqus/Standard,value,-5.64,MPa,,,,-5.38,0.04832713754646836,"C3D20, fine mesh",ABAQUS_LE10,Table 1 / C3D20 / Fine Mesh
+NAFEMS LE10,O01,Abaqus/Standard,value,-7.93,MPa,,,,-5.38,0.4739776951672862,"C3D20R, coarse mesh",ABAQUS_LE10,Table 1 / C3D20R / Coarse Mesh
+NAFEMS LE10,O01,Abaqus/Standard,value,-5.53,MPa,,,,-5.38,0.027881040892193374,"C3D20R, fine mesh",ABAQUS_LE10,Table 1 / C3D20R / Fine Mesh
+NAFEMS LE10,O01,Abaqus/Standard,value,-5.44,MPa,,,,-5.38,0.011152416356877417,"C3D10, coarse mesh",ABAQUS_LE10,Table 1 / C3D10 / Coarse Mesh
+NAFEMS LE10,O01,Abaqus/Standard,value,-5.77,MPa,,,,-5.38,0.07249070631970254,"C3D10, fine mesh",ABAQUS_LE10,Table 1 / C3D10 / Fine Mesh
+NAFEMS LE10,O01,Abaqus/Standard,value,-5.08,MPa,,,,-5.38,0.05576208178438659,"C3D10HS, coarse mesh",ABAQUS_LE10,Table 1 / C3D10HS / Coarse Mesh
+NAFEMS LE10,O01,Abaqus/Standard,value,-5.51,MPa,,,,-5.38,0.02416356877323418,"C3D10HS, fine mesh",ABAQUS_LE10,Table 1 / C3D10HS / Fine Mesh
+NAFEMS LE10,O01,Abaqus/Standard,value,-5.57,MPa,,,,-5.38,0.035315985130111596,"C3D10M, coarse mesh",ABAQUS_LE10,Table 1 / C3D10M / Coarse Mesh
+NAFEMS LE10,O01,Abaqus/Standard,value,-5.89,MPa,,,,-5.38,0.09479553903345721,"C3D10M, fine mesh",ABAQUS_LE10,Table 1 / C3D10M / Fine Mesh
+NAFEMS LE10,O01,COMSOL Multiphysics,value,-5.72,MPa,,,,-5.38,0.06319702602230481,"Solid mechanics, coarse mesh",COMSOL_LE10,Results / sigma_y at D / COMSOL Multiphysics
+Ansys VM38,O01,ANSYS Mechanical APDL,value,-9986,psi,,,,-9984,0.00020032051282051281,"PLANE182, five radial elements; centroid at $r=4.4$ in",ANSYS_VM38,Results Comparison / PLANE182 Fully Elastic / Stress_r X=4.4in
+Ansys VM38,O01,ANSYS Mechanical APDL,value,-9986,psi,,,,-9984,0.00020032051282051281,"SOLID185, five radial elements; centroid at $r=4.4$ in",ANSYS_VM38,Results Comparison / SOLID185 Fully Elastic / Stress_r X=4.4in
+Ansys VM38,O02,ANSYS Mechanical APDL,value,18809,psi,,,,18645,0.008795923840171627,"PLANE182, five radial elements; centroid at $r=4.4$ in",ANSYS_VM38,Results Comparison / PLANE182 Fully Elastic / Stress_theta X=4.4in
+Ansys VM38,O02,ANSYS Mechanical APDL,value,18809,psi,,,,18645,0.008795923840171627,"SOLID185, five radial elements; centroid at $r=4.4$ in",ANSYS_VM38,Results Comparison / SOLID185 Fully Elastic / Stress_theta X=4.4in
+Ansys VM191,O01,ANSYS Mechanical APDL,value,-0.4219,mm,,,,-0.4181,0.009088734752451495,"PLANE182 + CONTA175, augmented Lagrangian",ANSYS_VM191,"Results Comparison / Augmented Lagrangian / PLANE182 / d,mm"
+Ansys VM191,O01,ANSYS Mechanical APDL,value,-0.428,mm,,,,-0.4181,0.02367854580243952,"SOLID185 + CONTA175, augmented Lagrangian",ANSYS_VM191,"Results Comparison / Augmented Lagrangian / SOLID185 / d,mm"
+Ansys VM191,O01,ANSYS Mechanical APDL,value,-0.4181,mm,,,,-0.4181,0,"PLANE182 + CONTA175, Lagrange multiplier",ANSYS_VM191,"Results Comparison / Lagrange Multiplier / PLANE182 / d,mm"
+Ansys VM191,O01,ANSYS Mechanical APDL,value,-0.419,mm,,,,-0.4181,0.002152595072948951,"SOLID185 + CONTA175, Lagrange multiplier",ANSYS_VM191,"Results Comparison / Lagrange Multiplier / SOLID185 / d,mm"
+Ansys VM191,O02,ANSYS Mechanical APDL,value,1.1609,mm,,,,1.2,0.03258333333333326,"PLANE182 + CONTA175, augmented Lagrangian",ANSYS_VM191,"Results Comparison / Augmented Lagrangian / PLANE182 / b,mm"
+Ansys VM191,O02,ANSYS Mechanical APDL,value,1.1609,mm,,,,1.2,0.03258333333333326,"SOLID185 + CONTA175, augmented Lagrangian",ANSYS_VM191,"Results Comparison / Augmented Lagrangian / SOLID185 / b,mm"
+Ansys VM191,O02,ANSYS Mechanical APDL,value,1.1609,mm,,,,1.2,0.03258333333333326,"PLANE182 + CONTA175, Lagrange multiplier",ANSYS_VM191,"Results Comparison / Lagrange Multiplier / PLANE182 / b,mm"
+Ansys VM191,O02,ANSYS Mechanical APDL,value,1.1609,mm,,,,1.2,0.03258333333333326,"SOLID185 + CONTA175, Lagrange multiplier",ANSYS_VM191,"Results Comparison / Lagrange Multiplier / SOLID185 / b,mm"
+Scordelis-Lo roof,O01,COMSOL Multiphysics,value,-0.304,m,,,,-0.302,0.006622516556291397,"Triangles, 64 elements (coarser)",COMSOL_ROOF,Table 1 / Coarser / Triangle
+Scordelis-Lo roof,O01,COMSOL Multiphysics,value,-0.3,m,,,,-0.302,0.006622516556291397,"Quadrilaterals, 24 elements (coarser)",COMSOL_ROOF,Table 1 / Coarser / Quadrilateral
+Scordelis-Lo roof,O01,COMSOL Multiphysics,value,-0.303,m,,,,-0.302,0.0033112582781456984,"Triangles, 176 elements (normal)",COMSOL_ROOF,Table 1 / Normal / Triangle
+Scordelis-Lo roof,O01,COMSOL Multiphysics,value,-0.301,m,,,,-0.302,0.0033112582781456984,"Quadrilaterals, 70 elements (normal)",COMSOL_ROOF,Table 1 / Normal / Quadrilateral
+Scordelis-Lo roof,O01,COMSOL Multiphysics,value,-0.302,m,,,,-0.302,0,"Triangles, 1384 elements (extra fine)",COMSOL_ROOF,Table 1 / Extra fine / Triangle
+Scordelis-Lo roof,O01,COMSOL Multiphysics,value,-0.301,m,,,,-0.302,0.0033112582781456984,"Quadrilaterals, 580 elements (extra fine)",COMSOL_ROOF,Table 1 / Extra fine / Quadrilateral
+NAFEMS LE5,O01,Abaqus/Standard,value,-24.266,MPa,,,,-108,0.7753148148148149,"S3/S3R, coarse mesh",ABAQUS_LE5,Table 1 / S3/S3R / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-92.166,MPa,,,,-108,0.14661111111111114,"S3/S3R, refined mesh",ABAQUS_LE5,Table 1 / S3/S3R / Refined Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-110.36,MPa,,,,-108,0.021851851851851848,"S4, coarse mesh",ABAQUS_LE5,Table 1 / S4 / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-110.38,MPa,,,,-108,0.022037037037036994,"S4, refined mesh",ABAQUS_LE5,Table 1 / S4 / Refined Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-50.48,MPa,,,,-108,0.5325925925925926,"S4R, coarse mesh",ABAQUS_LE5,Table 1 / S4R / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-96.732,MPa,,,,-108,0.10433333333333333,"S4R, refined mesh",ABAQUS_LE5,Table 1 / S4R / Refined Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-50.116,MPa,,,,-108,0.535962962962963,"S4R5, coarse mesh",ABAQUS_LE5,Table 1 / S4R5 / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-96.378,MPa,,,,-108,0.10761111111111112,"S4R5, refined mesh",ABAQUS_LE5,Table 1 / S4R5 / Refined Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-109.85,MPa,,,,-108,0.017129629629629578,"S8R, coarse mesh",ABAQUS_LE5,Table 1 / S8R / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-109.72,MPa,,,,-108,0.015925925925925916,"S8R5, coarse mesh",ABAQUS_LE5,Table 1 / S8R5 / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-109.72,MPa,,,,-108,0.015925925925925916,"S9R5, coarse mesh",ABAQUS_LE5,Table 1 / S9R5 / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-30.389,MPa,,,,-108,0.7186203703703704,"STRI3, coarse mesh",ABAQUS_LE5,Table 1 / STRI3 / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-94.532,MPa,,,,-108,0.12470370370370373,"STRI3, refined mesh",ABAQUS_LE5,Table 1 / STRI3 / Refined Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-107.32,MPa,,,,-108,0.00629629629629636,"STRI65, coarse mesh",ABAQUS_LE5,Table 1 / STRI65 / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-108.09,MPa,,,,-108,0.0008333333333333649,"B31OS, coarse mesh",ABAQUS_LE5,Table 1 / B31OS / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Standard,value,-107.34,MPa,,,,-108,0.006111111111111079,"B32OS, coarse mesh",ABAQUS_LE5,Table 1 / B32OS / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Explicit,value,-49.5,MPa,,,,-108,0.5416666666666666,"S4R, coarse mesh",ABAQUS_LE5,Table 2 / S4R / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Explicit,value,-100.3,MPa,,,,-108,0.07129629629629632,"S4R, refined mesh",ABAQUS_LE5,Table 2 / S4R / Refined Mesh
+NAFEMS LE5,O01,Abaqus/Explicit,value,-87.5,MPa,,,,-108,0.18981481481481483,"S4RS, coarse mesh",ABAQUS_LE5,Table 2 / S4RS / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Explicit,value,-100.3,MPa,,,,-108,0.07129629629629632,"S4RS, refined mesh",ABAQUS_LE5,Table 2 / S4RS / Refined Mesh
+NAFEMS LE5,O01,Abaqus/Explicit,value,-87.7,MPa,,,,-108,0.18796296296296294,"S4RSW, coarse mesh",ABAQUS_LE5,Table 2 / S4RSW / Coarse Mesh
+NAFEMS LE5,O01,Abaqus/Explicit,value,-100.3,MPa,,,,-108,0.07129629629629632,"S4RSW, refined mesh",ABAQUS_LE5,Table 2 / S4RSW / Refined Mesh
+NAFEMS LE5,O01,ANSYS Mechanical APDL,value,-111.204,MPa,,,,-108,,"SHELL181, $8\times1$ per plate; bottom surface",ANSYS_LE5,Results Comparison / SHELL181 / SXX at A
+NAFEMS LE5,O01,ANSYS Mechanical APDL,value,-116.124,MPa,,,,-108,,"SHELL281, $8\times1$ per plate; bottom surface",ANSYS_LE5,Results Comparison / SHELL281 / SXX at A
+NAFEMS LE11,O01,Abaqus/Standard,value,-96.71,MPa,,,,-105,0.07895238095238101,"C3D20, coarse mesh",ABAQUS_LE11,Results table / C3D20 / Coarse Mesh
+NAFEMS LE11,O01,Abaqus/Standard,value,-103.26,MPa,,,,-105,0.01657142857142852,"C3D20, fine mesh",ABAQUS_LE11,Results table / C3D20 / Fine Mesh
+NAFEMS LE11,O01,Abaqus/Standard,value,-93.04,MPa,,,,-105,0.11390476190476184,"C3D20R, coarse mesh",ABAQUS_LE11,Results table / C3D20R / Coarse Mesh
+NAFEMS LE11,O01,Abaqus/Standard,value,-99.6,MPa,,,,-105,0.05142857142857148,"C3D20R, fine mesh",ABAQUS_LE11,Results table / C3D20R / Fine Mesh
+NAFEMS LE11,O01,ANSYS Mechanical APDL,value,-102.082,MPa,,,,-105,0.02779047619047625,"SOLID185, published mesh",ANSYS_LE11,Results / SOLID185 / SZZ at A
+NAFEMS LE11,O01,ANSYS Mechanical APDL,value,-103.268,MPa,,,,-105,0.016495238095238087,"SOLID186, published mesh",ANSYS_LE11,Results / SOLID186 / SZZ at A
+NAFEMS LE8,O01,Abaqus/Explicit,value,99.1,MPa,5,,,94.5,0.04867724867724862,"SAX1, coarse mesh",ABAQUS_LE8,Results / SAX1 / Coarse Mesh
+NAFEMS LE8,O01,Abaqus/Explicit,value,89.3,MPa,-6,,,94.5,0.055026455026455055,"SAX1, fine mesh",ABAQUS_LE8,Results / SAX1 / Fine Mesh
+NAFEMS LE8,O01,Abaqus/Standard,value,90.12,MPa,-4.7,,,94.5,0.0463492063492063,"SAX2, coarse mesh",ABAQUS_LE8,Results / SAX2 / Coarse Mesh
+NAFEMS LE8,O01,Abaqus/Standard,value,90.41,MPa,-4.4,,,94.5,0.043280423280423315,"SAX2, fine mesh",ABAQUS_LE8,Results / SAX2 / Fine Mesh
+NAFEMS LE8,O01,ANSYS Mechanical APDL,value,91.348,MPa,,,,94.5,0.033354497354497366,SHELL208,ANSYS_LE8,Results / SHELL208 / SZ at D
+NAFEMS LE8,O01,ANSYS Mechanical APDL,value,90.548,MPa,,,,94.5,0.0418201058201058,SHELL209,ANSYS_LE8,Results / SHELL209 / SZ at D
+NAFEMS LE9,O01,Abaqus/Standard,value,-307.24,MPa,-4,,,-319.9,0.039574867145983024,"SAX2, coarse mesh",ABAQUS_LE9,Results / SAX2 / Coarse Mesh
+NAFEMS LE9,O01,Abaqus/Standard,value,-314.81,MPa,-1.6,,,-319.9,0.01591122225695522,"SAX2, fine mesh",ABAQUS_LE9,Results / SAX2 / Fine Mesh
+NAFEMS LE9,O01,ANSYS Mechanical APDL,value,-304.509,MPa,,,,-319.9,0.048111909971866096,SHELL208,ANSYS_LE9,Results / SHELL208 / SYY at C
+NAFEMS LE9,O01,ANSYS Mechanical APDL,value,-304.151,MPa,,,,-319.9,0.04923100969052819,SHELL209,ANSYS_LE9,Results / SHELL209 / SYY at C
+Ansys VM1,O01,ANSYS Mechanical APDL,value,900,lb,,,,900,0,"LINK180, three elements",ANSYS_VM1,Results Comparison: R1
+Ansys VM1,O02,ANSYS Mechanical APDL,value,600,lb,,,,600,0,"LINK180, three elements",ANSYS_VM1,Results Comparison: R2
+COMSOL channel beam,O01,COMSOL,value,58.6,MPa,,,,,,"Beam, point forces and torque",COMSOL_channel_beam,Results and Discussion: computed von Mises stress for first load
+COMSOL channel beam,O03,COMSOL,value,-0.014,m,,,,,,"Beam cross section, 2 mm fillets",COMSOL_channel_beam,Table 3: Distance to shear center in first principal direction
+COMSOL channel beam,O04,COMSOL,value,981.8,Hz,,,,,,"Beam, coupled mode 11",COMSOL_channel_beam,"Table 2, mode 11: COMSOL coupled result"
+COMSOL channel beam,O05,COMSOL,value,981.8,Hz,,,,,,"Beam, coupled mode 11",COMSOL_channel_beam,"Table 2, mode 11: COMSOL coupled result"
+COMSOL free cylinder,O01,COMSOL,value,243.5,Hz,,,,243.53,0.0001231881082412891,Axisymmetric solid,COMSOL_free_cylinder,"Results table, f2"
+COMSOL free cylinder,O01,COMSOL,value,243.64,Hz,,,,243.53,0.00045168973021798224,"Axisymmetric shell, midsurface offset",COMSOL_free_cylinder,"Results table, f2"
+COMSOL free cylinder,O01,COMSOL,value,243.5,Hz,,,,243.53,0.0001231881082412891,"3D solid, cyclic $15^\circ$ sector",COMSOL_free_cylinder,"Results table, f2"
+COMSOL free cylinder,O01,COMSOL,value,243.64,Hz,,,,243.53,0.00045168973021798224,"3D shell, cyclic $15^\circ$ sector",COMSOL_free_cylinder,"Results table, f2"
+COMSOL free cylinder,O02,COMSOL,value,377.39,Hz,,,,377.41,5.2992766487476886e-05,Axisymmetric solid,COMSOL_free_cylinder,"Results table, f3"
+COMSOL free cylinder,O02,COMSOL,value,378.16,Hz,,,,377.41,0.0019872287432765425,"Axisymmetric shell, midsurface offset",COMSOL_free_cylinder,"Results table, f3"
+COMSOL free cylinder,O02,COMSOL,value,377.39,Hz,,,,377.41,5.2992766487476886e-05,"3D solid, cyclic $15^\circ$ sector",COMSOL_free_cylinder,"Results table, f3"
+COMSOL free cylinder,O02,COMSOL,value,378.17,Hz,,,,377.41,0.002013725126520206,"3D shell, cyclic $15^\circ$ sector",COMSOL_free_cylinder,"Results table, f3"
+COMSOL free cylinder,O03,COMSOL,value,405.36,Hz,,,,405.28,0.0001973943939993114,Axisymmetric solid,COMSOL_free_cylinder,"Results table, f6"
+COMSOL free cylinder,O03,COMSOL,value,407.43,Hz,,,,405.28,0.005304974338728865,"Axisymmetric shell, midsurface offset",COMSOL_free_cylinder,"Results table, f6"
+COMSOL free cylinder,O03,COMSOL,value,405.36,Hz,,,,405.28,0.0001973943939993114,"3D solid, cyclic $15^\circ$ sector",COMSOL_free_cylinder,"Results table, f6"
+COMSOL free cylinder,O03,COMSOL,value,407.46,Hz,,,,405.28,0.005378997236478501,"3D shell, cyclic $15^\circ$ sector",COMSOL_free_cylinder,"Results table, f6"
+COMSOL free cylinder,O04,COMSOL,value,155.04,Hz,,,,155.04341823651058,2.2046963034374948e-05,"Solid mechanics, axisymmetric and 3D torsion",COMSOL_free_cylinder,"Twisting eigenfrequency table, f1"
+COMSOL in-plane and space truss,O01,COMSOL,value,-0.000514,m,,,,-0.000515,0.001941747572815581,2D truss,COMSOL_inplane_and_space_truss,Results table: displacement at d
+COMSOL in-plane and space truss,O02,COMSOL,value,-0.000213,m,,,,-0.000213,0,2D truss,COMSOL_inplane_and_space_truss,Results table: displacement at c
+COMSOL in-plane and space truss,O03,COMSOL,value,14.6,kN,,,,14.6,0,2D truss,COMSOL_inplane_and_space_truss,Results table: axial force in cd
+COMSOL in-plane and space truss,O04,COMSOL,value,-0.000514,m,,,,-0.0005144664663754889,0.0009066992816367739,"3D truss, doubled central area and load",COMSOL_inplane_and_space_truss,Model Definition + shared Results table
+COMSOL large-deformation beam,O01,COMSOL,value,-1.34,m,,,,-1.36,0.014705882352941188,"Plane stress solid, coarse mesh",COMSOL_large_deformation_beam,"Table 1: final vertical displacement, Solid"
+COMSOL large-deformation beam,O01,COMSOL,value,-1.35,m,,,,-1.36,0.007352941176470594,Beam,COMSOL_large_deformation_beam,"Table 1: final vertical displacement, Beam"
+COMSOL large-deformation beam,O02,COMSOL,value,-5.07,m,,,,-5.04,0.0059523809523810015,"Plane stress solid, coarse mesh",COMSOL_large_deformation_beam,"Table 1: final horizontal displacement, Solid"
+COMSOL large-deformation beam,O02,COMSOL,value,-5.05,m,,,,-5.04,0.001984126984126942,Beam,COMSOL_large_deformation_beam,"Table 1: final horizontal displacement, Beam"
+COMSOL large-deformation beam,O03,COMSOL,value,-2.58,m,,,,-2.58,0,Plane stress solid and beam,COMSOL_large_deformation_beam,Table 1: maximum vertical displacement
+COMSOL large-deformation beam,O04,COMSOL,value,-1.35,m,,,,-1.36,0.007352941176470594,Beam,COMSOL_large_deformation_beam,"Table 1: final vertical displacement, Beam"
+COMSOL thermally loaded beam,O01,COMSOL,value,15.5,mm,,,,15.46875,0.00202020202020202,"3D beam, two thermal gradients",COMSOL_thermally_loaded_beam,Results: maximum global-z displacement table
+COMSOL thermally loaded beam,O02,COMSOL,value,21.9,mm,,,,21.876116042958813,0.0010917823344090806,"3D beam, two thermal gradients",COMSOL_thermally_loaded_beam,Results: maximum transverse displacement table
+Dlubal VE0063,O01,RFEM 6,value,3.891,MPa,,,,3.888657741969,0.0006023307234578581,"Quarter model, 1 mm elements",DLUBAL_VE0063,Results table row 1
+Dlubal VE0063,O01,RFEM 5,value,3.891,MPa,,,,3.888657741969,0.0006023307234578581,"Quarter model, 1 mm elements",DLUBAL_VE0063,Results table row 1
+Dlubal VE0063,O02,RFEM 6,value,0.882,MPa,,,,0.882701450631,0.0007946635076883466,"Quarter model, 1 mm elements",DLUBAL_VE0063,Results table row 2
+Dlubal VE0063,O02,RFEM 5,value,0.882,MPa,,,,0.882701450631,0.0007946635076883466,"Quarter model, 1 mm elements",DLUBAL_VE0063,Results table row 2
+Dlubal VE0063,O03,RFEM 6,value,0.0623,mm,,,,0.062308337691600005,0.00013381341741568585,"Quarter model, 1 mm elements",DLUBAL_VE0063,Results table row 3
+Dlubal VE0063,O03,RFEM 5,value,0.0623,mm,,,,0.062308337691600005,0.00013381341741568585,"Quarter model, 1 mm elements",DLUBAL_VE0063,Results table row 3
+Ansys VM3,O01,ANSYS Mechanical APDL,value,19695,psi,,,,19695.483870967742,2.4567610062916915e-05,"LINK180, coupled wire model",ANSYS_VM3,Results Comparison: steel stress
+Ansys VM3,O02,ANSYS Mechanical APDL,value,10152,psi,,,,10152.258064516129,2.5419420437190913e-05,"LINK180, coupled wire model",ANSYS_VM3,Results Comparison: copper stress
+Ansys VM35,O01,ANSYS Mechanical APDL,value,0.75,in,,,,0.75,0,"Layered SHELL281, centre-node restraint",ANSYS_VM35,Results Comparison: Free-end centerline uz
+Ansys VM35,O02,ANSYS Mechanical APDL,value,0.015,in,,,,0.015,0,"Layered SHELL281, centre-node restraint",ANSYS_VM35,Results Comparison: Free-end centerline ux
+Ansys VM35,O03,ANSYS Mechanical APDL,value,7500,psi,,,,7500,0,"Layered SHELL281, top surface at node 1",ANSYS_VM35,Results Comparison: Source node1 top-layer sigma x

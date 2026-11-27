@@ -1,0 +1,78 @@
+{
+  "geometry": {
+    "mesh": "caefem8_n1_w1_z1.msh",
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-y",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 2,
+        "axis": "-x",
+        "position": 1e-08,
+        "relative": false
+      }
+    ],
+    "advanced": {
+      "normalize_mesh": false
+    }
+  },
+  "space": {
+    "discr_order": 2,
+    "advanced": {
+      "bc_method": "sample"
+    }
+  },
+  "materials": {
+    "type": "HookeLinearElasticity",
+    "E": 10000000.0,
+    "nu": 0.25
+  },
+  "contact": {
+    "enabled": false
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "boundary_conditions": {
+    "rhs": [
+      0,
+      0,
+      0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "neumann_boundary": [
+      {
+        "id": 2,
+        "value": [
+          0,
+          0,
+          50
+        ]
+      }
+    ]
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    }
+  }
+}

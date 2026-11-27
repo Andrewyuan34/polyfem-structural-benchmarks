@@ -1,0 +1,126 @@
+{
+  "geometry": [
+    {
+      "mesh": "body0.obj",
+      "volume_selection": 1,
+      "surface_selection": [
+        {
+          "id": 2,
+          "axis": "-x",
+          "position": 1e-08,
+          "relative": false
+        },
+        {
+          "id": 1,
+          "axis": "-y",
+          "position": 1e-08,
+          "relative": false
+        }
+      ]
+    },
+    {
+      "mesh": "body1.obj",
+      "volume_selection": 2,
+      "surface_selection": [
+        {
+          "id": 2,
+          "axis": "-x",
+          "position": 1e-08,
+          "relative": false
+        },
+        {
+          "id": 3,
+          "axis": "y",
+          "position": 23.00099999,
+          "relative": false
+        }
+      ]
+    }
+  ],
+  "space": {
+    "discr_order": 1
+  },
+  "materials": [
+    {
+      "id": 1,
+      "type": "LinearElasticity",
+      "E": 29120,
+      "nu": 0.3
+    },
+    {
+      "id": 2,
+      "type": "LinearElasticity",
+      "E": 30000,
+      "nu": 0.25
+    }
+  ],
+  "contact": {
+    "enabled": true,
+    "dhat": 0.002,
+    "friction_coefficient": 0
+  },
+  "boundary_conditions": {
+    "rhs": [
+      0,
+      0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          0,
+          0
+        ],
+        "dimension": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": 2,
+        "value": [
+          0,
+          0
+        ],
+        "dimension": [
+          true,
+          false
+        ]
+      },
+      {
+        "id": 3,
+        "value": [
+          0,
+          -0.42816571686241484
+        ],
+        "dimension": [
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    },
+    "nonlinear": {
+      "solver": "Newton",
+      "max_iterations": 150,
+      "grad_norm_tol": 1e-10
+    },
+    "contact": {
+      "barrier_stiffness": "adaptive"
+    }
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    }
+  }
+}

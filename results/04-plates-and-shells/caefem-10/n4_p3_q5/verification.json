@@ -1,0 +1,32 @@
+{
+  "case_id": "morley_n4_p3_q5",
+  "passed": true,
+  "checks": {
+    "native_pipeline": true,
+    "embedding_2_in_3": true,
+    "export_shapes": true,
+    "finite_coefficients": true,
+    "quadrature_points": true,
+    "symmetric_stiffness": true,
+    "sample_evaluation": true,
+    "independent_equilibrium": true,
+    "independent_python_solution": true,
+    "opposed_point_load_symmetry": true,
+    "free_equilibrium": true,
+    "work_energy": true,
+    "constraint_residual": true
+  },
+  "metrics": {
+    "stiffness_symmetry_relative_linf": 7.07044182951556e-17,
+    "independent_sample_reconstruction_linf": 4.163336342344337e-17,
+    "exported_matrix_energy": 0.03737553790877988,
+    "independent_free_residual_linf": 1.7629098181259906e-10,
+    "independent_python_coefficient_relative_linf": 2.989464538665293e-11,
+    "uA": 0.03737553790984332,
+    "uB": -0.0373755379098161,
+    "AB_antisymmetry": 2.7221280785028057e-14,
+    "historical_0094_relative_difference": -0.602387894576135,
+    "published_0093597_relative_difference": -0.6006758986950083
+  },
+  "verifier": "independent SciPy evaluation of native exported matrix and coefficients; no other FEM software"
+}

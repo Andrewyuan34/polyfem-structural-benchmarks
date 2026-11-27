@@ -1,0 +1,128 @@
+[
+  {
+    "NCL": 0.0,
+    "independent_energy_J": 46.109429826082064,
+    "native_energy_J": 46.109429826082064,
+    "tip_m": [
+      -0.00010787658143197999,
+      -0.023991031223894597
+    ],
+    "reported_tip_m": [
+      -0.00010787658143197999,
+      -0.023991031223894597
+    ],
+    "metrics": {
+      "free_residual_l2_force_scaled": 2.9798079702324367e-12,
+      "internal_force_relative": 6.966873957903289e-27,
+      "energy_relative": 8.21716622632296e-32,
+      "reaction_force_balance": 2.59382110048546e-15,
+      "current_moment_balance": 1.4316459862100628e-15,
+      "fixed_displacement": 0.0
+    }
+  },
+  {
+    "NCL": 0.1,
+    "independent_energy_J": 5609.107270286639,
+    "native_energy_J": 5609.107270286639,
+    "tip_m": [
+      -0.013603007465080579,
+      -0.25991858902142967
+    ],
+    "reported_tip_m": [
+      -0.013603007465080579,
+      -0.25991858902142967
+    ],
+    "metrics": {
+      "free_residual_l2_force_scaled": 6.401267782584965e-12,
+      "internal_force_relative": 2.019425882592085e-27,
+      "energy_relative": 1.2797124179294624e-32,
+      "reaction_force_balance": 1.1874240998342472e-15,
+      "current_moment_balance": 1.1030069241933012e-14,
+      "fixed_displacement": 0.0
+    }
+  },
+  {
+    "NCL": 0.19,
+    "independent_energy_J": 1387067.8076418836,
+    "native_energy_J": 1387067.8076418836,
+    "tip_m": [
+      -2.546314372685118,
+      -2.5804502299757934
+    ],
+    "reported_tip_m": [
+      -2.546314372685118,
+      -2.5804502299757934
+    ],
+    "metrics": {
+      "free_residual_l2_force_scaled": 5.206729742611654e-12,
+      "internal_force_relative": 2.6295269070609184e-27,
+      "energy_relative": 4.4480727223046687e-32,
+      "reaction_force_balance": 9.207378657207214e-17,
+      "current_moment_balance": 9.037598726026633e-14,
+      "fixed_displacement": 0.0
+    }
+  },
+  {
+    "NCL": 0.5,
+    "independent_energy_J": 3525635.177061542,
+    "native_energy_J": 3525635.177061542,
+    "tip_m": [
+      -4.437258456433451,
+      -1.891783993247641
+    ],
+    "reported_tip_m": [
+      -4.437258456433451,
+      -1.891783993247641
+    ],
+    "metrics": {
+      "free_residual_l2_force_scaled": 3.0876854025330284e-15,
+      "internal_force_relative": 2.1660530012688163e-27,
+      "energy_relative": 2.9606606593031437e-33,
+      "reaction_force_balance": 7.44217495716607e-19,
+      "current_moment_balance": 1.09637405571577e-16,
+      "fixed_displacement": 0.0
+    }
+  },
+  {
+    "NCL": 1.0,
+    "independent_energy_J": 5177836.801471562,
+    "native_energy_J": 5177836.801471562,
+    "tip_m": [
+      -5.05097624604275,
+      -1.350535061854961
+    ],
+    "reported_tip_m": [
+      -5.05097624604275,
+      -1.350535061854961
+    ],
+    "metrics": {
+      "free_residual_l2_force_scaled": 9.161410493051666e-12,
+      "internal_force_relative": 1.0342195818321471e-27,
+      "energy_relative": 1.6973390882714387e-32,
+      "reaction_force_balance": 7.420892856127078e-15,
+      "current_moment_balance": 7.741460856708003e-14,
+      "fixed_displacement": 0.0
+    }
+  },
+  {
+    "NCL": 0.19187500000000002,
+    "independent_energy_J": 1410128.5993604385,
+    "native_energy_J": 1410128.5993604385,
+    "tip_m": [
+      -2.577733429453115,
+      -2.5806449219604675
+    ],
+    "reported_tip_m": [
+      -2.577733429453115,
+      -2.5806449219604675
+    ],
+    "metrics": {
+      "free_residual_l2_force_scaled": 1.9502222764606838e-20,
+      "internal_force_relative": 3.0814929747747803e-27,
+      "energy_relative": 1.0545336810083579e-32,
+      "reaction_force_balance": 1.7729681334198793e-21,
+      "current_moment_balance": 4.06111453736581e-22,
+      "fixed_displacement": 0.0
+    }
+  }
+]

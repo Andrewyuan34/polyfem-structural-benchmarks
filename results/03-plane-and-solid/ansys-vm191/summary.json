@@ -1,0 +1,308 @@
+{
+  "benchmark": "VM191",
+  "status": "complete",
+  "predeclared_criteria": {
+    "defined_before_new_solves": true,
+    "force_relative_error_max": 1e-06,
+    "reaction_relative_error_max": 1e-08,
+    "max_prescribed_displacement_error_mm": 1e-10,
+    "free_interior_force_relative_to_half_load_max": 1e-07,
+    "successive_force_matched_approach_relative_change_max": 0.005,
+    "contact_edge_bracket_width_mm_max": 0.04,
+    "parameter_sensitivity_approach_relative_change_max": 0.001,
+    "cross_body_intersections_max": 0,
+    "minimum_separation_strictly_positive": true,
+    "width_force_thresholds": [
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "reference_approach_mm": -0.4181,
+    "reference_halfwidth_mm": 1.2,
+    "reference_error_tolerance": null
+  },
+  "gates": {
+    "all_force_matched_meshes_verified": true,
+    "at_least_four_mesh_levels": true,
+    "successive_approach_convergence": true,
+    "contact_edge_resolution": true,
+    "contact_parameter_verification": true
+  },
+  "mesh_sequence": [
+    {
+      "k": 1,
+      "case_id": "k1_dhat0.002_adaptive_i3",
+      "cells": 540,
+      "nodes": 306,
+      "dhat": 0.002,
+      "barrier": "adaptive",
+      "load": 1600.0000034646628,
+      "approach": -0.41231390952953073,
+      "approach_reference_relative_difference": 0.013839010931521845,
+      "contact_edge_bracket": [
+        1.1609291412523024,
+        1.3917310096006543
+      ],
+      "contact_edge_brackets_by_threshold": {
+        "0.0001": [
+          1.1609291412523024,
+          1.3917310096006543
+        ],
+        "0.001": [
+          1.1609291412523024,
+          1.3917310096006543
+        ],
+        "0.01": [
+          1.1609291412523024,
+          1.3917310096006543
+        ]
+      },
+      "contact_edge_bracket_width": 0.23080186834835192,
+      "checks": {
+        "finite": true,
+        "force_match": true,
+        "reaction_balance": true,
+        "constraints": true,
+        "interior_equilibrium": true,
+        "no_intersections": true,
+        "positive_separation": true
+      },
+      "iterations": [
+        "k1_dhat0.002_adaptive_i0",
+        "k1_dhat0.002_adaptive_i1",
+        "k1_dhat0.002_adaptive_i2",
+        "k1_dhat0.002_adaptive_i3"
+      ]
+    },
+    {
+      "k": 2,
+      "case_id": "k2_dhat0.002_adaptive_i3",
+      "cells": 2232,
+      "nodes": 1186,
+      "dhat": 0.002,
+      "barrier": "adaptive",
+      "load": 1599.9999953708832,
+      "approach": -0.4229310881834157,
+      "approach_reference_relative_difference": 0.011554862911780983,
+      "contact_edge_bracket": [
+        1.276416478605946,
+        1.3917310096006543
+      ],
+      "contact_edge_brackets_by_threshold": {
+        "0.0001": [
+          1.276416478605946,
+          1.3917310096006543
+        ],
+        "0.001": [
+          1.276416478605946,
+          1.3917310096006543
+        ],
+        "0.01": [
+          1.276416478605946,
+          1.3917310096006543
+        ]
+      },
+      "contact_edge_bracket_width": 0.11531453099470834,
+      "checks": {
+        "finite": true,
+        "force_match": true,
+        "reaction_balance": true,
+        "constraints": true,
+        "interior_equilibrium": true,
+        "no_intersections": true,
+        "positive_separation": true
+      },
+      "iterations": [
+        "k2_dhat0.002_adaptive_i0",
+        "k2_dhat0.002_adaptive_i1",
+        "k2_dhat0.002_adaptive_i2",
+        "k2_dhat0.002_adaptive_i3"
+      ]
+    },
+    {
+      "k": 4,
+      "case_id": "k4_dhat0.002_adaptive_i3",
+      "cells": 9072,
+      "nodes": 4674,
+      "dhat": 0.002,
+      "barrier": "adaptive",
+      "load": 1599.9999786031517,
+      "approach": -0.4263658460325543,
+      "approach_reference_relative_difference": 0.019770021603813026,
+      "contact_edge_bracket": [
+        1.2186934340514748,
+        1.276416478605946
+      ],
+      "contact_edge_brackets_by_threshold": {
+        "0.0001": [
+          1.2186934340514748,
+          1.276416478605946
+        ],
+        "0.001": [
+          1.2186934340514748,
+          1.276416478605946
+        ],
+        "0.01": [
+          1.2186934340514748,
+          1.276416478605946
+        ]
+      },
+      "contact_edge_bracket_width": 0.05772304455447119,
+      "checks": {
+        "finite": true,
+        "force_match": true,
+        "reaction_balance": true,
+        "constraints": true,
+        "interior_equilibrium": true,
+        "no_intersections": true,
+        "positive_separation": true
+      },
+      "iterations": [
+        "k4_dhat0.002_adaptive_i0",
+        "k4_dhat0.002_adaptive_i1",
+        "k4_dhat0.002_adaptive_i2",
+        "k4_dhat0.002_adaptive_i3"
+      ]
+    },
+    {
+      "k": 8,
+      "case_id": "k8_dhat0.002_adaptive_i3",
+      "cells": 36576,
+      "nodes": 18562,
+      "dhat": 0.002,
+      "barrier": "adaptive",
+      "load": 1599.999999308662,
+      "approach": -0.42716571686241483,
+      "approach_reference_relative_difference": 0.02168313050087245,
+      "contact_edge_bracket": [
+        1.247560234499706,
+        1.276416478605946
+      ],
+      "contact_edge_brackets_by_threshold": {
+        "0.0001": [
+          1.247560234499706,
+          1.276416478605946
+        ],
+        "0.001": [
+          1.247560234499706,
+          1.276416478605946
+        ],
+        "0.01": [
+          1.247560234499706,
+          1.276416478605946
+        ]
+      },
+      "contact_edge_bracket_width": 0.02885624410623988,
+      "checks": {
+        "finite": true,
+        "force_match": true,
+        "reaction_balance": true,
+        "constraints": true,
+        "interior_equilibrium": true,
+        "no_intersections": true,
+        "positive_separation": true
+      },
+      "iterations": [
+        "k8_dhat0.002_adaptive_i0",
+        "k8_dhat0.002_adaptive_i1",
+        "k8_dhat0.002_adaptive_i2",
+        "k8_dhat0.002_adaptive_i3"
+      ]
+    }
+  ],
+  "sensitivity": [
+    {
+      "k": 8,
+      "case_id": "k8_dhat0.0004_adaptive_i3",
+      "cells": 36576,
+      "nodes": 18562,
+      "dhat": 0.0004,
+      "barrier": "adaptive",
+      "load": 1599.999929163178,
+      "approach": -0.4273377094314783,
+      "approach_reference_relative_difference": 0.022094497563927895,
+      "contact_edge_bracket": [
+        1.247560234499706,
+        1.276416478605946
+      ],
+      "contact_edge_brackets_by_threshold": {
+        "0.0001": [
+          1.247560234499706,
+          1.276416478605946
+        ],
+        "0.001": [
+          1.247560234499706,
+          1.276416478605946
+        ],
+        "0.01": [
+          1.2186934340514748,
+          1.247560234499706
+        ]
+      },
+      "contact_edge_bracket_width": 0.02885624410623988,
+      "checks": {
+        "finite": true,
+        "force_match": true,
+        "reaction_balance": true,
+        "constraints": true,
+        "interior_equilibrium": true,
+        "no_intersections": true,
+        "positive_separation": true
+      },
+      "iterations": [
+        "k8_dhat0.0004_adaptive_i0",
+        "k8_dhat0.0004_adaptive_i1",
+        "k8_dhat0.0004_adaptive_i2",
+        "k8_dhat0.0004_adaptive_i3"
+      ]
+    },
+    {
+      "k": 8,
+      "case_id": "k8_dhat0.002_100000000.0_i3",
+      "cells": 36576,
+      "nodes": 18562,
+      "dhat": 0.002,
+      "barrier": 100000000.0,
+      "load": 1599.9999991972206,
+      "approach": -0.4271906186627562,
+      "approach_reference_relative_difference": 0.02174268993723083,
+      "contact_edge_bracket": [
+        1.247560234499706,
+        1.276416478605946
+      ],
+      "contact_edge_brackets_by_threshold": {
+        "0.0001": [
+          1.247560234499706,
+          1.276416478605946
+        ],
+        "0.001": [
+          1.247560234499706,
+          1.276416478605946
+        ],
+        "0.01": [
+          1.247560234499706,
+          1.276416478605946
+        ]
+      },
+      "contact_edge_bracket_width": 0.02885624410623988,
+      "checks": {
+        "finite": true,
+        "force_match": true,
+        "reaction_balance": true,
+        "constraints": true,
+        "interior_equilibrium": true,
+        "no_intersections": true,
+        "positive_separation": true
+      },
+      "iterations": [
+        "k8_dhat0.002_100000000.0_i0",
+        "k8_dhat0.002_100000000.0_i1",
+        "k8_dhat0.002_100000000.0_i2",
+        "k8_dhat0.002_100000000.0_i3"
+      ]
+    }
+  ],
+  "last_relative_approach_change": 0.0018760199422716006,
+  "model": "Published plane-stress two-quarter-cylinder geometry and linear elastic constants, frictionless IPC contact; common top Uy adjusted only to satisfy prescribed half-load1600. Positive initial gap .001 subtracted from imposed approach.",
+  "native_executable_sha256": "2f60356c3e037f541342e1e38b8d7d87abebc9185d0d3a44eecf61503ccb42b7"
+}

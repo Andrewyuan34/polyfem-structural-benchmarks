@@ -1,0 +1,93 @@
+{
+  "count_accepted": 102,
+  "count_retained_failed": 1,
+  "final": {
+    "label": "state_102",
+    "parameter": 1.0,
+    "accepted": true,
+    "tip_displacement": [
+      -5.05097624604275,
+      -1.350535061854961
+    ],
+    "physical_free_residual": 9.161410493051666e-12,
+    "display_double_dofs_residual": 9.486064256289335e-10,
+    "errors": {
+      "internal": 1.0342195818321471e-27,
+      "external": 0.0,
+      "residual": 1.2037633534689439e-27,
+      "strain_energy": 1.6973390882714387e-32,
+      "external_potential_work": 3.9688952378890726e-33,
+      "full_tangent": 8.36108186440332e-17,
+      "force_balance": 7.420892856127078e-15,
+      "moment_balance": 7.857271874920238e-14,
+      "fixed": 0.0,
+      "all_exported_field_points": 3.0931923689081486e-12
+    },
+    "strain_range": [
+      -0.0018296191660479918,
+      0.0018260515385481334
+    ],
+    "section_surface_strain_range": [
+      -0.14995372465210663,
+      0.14629448632001066
+    ],
+    "min_local_section_axial_factor": 0.8500462753478933,
+    "max_element_relative_rotation": 0.05923619332212384,
+    "unprojected_tangent_min_eigenvalue": 24377.212815008446,
+    "unprojected_tangent_negative_count": 0,
+    "passed": true,
+    "state": {
+      "path": "state.json",
+      "sha256": "6c92d9338a5c13b6fec72423b447aed7cd119cf2b74b70c450987f4972710161"
+    },
+    "highprecision": {
+      "path": "highprecision.json",
+      "sha256": "d59dfed4ab11b3dad35242a9b7fea51b5864f267972087975a38f6050027c3f7"
+    }
+  },
+  "minimum_sampled_tip_uy": {
+    "label": "state_21",
+    "parameter": 0.19,
+    "accepted": true,
+    "tip_displacement": [
+      -2.546314372685118,
+      -2.5804502299757934
+    ],
+    "physical_free_residual": 5.206729742611654e-12,
+    "display_double_dofs_residual": 7.139367205438864e-09,
+    "errors": {
+      "internal": 2.6295269070609184e-27,
+      "external": 0.0,
+      "residual": 2.79556059184491e-27,
+      "strain_energy": 4.4480727223046687e-32,
+      "external_potential_work": 6.381471848700547e-34,
+      "full_tangent": 7.45680848618337e-17,
+      "force_balance": 9.207378657207214e-17,
+      "moment_balance": 9.036166560701866e-14,
+      "fixed": 0.0,
+      "all_exported_field_points": 6.261876434043856e-12
+    },
+    "strain_range": [
+      -0.00034775051850694454,
+      0.0001367875015019742
+    ],
+    "section_surface_strain_range": [
+      -0.05426690585107234,
+      0.05357140481405845
+    ],
+    "min_local_section_axial_factor": 0.9457330941489277,
+    "max_element_relative_rotation": 0.021566322794322947,
+    "unprojected_tangent_min_eigenvalue": 3544.1468020039465,
+    "unprojected_tangent_negative_count": 0,
+    "passed": true,
+    "state": {
+      "path": "state.json",
+      "sha256": "c209a31a6b0b0b1f61b6fea670b85a0018522bf63b6e4f78d01f78e88fd3ebf5"
+    },
+    "highprecision": {
+      "path": "highprecision.json",
+      "sha256": "b2a883558047b791c465464f6570a2c1ad270243b14719a78b0b77f2f6a2a180"
+    }
+  },
+  "all_passed": true
+}

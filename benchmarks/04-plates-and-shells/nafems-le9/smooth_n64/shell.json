@@ -1,0 +1,121 @@
+{
+  "model": "linear_sax_corrected",
+  "thickness": 0.01,
+  "shear_factor": 0.8333333333333334,
+  "patches": [
+    {
+      "kind": "line",
+      "start": [
+        0.7071067811865475,
+        0
+      ],
+      "end": [
+        0.7071067811865475,
+        1
+      ],
+      "elements": 64,
+      "pressure": 0.0
+    },
+    {
+      "kind": "line",
+      "start": [
+        0.7071067811865475,
+        1
+      ],
+      "end": [
+        0.7071067811865475,
+        2
+      ],
+      "elements": 64,
+      "pressure": -1000000.0
+    },
+    {
+      "kind": "circle",
+      "center": [
+        0,
+        1.7071067811865475
+      ],
+      "radius": 1,
+      "angle0": -1.5707963267948966,
+      "angle1": -0.7853981633974483,
+      "elements": 64,
+      "pressure": -1000000.0
+    }
+  ],
+  "ties": [
+    [
+      {
+        "patch": 0,
+        "side": "end"
+      },
+      {
+        "patch": 1,
+        "side": "start"
+      },
+      {
+        "patch": 2,
+        "side": "end"
+      }
+    ]
+  ],
+  "dirichlet": [
+    {
+      "patch": 0,
+      "side": "start",
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "patch": 2,
+      "side": "start",
+      "values": [
+        0.0,
+        null,
+        0.0
+      ]
+    }
+  ],
+  "nodal_loads": [],
+  "probes": [
+    {
+      "patch": 1,
+      "q": 0,
+      "zeta": -0.005,
+      "name": "C_upper_outer",
+      "side": "right"
+    },
+    {
+      "patch": 1,
+      "q": 0,
+      "zeta": 0.005,
+      "name": "C_upper_inner",
+      "side": "right"
+    },
+    {
+      "patch": 1,
+      "q": 0,
+      "zeta": -0.0038729833462074173,
+      "name": "C_upper_outermost_thickness_Gauss",
+      "side": "right"
+    },
+    {
+      "patch": 0,
+      "q": 1,
+      "zeta": -0.005,
+      "name": "C_lower_outer",
+      "side": "right"
+    },
+    {
+      "patch": 2,
+      "q": 1,
+      "zeta": -0.005,
+      "name": "C_sphere_outer",
+      "side": "right"
+    }
+  ],
+  "sample_resolution": 192,
+  "label": "le9"
+}

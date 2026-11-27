@@ -1,0 +1,53 @@
+{
+  "surface": "plane",
+  "thickness": 0.1,
+  "normal_sign": -1,
+  "layers": [
+    {
+      "thickness": 0.05,
+      "E": 30000000.0,
+      "nu": 0,
+      "alpha": 1e-05
+    },
+    {
+      "thickness": 0.05,
+      "E": 30000000.0,
+      "nu": 0,
+      "alpha": 2e-05
+    }
+  ],
+  "delta_temperature": 100,
+  "dirichlet_edges": [
+    {
+      "axis": 1,
+      "side": "min",
+      "components": [
+        1
+      ],
+      "slope_components": [
+        2
+      ]
+    }
+  ],
+  "point_constraints": [
+    {
+      "parameter": [
+        0,
+        0.5
+      ],
+      "components": [
+        0,
+        1,
+        2
+      ],
+      "slopes": [
+        {
+          "axis": 0,
+          "component": 2
+        }
+      ]
+    }
+  ],
+  "point_loads": [],
+  "sample_resolution": 20
+}

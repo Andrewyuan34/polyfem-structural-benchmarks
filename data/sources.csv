@@ -1,0 +1,54 @@
+source_id,title,url,problems,sha256
+CAEFEM-1-web,CAEFEM Problem 1: original benchmark page,https://web.archive.org/web/20171108012757/https://caefem.com/problem_1.htm,CAEFEM-1,7b0f597b4ecb58decf89750ffa73b601f29be015db90807543375cc328971a7a
+CAEFEM-1-chart,CAEFEM Problem 1: public comparison chart,https://web.archive.org/web/20171108012757/https://caefem.com/baa2.h1.gif,CAEFEM-1,
+CAEFEM-source-PDF,CAEFEM benchmark comparison report,https://web.archive.org/web/20171116074327if_/http://www.caefem.com:80/cfminf/FeaTests.PDF,CAEFEM-1; CAEFEM-2; CAEFEM-3; CAEFEM-4; CAEFEM-5; CAEFEM-6; CAEFEM-8; CAEFEM-9; CAEFEM-10,78eb45e9797c2349e3b0dc815ba8dbeb69af131acee0b7d9cc0b5e35ecf475c1
+CAEFEM-2-web,CAEFEM Problem 2: original benchmark page,https://web.archive.org/web/20171108012757/https://caefem.com/problem_2.htm,CAEFEM-2,42cdafff3725e30608bb3bb181e914528a4315925381bf48ca18f193eb3dadd0
+CAEFEM-2-chart,CAEFEM Problem 2: public comparison chart,https://web.archive.org/web/20171108012757/https://caefem.com/bba2.h2.gif,CAEFEM-2,
+CAEFEM-3-web,CAEFEM Problem 3: original benchmark page,https://web.archive.org/web/20171108012757/https://caefem.com/problem_3.htm,CAEFEM-3,704d6055f6768de7e7fab1f4f2e6be9cb66356e04f8bb2bbcce5f9d5b13ca01f
+CAEFEM-3-chart,CAEFEM Problem 3: public comparison chart,https://web.archive.org/web/20171108012757/https://caefem.com/bca2.h4.gif,CAEFEM-3,
+CAEFEM-4-web,CAEFEM Problem 4: original benchmark page,https://web.archive.org/web/20171108012757/https://caefem.com/problem_4.htm,CAEFEM-4,770bd1ab04cda6232727f3979c5570ba26cb8be6262fc59801e6d22c74d7b65e
+CAEFEM-4-chart,CAEFEM Problem 4: public comparison chart,https://web.archive.org/web/20171108012757/https://caefem.com/baa3.h6.gif,CAEFEM-4,
+CAEFEM-5-web,CAEFEM Problem 5: original benchmark page,https://web.archive.org/web/20171108012757/https://caefem.com/problem_5.htm,CAEFEM-5,c21b341a146b84c55988da11b9e441182d6397ab8690d5e7261e4cd6070ffb37
+CAEFEM-5-chart,CAEFEM Problem 5: public comparison chart,https://web.archive.org/web/20171108012757/https://caefem.com/bba3.h8.gif,CAEFEM-5,
+CAEFEM-6-web,CAEFEM Problem 6: original benchmark page,https://web.archive.org/web/20171108012757/https://caefem.com/problem_6.htm,CAEFEM-6,0ee1f9b5136bea06e1c586855115ee018f86b18aa62d0cba6e1f8200d2e57c56
+CAEFEM-6-chart,CAEFEM Problem 6: public comparison chart,https://web.archive.org/web/20171108012757/https://caefem.com/bca3.h10.gif,CAEFEM-6,
+CAEFEM-8-web,CAEFEM Problem 8: original benchmark page,https://web.archive.org/web/20171108012757/https://caefem.com/problem_8.htm,CAEFEM-8,bc26764364991c197bcee03a622f13efb93d6213885b616623ca149d136c07e1
+CAEFEM-8-chart,CAEFEM Problem 8: public comparison chart,https://web.archive.org/web/20171108012757/https://caefem.com/bfa3.h16.gif,CAEFEM-8,
+CAEFEM-8-reference-figure,Original analytical tip-deflection table,https://web.archive.org/web/20171108012757/https://caefem.com/bfa3.h15.gif,CAEFEM-8,2051762c5592096f828bf4d5b5068eab3f81982cc83f5231b0ba227593e58888
+CAEFEM-9-web,CAEFEM Problem 9: original benchmark page,https://web.archive.org/web/20171108012757/https://caefem.com/problem_9.htm,CAEFEM-9,fafdabc1fdd8e8f64b328135eb24bfb5198ae1b71b22c7f5cc8a31f805a9afd5
+CAEFEM-9-chart,CAEFEM Problem 9: public comparison chart,https://web.archive.org/web/20171108012757/https://caefem.com/baa5.h18.gif,CAEFEM-9,69307e33b810972caaf3afb6145899702ef3ac2cd330b8ca929330cf578eb567
+CAEFEM-10-web,CAEFEM Problem 10: original benchmark page,https://web.archive.org/web/20171108012757/https://caefem.com/problem_10.htm,CAEFEM-10,4e848f3ce661cc85da96c79ca5acc90a82d15a054710c300824cf03528ae3683
+CAEFEM-10-chart,CAEFEM Problem 10: public comparison chart,https://web.archive.org/web/20171108012757/https://caefem.com/bha1.h21.gif,CAEFEM-10,e15abf4abce1da99973c7267a539d7bc90330d60d653efbfc8faa032b1697104
+CAEFEM-10-reference-figure,Original historical reference table,https://web.archive.org/web/20171108012757/https://caefem.com/bha1.h20.gif,CAEFEM-10,66f11c5e2ca7d7d1a589662f6f7b1a144ebd1b08f3a1ef8f12765ce832d90031
+ANSYS_VM145,ANSYS VM145 — Stretching of an Orthotropic Solid,https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_vm/Hlp_V_VM145.html,Ansys VM145,
+ABAQUS_LE1,Abaqus LE1 — elliptic membrane,https://docs.software.vt.edu/abaqusv2025/English/SIMACAEBMKRefMap/simabmk-c-le1.htm,NAFEMS LE1,
+ANSYS_LE1,ANSYS VMFEBSTA-LE1,https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_vm/Hlp_V_vmfebstale1.html,NAFEMS LE1,
+COMSOL_LE1,COMSOL Elliptic Membrane,https://doc.comsol.com/6.4/doc/com.comsol.help.models.sme.elliptic_membrane/elliptic_membrane.html,NAFEMS LE1,
+ANSYS_VM142,ANSYS VM142 — Stress Concentration at a Hole in a Plate,https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/ans_vm/Hlp_V_VM142.html,Ansys VM142,
+ABAQUS_LE10,Abaqus LE10 — Thick plate under pressure,https://docs.software.vt.edu/abaqusv2025/English/SIMACAEBMKRefMap/simabmk-c-le10.htm,NAFEMS LE10,
+COMSOL_LE10,COMSOL Thick Plate Stress Analysis,https://doc.comsol.com/6.3/doc/com.comsol.help.models.sme.thick_plate/thick_plate.html,NAFEMS LE10,
+ANSYS_VM38,ANSYS VM38 — Internal Pressure Loading of a Thick-Walled Cylinder,https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_vm/Hlp_V_VM38.html,Ansys VM38,
+ANSYS_VM191,ANSYS VM191 — Hertz Contact Between Two Cylinders,https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_vm/Hlp_V_VM191.html,Ansys VM191,
+COMSOL_ROOF,COMSOL Scordelis–Lo Roof,https://doc.comsol.com/6.4/doc/com.comsol.help.models.sme.scordelis_lo_roof/scordelis_lo_roof.html,Scordelis-Lo roof,
+ABAQUS_LE5,Abaqus LE5 — Z-section cantilever,https://docs.software.vt.edu/abaqusv2025/English/SIMACAEBMKRefMap/simabmk-c-le5.htm,NAFEMS LE5,
+ANSYS_LE5,ANSYS VMFEBSTA-LE5,https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_vm/Hlp_V_vmfebstale5.html,NAFEMS LE5,
+ABAQUS_LE11,Abaqus LE11 — Solid cylinder/taper/sphere temperature loading,https://docs.software.vt.edu/abaqusv2025/English/SIMACAEBMKRefMap/simabmk-c-le11.htm,NAFEMS LE11,
+ANSYS_LE11,ANSYS VMLSB2-LE11 — thermal solid (page title incorrectly says pressure shell),https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/ans_vm/vmlsb2le11.html,NAFEMS LE11,
+ABAQUS_LE8,Abaqus LE8 — Axisymmetric shell under pressure,https://docs.software.vt.edu/abaqusv2025/English/SIMACAEBMKRefMap/simabmk-c-le8.htm,NAFEMS LE8,
+ANSYS_LE8,ANSYS VMLSB2-LE8,https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/ans_vm/vmlsb2le8.html,NAFEMS LE8,
+ABAQUS_LE9,Abaqus LE9 — Axisymmetric branched shell under pressure,https://docs.software.vt.edu/abaqusv2025/English/SIMACAEBMKRefMap/simabmk-c-le9.htm,NAFEMS LE9,
+ANSYS_LE9,ANSYS VMLSB2-LE9,https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/ans_vm/vmlsb2le9.html,NAFEMS LE9,
+ANSYS_VM1,ANSYS VM1 Statically Indeterminate Reaction Force Analysis,https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/ans_vm/Hlp_V_VM1.html,Ansys VM1,
+ANSYS_VM1_INPUT,ANSYS VM1 Input Listing,https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/ans_vm/Hlp_V_VM1TXT.html,Ansys VM1,
+COMSOL_channel_beam,COMSOL 6.3 — channel_beam,https://doc.comsol.com/6.3/doc/com.comsol.help.models.sme.channel_beam/channel_beam.html,COMSOL channel beam,
+CHANNEL_MPH,COMSOL public channel_beam.mph (6.3),https://www.comsol.com/model/download/1420271/channel_beam.mph,COMSOL channel beam,
+COMSOL_free_cylinder,COMSOL 6.3 — free_cylinder,https://doc.comsol.com/6.3/doc/com.comsol.help.models.sme.free_cylinder/free_cylinder.html,COMSOL free cylinder,
+COMSOL_inplane_and_space_truss,COMSOL 6.3 — inplane_and_space_truss,https://doc.comsol.com/6.3/doc/com.comsol.help.models.sme.inplane_and_space_truss/inplane_and_space_truss.html,COMSOL in-plane and space truss,
+TRUSS_MPH,COMSOL public inplane_and_space_truss.mph,https://www.comsol.com/model/download/1420591/inplane_and_space_truss.mph,COMSOL in-plane and space truss,
+COMSOL_large_deformation_beam,COMSOL 6.3 — large_deformation_beam,https://doc.comsol.com/6.3/doc/com.comsol.help.models.sme.large_deformation_beam/large_deformation_beam.html,COMSOL large-deformation beam,
+COMSOL_thermally_loaded_beam,COMSOL 6.3 — thermally_loaded_beam,https://doc.comsol.com/6.3/doc/com.comsol.help.models.sme.thermally_loaded_beam/thermally_loaded_beam.html,COMSOL thermally loaded beam,
+DLUBAL_VE0063,VE0063 Centrifugal Force Loading,https://www.dlubal.com/en/downloads-and-information/examples-and-tutorials/verification-examples/009063,Dlubal VE0063,
+ANSYS_VM3,ANSYS VM3 Thermally Loaded Support Structure,https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/ans_vm/Hlp_V_VM3.html,Ansys VM3,
+ANSYS_VM35,ANSYS VM35 Bimetallic Layered Cantilever Plate,https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/ans_vm/Hlp_V_VM35.html,Ansys VM35,
+ANSYS_VM35_INPUT,ANSYS VM35 Input Listing,https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/ans_vm/Hlp_V_VM35TXT.html,Ansys VM35,
+LIU_2007_TORSION,"Liu (2007), Elastic Torsion Bar with Arbitrary Cross-Section Using the Fredholm Integral Equations",https://cdn.techscience.cn/files/cmc/2007/v5n1/cmc.2007.005.031.pdf,Saint-Venant torsion of an elliptical shaft,

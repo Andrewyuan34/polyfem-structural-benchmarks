@@ -1,0 +1,35 @@
+{
+  "surface": "le5_folded_strip",
+  "thickness": 0.1,
+  "sample_resolution": 32,
+  "clamp_x_min": true,
+  "rigid_folds": true,
+  "line_tractions": [
+    {
+      "axis": 0,
+      "side": "max",
+      "interval": [
+        0,
+        1
+      ],
+      "value": [
+        0,
+        0,
+        -600000
+      ]
+    },
+    {
+      "axis": 0,
+      "side": "max",
+      "interval": [
+        3,
+        4
+      ],
+      "value": [
+        0,
+        0,
+        600000
+      ]
+    }
+  ]
+}

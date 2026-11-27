@@ -1,0 +1,93 @@
+{
+  "geometry": {
+    "mesh": "plate.obj",
+    "advanced": {
+      "normalize_mesh": false
+    },
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-x",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 2,
+        "axis": "-y",
+        "position": 1e-08,
+        "relative": false
+      },
+      {
+        "id": 3,
+        "axis": "x",
+        "position": 5.99999999,
+        "relative": false
+      }
+    ]
+  },
+  "space": {
+    "discr_order": 2
+  },
+  "materials": {
+    "type": "HookeLinearElasticity",
+    "E": 30000000.0,
+    "nu": 0.3
+  },
+  "contact": {
+    "enabled": false
+  },
+  "boundary_conditions": {
+    "rhs": [
+      0,
+      0
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          0,
+          0
+        ],
+        "dimension": [
+          true,
+          false
+        ]
+      },
+      {
+        "id": 2,
+        "value": [
+          0,
+          0
+        ],
+        "dimension": [
+          false,
+          true
+        ]
+      }
+    ],
+    "neumann_boundary": [
+      {
+        "id": 3,
+        "value": [
+          1000,
+          0
+        ]
+      }
+    ]
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    }
+  }
+}

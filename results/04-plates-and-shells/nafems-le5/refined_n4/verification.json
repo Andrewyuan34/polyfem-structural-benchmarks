@@ -1,0 +1,62 @@
+{
+  "case_id": "le5_n4_p4_q8",
+  "passed": true,
+  "checks": {
+    "free_equilibrium": true,
+    "energy_balance": true,
+    "matrix_symmetry": true,
+    "constraints": true,
+    "load_reaction_balance": true,
+    "sample_reconstruction": true,
+    "independent_physical_energy": true,
+    "source_edge_force_and_torque": true,
+    "moment_balance": true,
+    "six_rigid_modes": true,
+    "physical_welded_fold_rotation": true,
+    "physical_clamp": true
+  },
+  "metrics": {
+    "free_equilibrium_relative": 2.2813496040423427e-11,
+    "energy_balance_relative": 1.4557268298667707e-12,
+    "stiffness_symmetry_relative": 1.1291617110505375e-16,
+    "constraint_linf": 0.0,
+    "strain_energy": 19212.932327091567,
+    "half_load_work": 19212.932327063598,
+    "applied_force": [
+      0.0,
+      0.0,
+      1.2732925824820995e-10
+    ],
+    "reaction_force": [
+      1.6214907104797968e-07,
+      2.166329068131745e-06,
+      -3.1869822123553604e-06
+    ],
+    "force_balance_relative": 2.6557124025809267e-12,
+    "sample_reconstruction_relative": 5.551115123125783e-17,
+    "independent_physical_energy": 19212.932326894454,
+    "independent_energy_relative": 1.0259390100900957e-11,
+    "value": -109479187.23577592,
+    "unit": "Pa",
+    "reference": -108000000.0,
+    "signed_relative_reference_difference": 0.013696178109036339,
+    "applied_moment": [
+      1199999.9999999988,
+      1.7462298274040222e-10,
+      0.0
+    ],
+    "reaction_moment": [
+      -1199999.9999784867,
+      3.158356500421178e-05,
+      1.6086915820778813e-05
+    ],
+    "moment_balance_relative": 2.63197830226621e-11,
+    "six_rigid_modes_Ku_relative": 1.0193823474065679e-15,
+    "independent_fold_rotation_jump_linf": 1.0477729794899915e-15,
+    "independent_clamp_linf": 0.0
+  },
+  "requirements_sha256": "42cf329e97fa72c715f9328b7139d20c6790f66c117b7073812ecfc10f08385a",
+  "record_sha256": "8decf4b25a5ed46edd503049827a12334b5565552f9c994c4f1a9ae164a27aaa",
+  "verifier_sha256": "dd4f01885f4ae1669fb196bed2657a4d872d2cb6d4d5b84de301f117f4643e0a",
+  "independent_route": "SciPy B-spline derivatives; physical orthonormal membrane/curvature fields; exact load integrals; full exported native K and reduction"
+}

@@ -1,0 +1,35 @@
+{
+  "geometry": {
+    "mesh": "parallelogram_r0.obj"
+  },
+  "space": {
+    "discr_order": 2,
+    "advanced": {
+      "quadrature_order": 8
+    }
+  },
+  "materials": {
+    "type": "C0InteriorPenaltyPlate",
+    "E": 10000000.0,
+    "nu": 0.3,
+    "plate_file": "plate.json"
+  },
+  "boundary_conditions": {},
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "solution": "solution.txt",
+      "nodes": "nodes.txt",
+      "full_mat": "full.mtx",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    },
+    "paraview": {}
+  }
+}

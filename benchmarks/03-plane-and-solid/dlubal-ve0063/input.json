@@ -1,0 +1,83 @@
+{
+  "geometry": {
+    "mesh": "disc.obj",
+    "advanced": {
+      "normalize_mesh": false
+    },
+    "surface_selection": [
+      {
+        "id": 1,
+        "axis": "-x",
+        "position": 1e-09,
+        "relative": false
+      },
+      {
+        "id": 2,
+        "axis": "-y",
+        "position": 1e-09,
+        "relative": false
+      }
+    ]
+  },
+  "space": {
+    "discr_order": 2,
+    "advanced": {
+      "quadrature_order": 6,
+      "mass_quadrature_order": 6
+    }
+  },
+  "materials": {
+    "type": "LinearElasticity",
+    "E": 850.0,
+    "nu": 0.3,
+    "rho": 1.19e-09
+  },
+  "contact": {
+    "enabled": false
+  },
+  "boundary_conditions": {
+    "rhs": [
+      "-1096627.8400000001*x",
+      "-1096627.8400000001*y"
+    ],
+    "dirichlet_boundary": [
+      {
+        "id": 1,
+        "value": [
+          0,
+          0
+        ],
+        "dimension": [
+          true,
+          false
+        ]
+      },
+      {
+        "id": 2,
+        "value": [
+          0,
+          0
+        ],
+        "dimension": [
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  "solver": {
+    "linear": {
+      "solver": "Eigen::SimplicialLDLT"
+    }
+  },
+  "output": {
+    "json": "stats.json",
+    "data": {
+      "nodes": "nodes.txt",
+      "solution": "solution.txt",
+      "advanced": {
+        "reorder_nodes": false
+      }
+    }
+  }
+}

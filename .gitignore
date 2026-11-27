@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+build/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.o
+*.vtu
+*.mtx
+!benchmarks/**/*.obj

@@ -1,0 +1,182 @@
+[
+  {
+    "NCL": 0.0,
+    "independent_energy_J": 46.136462893673354,
+    "native_energy_J": 46.136462893673745,
+    "tip_m": [
+      -0.00010804849760470269,
+      -0.024005059008039037
+    ],
+    "reported_tip_m": [
+      -0.00010804849760470269,
+      -0.024005059008039037
+    ],
+    "metrics": {
+      "free_residual_linf_over_load": 1.2686763883630404e-10,
+      "force_balance_over_load": 6.76486896077454e-14,
+      "current_moment_over_FL": 2.2181354914467226e-15,
+      "internal_force_difference_l2_over_load": 1.0432591940620531e-10,
+      "external_force_difference_l2_over_load": 3.2534754313839693e-16,
+      "energy_difference_relative": 8.47049123745559e-15,
+      "fixed_displacement_over_L": 0.0
+    },
+    "min_detF_at_quadrature": 0.9996475594284286,
+    "quadrature": 11,
+    "directional_energy_derivative_diagnostic": {
+      "step_m": 1e-05,
+      "finite_difference_N": 11.331855029794722,
+      "internal_virtual_work_N": 11.373303135333233,
+      "difference_N": -0.041448105538510305
+    }
+  },
+  {
+    "NCL": 0.1,
+    "independent_energy_J": 5729.848133942476,
+    "native_energy_J": 5729.848133942499,
+    "tip_m": [
+      -0.013903309723767653,
+      -0.2628092093885586
+    ],
+    "reported_tip_m": [
+      -0.013903309723767653,
+      -0.2628092093885586
+    ],
+    "metrics": {
+      "free_residual_linf_over_load": 7.159062914037308e-10,
+      "force_balance_over_load": 2.8630977465081076e-12,
+      "current_moment_over_FL": 8.980811150675585e-13,
+      "internal_force_difference_l2_over_load": 1.1684133855398336e-11,
+      "external_force_difference_l2_over_load": 3.347708428713933e-16,
+      "energy_difference_relative": 3.9682321438209825e-15,
+      "fixed_displacement_over_L": 0.0
+    },
+    "min_detF_at_quadrature": 0.9965919999749496,
+    "quadrature": 11,
+    "directional_energy_derivative_diagnostic": {
+      "step_m": 1e-05,
+      "finite_difference_N": 1985.2169802106798,
+      "internal_virtual_work_N": 1985.2590361683312,
+      "difference_N": -0.04205595765142789
+    }
+  },
+  {
+    "NCL": 0.19,
+    "independent_energy_J": 1396082.2043922003,
+    "native_energy_J": 1396082.2043922157,
+    "tip_m": [
+      -2.5647816105660586,
+      -2.580738170179162
+    ],
+    "reported_tip_m": [
+      -2.5647816105660586,
+      -2.580738170179162
+    ],
+    "metrics": {
+      "free_residual_linf_over_load": 8.057163435197952e-11,
+      "force_balance_over_load": 1.7380156250514561e-13,
+      "current_moment_over_FL": 1.0265855844923982e-13,
+      "internal_force_difference_l2_over_load": 8.509040700044984e-11,
+      "external_force_difference_l2_over_load": 3.16954845840117e-16,
+      "energy_difference_relative": 1.1007104332975513e-14,
+      "fixed_displacement_over_L": 0.0
+    },
+    "min_detF_at_quadrature": 0.9438075068641025,
+    "quadrature": 11,
+    "directional_energy_derivative_diagnostic": {
+      "step_m": 1e-05,
+      "finite_difference_N": 3761.56949205324,
+      "internal_virtual_work_N": 3761.756181250951,
+      "difference_N": -0.1866891977110754
+    }
+  },
+  {
+    "NCL": 0.5,
+    "independent_energy_J": 3545095.9049444846,
+    "native_energy_J": 3545095.904944529,
+    "tip_m": [
+      -4.464129829095791,
+      -1.879329564486402
+    ],
+    "reported_tip_m": [
+      -4.464129829095791,
+      -1.879329564486402
+    ],
+    "metrics": {
+      "free_residual_linf_over_load": 4.794411530364165e-11,
+      "force_balance_over_load": 3.118355203986438e-14,
+      "current_moment_over_FL": 2.5515013652435947e-14,
+      "internal_force_difference_l2_over_load": 4.137962682185251e-11,
+      "external_force_difference_l2_over_load": 3.2593708265922503e-16,
+      "energy_difference_relative": 1.247859676589708e-14,
+      "fixed_displacement_over_L": 0.0
+    },
+    "min_detF_at_quadrature": 0.8870516848037194,
+    "quadrature": 11,
+    "directional_energy_derivative_diagnostic": {
+      "step_m": 1e-05,
+      "finite_difference_N": 9880.546713247895,
+      "internal_virtual_work_N": 9880.80195267638,
+      "difference_N": -0.25523942848485603
+    }
+  },
+  {
+    "NCL": 1.0,
+    "independent_energy_J": 5227317.3772707805,
+    "native_energy_J": 5227317.377270855,
+    "tip_m": [
+      -5.088347509657851,
+      -1.3314438800726425
+    ],
+    "reported_tip_m": [
+      -5.088347509657851,
+      -1.3314438800726425
+    ],
+    "metrics": {
+      "free_residual_linf_over_load": 2.139604106352376e-11,
+      "force_balance_over_load": 7.455589685383176e-13,
+      "current_moment_over_FL": 3.988525030869959e-13,
+      "internal_force_difference_l2_over_load": 2.147960682126804e-11,
+      "external_force_difference_l2_over_load": 3.2593708442624234e-16,
+      "energy_difference_relative": 1.4253162873408364e-14,
+      "fixed_displacement_over_L": 0.0
+    },
+    "min_detF_at_quadrature": 0.83033583882839,
+    "quadrature": 11,
+    "directional_energy_derivative_diagnostic": {
+      "step_m": 1e-05,
+      "finite_difference_N": 19749.953877180815,
+      "internal_virtual_work_N": 19750.230584421635,
+      "difference_N": -0.2767072408205422
+    }
+  },
+  {
+    "NCL": 0.19093749999999998,
+    "independent_energy_J": 1407685.2207821154,
+    "native_energy_J": 1407685.2207821317,
+    "tip_m": [
+      -2.5806290297704764,
+      -2.5807899580722076
+    ],
+    "reported_tip_m": [
+      -2.5806290297704764,
+      -2.5807899580722076
+    ],
+    "metrics": {
+      "free_residual_linf_over_load": 8.465510192199855e-11,
+      "force_balance_over_load": 4.936937210591121e-14,
+      "current_moment_over_FL": 1.6852274118773258e-14,
+      "internal_force_difference_l2_over_load": 8.501168157559457e-11,
+      "external_force_difference_l2_over_load": 3.3752323882542345e-16,
+      "energy_difference_relative": 1.1577975541091184e-14,
+      "fixed_displacement_over_L": 0.0
+    },
+    "min_detF_at_quadrature": 0.9435185425614067,
+    "quadrature": 11,
+    "directional_energy_derivative_diagnostic": {
+      "step_m": 1e-05,
+      "finite_difference_N": 3780.073940288275,
+      "internal_virtual_work_N": 3780.261374557406,
+      "difference_N": -0.1874342691307902
+    }
+  }
+]

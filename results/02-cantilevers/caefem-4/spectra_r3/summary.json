@@ -1,0 +1,259 @@
+{
+  "case_id": "p4_r3_p3_q5_P1_line_endpointfix1",
+  "original_question": 4,
+  "native_postprocessing_checks_pass": true,
+  "checks": {
+    "native_exported_K_T_used": true,
+    "native_preload_used_for_membrane_stress": true,
+    "native_basis_coordinates": true,
+    "native_sample_reconstruction": true,
+    "native_constraints_reconstruction": true,
+    "zero_native_prescribed_offset": true,
+    "mass_quadrature": true,
+    "mass_moments": true,
+    "three_translation_masses_each_equal_physical_mass": true,
+    "scalar_mass_positive": true,
+    "native_six_rigid_modes": true,
+    "modal_residuals": true,
+    "transverse_first_mode": true,
+    "full_three_component_and_transverse_fundamental_match": true,
+    "density_times_four_halves_frequency": true,
+    "native_edge_rhs_matches_independent_line_integral": true,
+    "native_free_equilibrium": true,
+    "global_force_balance": true,
+    "global_moment_balance": true,
+    "geometric_quadrature": true,
+    "geometric_axial_virtual_displacement_identity": true,
+    "modal_M_orthogonality": true,
+    "native_K_symmetry": true,
+    "consistent_M_symmetry": true,
+    "buckling_residuals": true,
+    "preload_transverse_coefficients_zero": true
+  },
+  "basis": {
+    "degree": 3,
+    "scalar_basis_functions": 561,
+    "native_total_dofs": 1683,
+    "native_free_dofs": 1639,
+    "native_transverse_free_dofs": 539,
+    "ordering": "u basis major, v basis minor, Cartesian component xyz interleaved",
+    "geometry": "native Cartesian plane, original regular grid refined"
+  },
+  "modal": {
+    "source_reference_Hz": 89.09,
+    "frequencies_Hz_full_three_components": [
+      89.3115226058912,
+      178.0474666585653,
+      559.6739208925877,
+      1110.0811280782734,
+      1567.2222422826546,
+      3071.742607055051
+    ],
+    "transverse_frequencies_Hz": [
+      89.31152198312428,
+      559.6739208447307,
+      1567.2222422989644,
+      3071.7426072389085,
+      5079.416458080165,
+      5171.904829240283
+    ],
+    "fundamental_relative_difference": 0.002486496611564526,
+    "first_mode_transverse_mass_fraction": 1.0,
+    "eigen_residuals": [
+      3.6834534545976153e-07,
+      5.984478042973291e-08,
+      1.0935097704585515e-08,
+      2.993674482991507e-09,
+      1.964499508530585e-09,
+      2.1947902982088377e-09
+    ],
+    "transverse_eigen_residuals": [
+      4.3358784035058165e-07,
+      1.3132639650790346e-08,
+      1.8873539011697112e-09,
+      5.150200052355783e-10,
+      2.0895186645362876e-10,
+      3.099576985363652e-10
+    ],
+    "mass_orthogonality_linf": 6.661338147750939e-16,
+    "with_rotary_inertia_transverse_Hz": [
+      89.30670462804909,
+      559.4634807618065,
+      1565.8181766767102,
+      3066.6597879447486,
+      4625.78844754315,
+      5066.013493326018
+    ],
+    "rotary_inertia_first_relative_shift": -5.3938786040430564e-05
+  },
+  "mass": {
+    "rho": 0.000253881,
+    "thickness": 0.1,
+    "physical_volume": 0.12000000000000002,
+    "physical_mass": 3.0465720000000003e-05,
+    "translation_quadratic_forms_xyz": [
+      3.046571999999998e-05,
+      3.046571999999998e-05,
+      3.046571999999998e-05
+    ],
+    "definition": "rho*t*integral(N_i*N_j)dA tensor I3",
+    "rotary_inertia_sensitivity": "Add rho*t^3/12*integral(grad(N_i).grad(N_j))dA to w-w block only; no independent rotation DOFs.",
+    "scalar_area_moments": {
+      "area": 1.1999999999999993,
+      "x": 3.6,
+      "y": 0.11999999999999988,
+      "xx": 14.399999999999993,
+      "yy": 0.016000000000000014,
+      "xy": 0.3599999999999999
+    },
+    "expected_area_moments": {
+      "area": 1.2000000000000002,
+      "x": 3.6,
+      "y": 0.12000000000000002,
+      "xx": 14.4,
+      "yy": 0.016000000000000004,
+      "xy": 0.3600000000000001
+    },
+    "quadrature_relative_linf": 1.2078623702735752e-15
+  },
+  "preload": {
+    "total_axial_compression": 1.0,
+    "route": "line",
+    "strain_definition": "[u_x,x, u_y,y, u_x,y+u_y,x]; engineering shear gamma_xy",
+    "membrane_resultants_definition": "N=t*C*strain; native displacement coefficients only",
+    "gauss_sigma_min": [
+      -62.92511219159547,
+      -17.474077910699094,
+      -12.507686223427713
+    ],
+    "gauss_sigma_max": [
+      -45.567597455312445,
+      3.250282107250008,
+      12.507686223492712
+    ],
+    "gauss_N_area_average": [
+      -5.00000000000247,
+      -0.007546951833652681,
+      1.0229225038302884e-13
+    ],
+    "edge_rhs_linf": 3.0253577421035516e-15,
+    "free_equilibrium_linf": 1.5813267579059542e-13,
+    "global_force_residual": [
+      4.16236489719779e-13,
+      -5.381987369044881e-14,
+      0.0
+    ],
+    "global_moment_residual": [
+      0.0,
+      0.0,
+      -3.8572443850082294e-13
+    ],
+    "sections": [
+      {
+        "x": 0.01,
+        "axial_force": -1.0036446622620068,
+        "inplane_shear_force": 2.8308735564031018e-14,
+        "inplane_moment_about_midwidth": -1.815538821711704e-13,
+        "axial_force_relative_residual": 0.0036446622620067703
+      },
+      {
+        "x": 0.05,
+        "axial_force": -0.9954591560521495,
+        "inplane_shear_force": 2.3354500841912817e-14,
+        "inplane_moment_about_midwidth": -1.7734782826323015e-13,
+        "axial_force_relative_residual": 0.004540843947850481
+      },
+      {
+        "x": 0.1,
+        "axial_force": -1.0030542100514945,
+        "inplane_shear_force": 2.740063492941147e-14,
+        "inplane_moment_about_midwidth": -1.7876661522614468e-13,
+        "axial_force_relative_residual": 0.0030542100514945325
+      },
+      {
+        "x": 0.5,
+        "axial_force": -0.9999289879199541,
+        "inplane_shear_force": 2.8219343094909588e-14,
+        "inplane_moment_about_midwidth": -1.6632084164774907e-13,
+        "axial_force_relative_residual": 7.101208004589576e-05
+      },
+      {
+        "x": 1.0,
+        "axial_force": -1.000008227723443,
+        "inplane_shear_force": 2.6045777354674485e-14,
+        "inplane_moment_about_midwidth": -1.5194497136189478e-13,
+        "axial_force_relative_residual": 8.22772344299949e-06
+      },
+      {
+        "x": 3.0,
+        "axial_force": -1.0000000001984117,
+        "inplane_shear_force": 2.0856892691052102e-14,
+        "inplane_moment_about_midwidth": -7.375512960788866e-14,
+        "axial_force_relative_residual": 1.9841173148904545e-10
+      },
+      {
+        "x": 5.9,
+        "axial_force": -1.0000000000000318,
+        "inplane_shear_force": -8.577035598850562e-15,
+        "inplane_moment_about_midwidth": 1.821784910427393e-15,
+        "axial_force_relative_residual": 3.175237850427948e-14
+      },
+      {
+        "x": 6.0,
+        "axial_force": -0.999999999999871,
+        "inplane_shear_force": -2.0853523309587273e-15,
+        "inplane_moment_about_midwidth": -5.402904686147014e-15,
+        "axial_force_relative_residual": 1.290079154614432e-13
+      }
+    ]
+  },
+  "buckling": {
+    "source_reference": 11.42,
+    "load_factors": [
+      11.457026802311537,
+      103.13687669361624,
+      286.62172655630656,
+      562.1570760921694,
+      930.0997360977652,
+      1390.9054804910777
+    ],
+    "critical_loads": [
+      11.457026802311537,
+      103.13687669361624,
+      286.62172655630656,
+      562.1570760921694,
+      930.0997360977652,
+      1390.9054804910777
+    ],
+    "first_relative_difference": 0.0032422769099420545,
+    "equation": "K_b phi = factor*(-G(N_native)) phi; actual load=factor*native preload magnitude",
+    "geometric_form": "integral(Nxx*Ni,x*Nj,x + Nyy*Ni,y*Nj,y + Nxy*(Ni,x*Nj,y+Ni,y*Nj,x))dA",
+    "stress_sign": "Compression is negative Nxx; H=-G. Flat transverse von Karman second variation, no prototype elastic stiffness.",
+    "quadrature_relative_linf": 2.123427020020789e-14,
+    "eigen_residuals": [
+      3.066904711984179e-07,
+      7.94780130177694e-08,
+      2.5540496829015256e-07,
+      1.6293867981550456e-08,
+      3.060662391293193e-07,
+      4.2818154316177517e-08
+    ],
+    "x_G_x": -6.000000000002822,
+    "x_G_x_expected_minus_PL": -6.0
+  },
+  "operator_audit": {
+    "greville_positions_linf": 2.6645352591003757e-15,
+    "native_samples_linf": 5.421010862427522e-20,
+    "T_reconstruction_linf": 0.0,
+    "six_rigid_modes_relative_residuals": [
+      1.3529559090897718e-19,
+      4.830354556289623e-19,
+      8.622758124586876e-18,
+      1.1101503299516889e-16,
+      7.93473836292613e-18,
+      4.479889984053567e-19
+    ],
+    "K_symmetry_relative_linf": 1.755618851297407e-16,
+    "M_symmetry_relative_linf": 9.074387766579497e-17
+  }
+}
